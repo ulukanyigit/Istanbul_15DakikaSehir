@@ -1,0 +1,20 @@
+# Çalışma sürecinden kalma ara/tekrar üretilebilir dosyalar
+veri/yol_agi_*.gpkg
+veri/*_raw.json
+veri/*_raw2.osm
+veri/*overpass*.json
+veri/kadikoy_yollar.json
+veri/metro_hatlari_full.json
+veri/marmaray_full.json
+veri/sonuc_v1_yedek/
+veri/*.b64
+veri/*_ornekleme*.csv
+veri/kadikoy_poi_*.csv
+
+# QGIS geçici dosyaları
+*.qgz~
+.qgis-*
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4172 @@
+{
+  "Adalar__Heybeliada Mahallesi": {
+    "nufus_2014": 4885,
+    "puan": 45.80371561242584,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Yunus Emre Mahallesi": {
+    "nufus_2014": 15250,
+    "puan": 57.978621442156545,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Atatürk Mahallesi": {
+    "nufus_2014": 7037,
+    "puan": 51.98531979370957,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Anadolu Mahallesi": {
+    "nufus_2014": 24242,
+    "puan": 58.96596528375979,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Hicret Mahallesi": {
+    "nufus_2014": 2783,
+    "puan": 47.973060869544696,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Bolluca Mahallesi": {
+    "nufus_2014": 6439,
+    "puan": 1.2211428359774605,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Mavigöl Mahallesi": {
+    "nufus_2014": 5752,
+    "puan": 22.675374653817606,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Yassıören Mahallesi": {
+    "nufus_2014": 466,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Yeşilbayır Mahallesi": {
+    "nufus_2014": 610,
+    "puan": 2.340888953912116,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Balaban Mahallesi": {
+    "nufus_2014": 397,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Terkos Mahallesi": {
+    "nufus_2014": 965,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Karaburun Mahallesi": {
+    "nufus_2014": 1368,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Arnavutköy Merkez Mahallesi": {
+    "nufus_2014": 15604,
+    "puan": 0.0,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Mustafa Kemal Paşa Mahallesi": {
+    "nufus_2014": 11214,
+    "puan": 48.5457977283194,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Nene hatun Mahallesi": {
+    "nufus_2014": 8067,
+    "puan": 53.37732843242969,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Boğazköy İstiklal Mahallesi": {
+    "nufus_2014": 8892,
+    "puan": 1.184127076723835,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Durusu Mahallesi": {
+    "nufus_2014": 798,
+    "puan": 34.69753052760734,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Hacımaşlı Mahallesi": {
+    "nufus_2014": 549,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Ömerli Mahallesi": {
+    "nufus_2014": 6448,
+    "puan": 3.8448384439747465,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Deliklikaya Mahallesi": {
+    "nufus_2014": 3669,
+    "puan": 4.213721742493582,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Taşoluk Mahallesi": {
+    "nufus_2014": 5319,
+    "puan": 45.09748012806344,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Hastane Mahallesi": {
+    "nufus_2014": 6861,
+    "puan": 6.358522808699117,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Hadımköy Mahallesi": {
+    "nufus_2014": 19668,
+    "puan": 12.418530470915321,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Sazlıbosna Mahallesi": {
+    "nufus_2014": 1228,
+    "puan": 0.3638156631255065,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Boyalık Mahallesi": {
+    "nufus_2014": 671,
+    "puan": 1.4159808267696519,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Karlıbayır Mahallesi": {
+    "nufus_2014": 7655,
+    "puan": 36.06227101548356,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__İslambey Mahallesi": {
+    "nufus_2014": 15694,
+    "puan": 54.0924947299265,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Yavuz Selim Mahallesi": {
+    "nufus_2014": 9784,
+    "puan": 41.76946207931263,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Mehmet Akif Ersoy Mahallesi": {
+    "nufus_2014": 5950,
+    "puan": 30.917278017080235,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Fatih Mahallesi": {
+    "nufus_2014": 1853,
+    "puan": 5.114341189429424,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Adnan Menderes Mahallesi": {
+    "nufus_2014": 3573,
+    "puan": 17.11115271954298,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__İmrahor Mahallesi": {
+    "nufus_2014": 9071,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Baklalı Mahallesi": {
+    "nufus_2014": 809,
+    "puan": 2.3882967402361004,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Çilingir Mahallesi": {
+    "nufus_2014": 1064,
+    "puan": 3.0995595053329343,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Haraççı Mahallesi": {
+    "nufus_2014": 7479,
+    "puan": 5.030950381179309,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Dursunköy Mahallesi": {
+    "nufus_2014": 457,
+    "puan": 1.673959802161836,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Yeniköy Mahallesi": {
+    "nufus_2014": 1376,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Arnavutköy__Tayakadın Mahallesi": {
+    "nufus_2014": 2556,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Ataşehir__İçerenköy Mahallesi": {
+    "nufus_2014": 75157,
+    "puan": 71.64481676089693,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ataşehir__Küçükbakkalköy Mahallesi": {
+    "nufus_2014": 27480,
+    "puan": 78.06133988965827,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ataşehir__Fetih Mahallesi": {
+    "nufus_2014": 11912,
+    "puan": 76.98429652379696,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ataşehir__Kayışdağı Mahallesi": {
+    "nufus_2014": 40698,
+    "puan": 69.14674115666685,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ataşehir__Yenişehir Mahallesi": {
+    "nufus_2014": 11794,
+    "puan": 67.31082860841147,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ataşehir__İnönü Mahallesi": {
+    "nufus_2014": 27212,
+    "puan": 67.3272567667571,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ataşehir__Örnek Mahallesi": {
+    "nufus_2014": 24608,
+    "puan": 73.68385725983873,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ataşehir__Esatpaşa Mahallesi": {
+    "nufus_2014": 26048,
+    "puan": 69.25149374574512,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ataşehir__Yenisahra Mahallesi": {
+    "nufus_2014": 11575,
+    "puan": 71.03996703881488,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ataşehir__Aşıkveysel Mahallesi": {
+    "nufus_2014": 12930,
+    "puan": 68.89325952263023,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ataşehir__Mustafa Kemal Mahallesi": {
+    "nufus_2014": 14639,
+    "puan": 63.66382039657626,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ataşehir__Barbaros Mahallesi": {
+    "nufus_2014": 30966,
+    "puan": 66.56764613713705,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ataşehir__Mevlana Mahallesi": {
+    "nufus_2014": 19214,
+    "puan": 66.54245096162703,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ataşehir__Mimar Sinan Mahallesi": {
+    "nufus_2014": 10421,
+    "puan": 54.357603867244876,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Ataşehir__Yeni Çamlıca Mahallesi": {
+    "nufus_2014": 14589,
+    "puan": 54.32129996806341,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Avcılar__Firuzköy Mahallesi": {
+    "nufus_2014": 21348,
+    "puan": 3.2759133182398577,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Avcılar__Ambarlı Mahallesi": {
+    "nufus_2014": 38777,
+    "puan": 64.31913430814318,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Avcılar__Tahtakale Mahallesi": {
+    "nufus_2014": 44196,
+    "puan": 15.715968577743704,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Avcılar__Denizköşkler Mahallesi": {
+    "nufus_2014": 45823,
+    "puan": 60.4262941268717,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Avcılar__Gümüşpala Mahallesi": {
+    "nufus_2014": 40511,
+    "puan": 59.05795747333297,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Avcılar__Yeşilkent Mahallesi": {
+    "nufus_2014": 69857,
+    "puan": 23.072899383660506,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Avcılar__Üniversite Mahallesi": {
+    "nufus_2014": 20381,
+    "puan": 49.69112910757388,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Avcılar__Mustafa Kemal Paşa Mahallesi": {
+    "nufus_2014": 46050,
+    "puan": 78.8751673665853,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Avcılar__Merkez Mahallesi": {
+    "nufus_2014": 31478,
+    "puan": 74.43764800098629,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Avcılar__Cihangir Mahallesi": {
+    "nufus_2014": 59431,
+    "puan": 38.60236178766944,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Bahçelievler__Bahçelievler Mahallesi": {
+    "nufus_2014": 63388,
+    "puan": 73.10995525526721,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bahçelievler__Siyavuşpaşa Mahallesi": {
+    "nufus_2014": 67708,
+    "puan": 69.1965952874798,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bahçelievler__Soğanlı Mahallesi": {
+    "nufus_2014": 72148,
+    "puan": 70.10655854456476,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bahçelievler__Cumhuriyet Mahallesi": {
+    "nufus_2014": 41665,
+    "puan": 76.18374127796362,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bahçelievler__Kocasinan Merkez Mahallesi": {
+    "nufus_2014": 70179,
+    "puan": 62.20444299352066,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bahçelievler__Şirinevler Mahallesi": {
+    "nufus_2014": 58801,
+    "puan": 71.28580411556266,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bahçelievler__Hürriyet Mahallesi": {
+    "nufus_2014": 46998,
+    "puan": 68.82942836449129,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bahçelievler__Zafer Mahallesi": {
+    "nufus_2014": 85757,
+    "puan": 65.18489774151618,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bahçelievler__Yenibosna Merkez Mahallesi": {
+    "nufus_2014": 32964,
+    "puan": 31.84363629336394,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Bahçelievler__Çobançeşme Mahallesi": {
+    "nufus_2014": 32906,
+    "puan": 65.4510550527086,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bahçelievler__Fevzi Çakmak Mahallesi": {
+    "nufus_2014": 26513,
+    "puan": 71.92903840011455,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bakırköy__Basınköy Mahallesi": {
+    "nufus_2014": 6056,
+    "puan": 54.11831370817569,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Bakırköy__Osmaniye Mahallesi": {
+    "nufus_2014": 23687,
+    "puan": 62.04179406882796,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bakırköy__Kartaltepe Mahallesi": {
+    "nufus_2014": 38495,
+    "puan": 80.57794556720968,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bakırköy__Zuhuratbaba Mahallesi": {
+    "nufus_2014": 21847,
+    "puan": 58.05626076843815,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Bakırköy__Yenimahalle Mahallesi": {
+    "nufus_2014": 7031,
+    "puan": 87.47872396758517,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bakırköy__Cevizlik Mahallesi": {
+    "nufus_2014": 5225,
+    "puan": 80.12403210170712,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bakırköy__Sakızağacı Mahallesi": {
+    "nufus_2014": 8351,
+    "puan": 82.37736652106112,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bakırköy__Zeytinlik Mahallesi": {
+    "nufus_2014": 5574,
+    "puan": 85.54487637884458,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bakırköy__Yeşilköy Mahallesi": {
+    "nufus_2014": 24472,
+    "puan": 6.288300364409969,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Bakırköy__Yeşilyurt Mahallesi": {
+    "nufus_2014": 7184,
+    "puan": 46.57483273034504,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Bakırköy__Şenlikköy Mahallesi": {
+    "nufus_2014": 27878,
+    "puan": 59.15385816909563,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Bayrampaşa__Vatan Mahallesi": {
+    "nufus_2014": 10646,
+    "puan": 78.53882340714466,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bayrampaşa__Yenidoğan Mahallesi": {
+    "nufus_2014": 18213,
+    "puan": 79.31252535626056,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bayrampaşa__Terazidere Mahallesi": {
+    "nufus_2014": 15396,
+    "puan": 71.30961518105335,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bayrampaşa__Altıntepsi Mahallesi": {
+    "nufus_2014": 27017,
+    "puan": 74.53584849051757,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bayrampaşa__İsmet Paşa Mahallesi": {
+    "nufus_2014": 14342,
+    "puan": 86.3786918620944,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bayrampaşa__Muratpaşa Mahallesi": {
+    "nufus_2014": 34476,
+    "puan": 78.6718119531675,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bayrampaşa__Kartaltepe Mahallesi": {
+    "nufus_2014": 44168,
+    "puan": 78.31487825287606,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bayrampaşa__Cevatpaşa Mahallesi": {
+    "nufus_2014": 18829,
+    "puan": 75.96087050725411,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bayrampaşa__Yıldırım Mahallesi": {
+    "nufus_2014": 50407,
+    "puan": 71.92733917352957,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bayrampaşa__Kocatepe Mahallesi": {
+    "nufus_2014": 20958,
+    "puan": 51.46169992001146,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Bağcılar__Güneşli Mahallesi": {
+    "nufus_2014": 45240,
+    "puan": 68.42207970194457,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bağcılar__Bağlar Mahallesi": {
+    "nufus_2014": 14081,
+    "puan": 72.55263769292738,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bağcılar__Yenigün Mahallesi": {
+    "nufus_2014": 23994,
+    "puan": 80.35994050300948,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bağcılar__Merkez Mahallesi": {
+    "nufus_2014": 26263,
+    "puan": 80.44035509358837,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bağcılar__Yıldıztepe Mahallesi": {
+    "nufus_2014": 41348,
+    "puan": 78.98057739543577,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bağcılar__100. Yıl Mahallesi": {
+    "nufus_2014": 50087,
+    "puan": 80.3093535162357,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bağcılar__Mahmutbey Mahallesi": {
+    "nufus_2014": 24028,
+    "puan": 51.33085901732386,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Bağcılar__Göztepe Mahallesi": {
+    "nufus_2014": 34942,
+    "puan": 52.132140476859625,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Bağcılar__Fatih Mahallesi": {
+    "nufus_2014": 46688,
+    "puan": 76.63799436790198,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bağcılar__Demirkapı Mahallesi": {
+    "nufus_2014": 57054,
+    "puan": 76.11234500295527,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bağcılar__Kemalpaşa Mahallesi": {
+    "nufus_2014": 35280,
+    "puan": 74.45151169283473,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bağcılar__Fevzi Çakmak Mahallesi": {
+    "nufus_2014": 35824,
+    "puan": 75.47307522426202,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bağcılar__Yenimahalle Mahallesi": {
+    "nufus_2014": 36284,
+    "puan": 83.3050784235477,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bağcılar__Yavuz Selim Mahallesi": {
+    "nufus_2014": 29550,
+    "puan": 77.65645186022978,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bağcılar__Kirazlı Mahallesi": {
+    "nufus_2014": 43524,
+    "puan": 81.62882592369718,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bağcılar__İnönü Mahallesi": {
+    "nufus_2014": 25415,
+    "puan": 85.69116777324554,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bağcılar__Sancaktepe Mahallesi": {
+    "nufus_2014": 19247,
+    "puan": 82.04240438390853,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bağcılar__Çınar Mahallesi": {
+    "nufus_2014": 37560,
+    "puan": 86.02227660265096,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bağcılar__Barbaros Mahallesi": {
+    "nufus_2014": 21721,
+    "puan": 73.56958858504382,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Bağcılar__Hürriyet Mahallesi": {
+    "nufus_2014": 24558,
+    "puan": 74.89560108309662,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Başakşehir__Başak Mahallesi": {
+    "nufus_2014": 68585,
+    "puan": 44.84496131299094,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Başakşehir__Ziya Gökalp Mahallesi": {
+    "nufus_2014": 19249,
+    "puan": 11.444980138188283,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Başakşehir__Başakşehir Mahallesi": {
+    "nufus_2014": 46068,
+    "puan": 37.7101057602265,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Başakşehir__Güvercintepe Mahallesi": {
+    "nufus_2014": 49334,
+    "puan": 33.727330258093694,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Başakşehir__İkitelli OSB Mahallesi": {
+    "nufus_2014": 59,
+    "puan": 29.01616500861756,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Başakşehir__Altınşehir Mahallesi": {
+    "nufus_2014": 13218,
+    "puan": 48.34355400661819,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Başakşehir__Kayabaşı Mahallesi": {
+    "nufus_2014": 57410,
+    "puan": 33.00760642512887,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Başakşehir__Şahintepe Mahallesi": {
+    "nufus_2014": 36388,
+    "puan": 9.22315281401679,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Başakşehir__Bahçeşehir 2. Kısım Mahallesi": {
+    "nufus_2014": 35467,
+    "puan": 36.36554034914451,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Başakşehir__Bahçeşehir 1. Kısım Mahallesi": {
+    "nufus_2014": 15189,
+    "puan": 26.807409751004197,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Göksu Mahallesi": {
+    "nufus_2014": 2975,
+    "puan": 57.400303994655566,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__İshaklı Mahallesi": {
+    "nufus_2014": 1268,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Kılıçlı Mahallesi": {
+    "nufus_2014": 536,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Bozhane Mahallesi": {
+    "nufus_2014": 464,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Polonezköy Mahallesi": {
+    "nufus_2014": 409,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Öğümce Mahallesi": {
+    "nufus_2014": 456,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Göllü Mahallesi": {
+    "nufus_2014": 249,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Paşamandıra Mahallesi": {
+    "nufus_2014": 990,
+    "puan": 1.4004294210899706,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Riva Mahallesi": {
+    "nufus_2014": 1935,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Alibahadır Mahallesi": {
+    "nufus_2014": 758,
+    "puan": 2.0780424662128203,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Görele Mahallesi": {
+    "nufus_2014": 2022,
+    "puan": 4.954364297878555,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Mahmutşevketpaşa Mahallesi": {
+    "nufus_2014": 1754,
+    "puan": 1.409288397233846,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Anadolufeneri Mahallesi": {
+    "nufus_2014": 791,
+    "puan": 2.8529474814987057,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Kaynarca Mahallesi": {
+    "nufus_2014": 538,
+    "puan": 5.557215626006898,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Anadolu Kavağı Mahallesi": {
+    "nufus_2014": 2338,
+    "puan": 3.807647732012643,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Tokatköy Mahallesi": {
+    "nufus_2014": 15192,
+    "puan": 10.192462008078605,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Akbaba Mahallesi": {
+    "nufus_2014": 2707,
+    "puan": 9.405212802102945,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Merkez Mahallesi": {
+    "nufus_2014": 6137,
+    "puan": 13.85894675424219,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Elmalı Mahallesi": {
+    "nufus_2014": 2764,
+    "puan": 8.850495672729943,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Zerzavatçı Mahallesi": {
+    "nufus_2014": 903,
+    "puan": 9.834285534346616,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Örnekköy Mahallesi": {
+    "nufus_2014": 3729,
+    "puan": 8.970211250656348,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Dereseki Mahallesi": {
+    "nufus_2014": 1455,
+    "puan": 4.795801799240789,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Ortaçeşme Mahallesi": {
+    "nufus_2014": 8150,
+    "puan": 60.72225419937415,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beykoz__Çamlıbahçe Mahallesi": {
+    "nufus_2014": 6322,
+    "puan": 60.92955764261866,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beykoz__Yalıköy Mahallesi": {
+    "nufus_2014": 5477,
+    "puan": 49.576682141042475,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Gümüşsuyu Mahallesi": {
+    "nufus_2014": 14788,
+    "puan": 40.5401774800091,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__İncirköy Mahallesi": {
+    "nufus_2014": 18347,
+    "puan": 58.065727378609324,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Acarlar Mahallesi": {
+    "nufus_2014": 7138,
+    "puan": 5.261656255997584,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Paşabahçe Mahallesi": {
+    "nufus_2014": 3946,
+    "puan": 61.160964996864095,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beykoz__Soğuksu Mahallesi": {
+    "nufus_2014": 11122,
+    "puan": 26.764064340128595,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Göztepe Mahallesi": {
+    "nufus_2014": 7701,
+    "puan": 34.19268157175629,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Yeni Mahalle Mahallesi": {
+    "nufus_2014": 19381,
+    "puan": 31.207069498123158,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Baklacı Mahallesi": {
+    "nufus_2014": 3097,
+    "puan": 2.9753716693595926,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Fatih Mahallesi": {
+    "nufus_2014": 4240,
+    "puan": 8.849959764217404,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Rüzgarlıbahçe Mahallesi": {
+    "nufus_2014": 7847,
+    "puan": 29.630682138336745,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Anadolu Hisarı Mahallesi": {
+    "nufus_2014": 2485,
+    "puan": 50.899699242741754,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Kanlıca Mahallesi": {
+    "nufus_2014": 4310,
+    "puan": 32.06022556174427,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Çubuklu Mahallesi": {
+    "nufus_2014": 21571,
+    "puan": 56.4078593467352,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Çiğdem Mahallesi": {
+    "nufus_2014": 11742,
+    "puan": 48.58869090271144,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Kavacık Mahallesi": {
+    "nufus_2014": 22242,
+    "puan": 55.68524911675122,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Yavuz Selim Mahallesi": {
+    "nufus_2014": 4891,
+    "puan": 2.778354739520954,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beykoz__Çengeldere Mahallesi": {
+    "nufus_2014": 4903,
+    "puan": 4.733951853526466,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beylikdüzü__Gürpınar Mahallesi": {
+    "nufus_2014": 17496,
+    "puan": 35.95260652024863,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Beylikdüzü__Yakuplu Mahallesi": {
+    "nufus_2014": 33916,
+    "puan": 14.866504503121543,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Beylikdüzü__Marmara Mahallesi": {
+    "nufus_2014": 24380,
+    "puan": 42.5227230562154,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Beylikdüzü__Adnan Kahveci Mahallesi": {
+    "nufus_2014": 66481,
+    "puan": 65.31500806800352,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beylikdüzü__Dereağzı Mahallesi": {
+    "nufus_2014": 8214,
+    "puan": 14.541080981018057,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beylikdüzü__Büyükşehir Mahallesi": {
+    "nufus_2014": 20894,
+    "puan": 71.67157522853446,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beylikdüzü__Cumhuriyet Mahallesi": {
+    "nufus_2014": 19187,
+    "puan": 63.144569483978984,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beylikdüzü__Barış Mahallesi": {
+    "nufus_2014": 50605,
+    "puan": 61.35656135430733,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beylikdüzü__Sahil Mahallesi": {
+    "nufus_2014": 3896,
+    "puan": 12.401784870078865,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beylikdüzü__Kavaklı Mahallesi": {
+    "nufus_2014": 17394,
+    "puan": 51.33171448667689,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Beyoğlu__Bereketzade Mahallesi": {
+    "nufus_2014": 370,
+    "puan": 82.72912588054665,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Emekyemez Mahallesi": {
+    "nufus_2014": 120,
+    "puan": 78.88540003288999,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Kemankeş Karamustafa Paşa Mahallesi": {
+    "nufus_2014": 141,
+    "puan": 85.18176019830753,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Arap Cami Mahallesi": {
+    "nufus_2014": 167,
+    "puan": 80.85618552699799,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Şahkulu Mahallesi": {
+    "nufus_2014": 966,
+    "puan": 87.90863220449889,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Hacımimi Mahallesi": {
+    "nufus_2014": 1376,
+    "puan": 93.57676682386193,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Müeyyedzade Mahallesi": {
+    "nufus_2014": 549,
+    "puan": 87.93057585820607,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Kılıçali Paşa Mahallesi": {
+    "nufus_2014": 2669,
+    "puan": 84.29299307475314,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Firuzağa Mahallesi": {
+    "nufus_2014": 4127,
+    "puan": 86.53231673897935,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Tomtom Mahallesi": {
+    "nufus_2014": 2748,
+    "puan": 86.69568905639733,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Asmalı Mescit Mahallesi": {
+    "nufus_2014": 482,
+    "puan": 91.22833749107774,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Evliya Çelebi Mahallesi": {
+    "nufus_2014": 289,
+    "puan": 89.11448326226683,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Bedrettin Mahallesi": {
+    "nufus_2014": 870,
+    "puan": 54.82566053100918,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beyoğlu__Katip Mustafa Çelebi Mahallesi": {
+    "nufus_2014": 840,
+    "puan": 90.14627081133027,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Cihangir Mahallesi": {
+    "nufus_2014": 3658,
+    "puan": 86.1782563186901,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Gümüşsuyu Mahallesi": {
+    "nufus_2014": 2300,
+    "puan": 79.69235925393501,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Ömer Avni Mahallesi": {
+    "nufus_2014": 2182,
+    "puan": 78.66690044241534,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Pürtelaş Hasan Efendi Mahallesi": {
+    "nufus_2014": 1979,
+    "puan": 90.98592729496332,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Yenişehir Mahallesi": {
+    "nufus_2014": 5782,
+    "puan": 69.88056476317561,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Bostan Mahallesi": {
+    "nufus_2014": 2483,
+    "puan": 78.71280079187193,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Kalyoncu Kulluğu Mahallesi": {
+    "nufus_2014": 3471,
+    "puan": 83.24656237579076,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Çukur Mahallesi": {
+    "nufus_2014": 2990,
+    "puan": 77.90551751426172,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Bülbül Mahallesi": {
+    "nufus_2014": 4225,
+    "puan": 77.53436960696332,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Kocatepe Mahallesi": {
+    "nufus_2014": 2039,
+    "puan": 83.6961556514539,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Şehit Muhtar Mahallesi": {
+    "nufus_2014": 1519,
+    "puan": 82.80305224391763,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Hüseyinağa Mahallesi": {
+    "nufus_2014": 304,
+    "puan": 89.54862564062618,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Kamer Hatun Mahallesi": {
+    "nufus_2014": 878,
+    "puan": 73.75134186209193,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Yahya Kahya Mahallesi": {
+    "nufus_2014": 3650,
+    "puan": 77.13517650678057,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Çatma Mescit Mahallesi": {
+    "nufus_2014": 2204,
+    "puan": 81.62151344524001,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Kuloğlu Mahallesi": {
+    "nufus_2014": 1457,
+    "puan": 86.9488982654046,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Camiikebir Mahallesi": {
+    "nufus_2014": 2919,
+    "puan": 61.61329294484763,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Küçük Piyale Mahallesi": {
+    "nufus_2014": 9257,
+    "puan": 68.04987112729395,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__İstiklal Mahallesi": {
+    "nufus_2014": 5559,
+    "puan": 56.67424993796705,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beyoğlu__Hacıahmet Mahallesi": {
+    "nufus_2014": 14927,
+    "puan": 68.10516854828329,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Sururi Mehmet Efendi Mahallesi": {
+    "nufus_2014": 4540,
+    "puan": 79.08174381688872,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Kaptanpaşa Mahallesi": {
+    "nufus_2014": 19707,
+    "puan": 65.18640796301104,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Keçeci Piri Mahallesi": {
+    "nufus_2014": 14644,
+    "puan": 68.62973626661815,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Kulaksız Mahallesi": {
+    "nufus_2014": 9706,
+    "puan": 62.209257709899944,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Sütlüce Mahallesi": {
+    "nufus_2014": 12539,
+    "puan": 54.15524918932559,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Beyoğlu__Halıcıoğlu Mahallesi": {
+    "nufus_2014": 13720,
+    "puan": 77.21651215521408,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Piri Paşa Mahallesi": {
+    "nufus_2014": 14888,
+    "puan": 72.96360935579413,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Örnektepe Mahallesi": {
+    "nufus_2014": 11178,
+    "puan": 48.3361629355035,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beyoğlu__Fetihtepe Mahallesi": {
+    "nufus_2014": 16718,
+    "puan": 72.53653164056558,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beyoğlu__Piyalepaşa Mahallesi": {
+    "nufus_2014": 24145,
+    "puan": 69.01438948327967,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beşiktaş__Vişnezade Mahallesi": {
+    "nufus_2014": 8102,
+    "puan": 59.97714691019258,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beşiktaş__Muradiye Mahallesi": {
+    "nufus_2014": 5161,
+    "puan": 69.7222990530376,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beşiktaş__Türkali Mahallesi": {
+    "nufus_2014": 10939,
+    "puan": 76.80806943393327,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beşiktaş__Sinanpaşa Mahallesi": {
+    "nufus_2014": 2525,
+    "puan": 72.51957144547377,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beşiktaş__Cihannüma Mahallesi": {
+    "nufus_2014": 4031,
+    "puan": 75.3926963670076,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beşiktaş__Abbasağa Mahallesi": {
+    "nufus_2014": 5502,
+    "puan": 75.73543461368455,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beşiktaş__Gayrettepe Mahallesi": {
+    "nufus_2014": 14100,
+    "puan": 81.07636388743288,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beşiktaş__Balmumcu Mahallesi": {
+    "nufus_2014": 3399,
+    "puan": 59.89173784017206,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beşiktaş__Dikilitaş Mahallesi": {
+    "nufus_2014": 17305,
+    "puan": 72.03377224940141,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beşiktaş__Yıldız Mahallesi": {
+    "nufus_2014": 5626,
+    "puan": 66.94774687804218,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beşiktaş__Mecidiye Mahallesi": {
+    "nufus_2014": 11164,
+    "puan": 63.686736199489594,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beşiktaş__Ortaköy Mahallesi": {
+    "nufus_2014": 9617,
+    "puan": 63.04790213680927,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beşiktaş__Levazım Mahallesi": {
+    "nufus_2014": 5853,
+    "puan": 49.37567897739486,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beşiktaş__Ulus Mahallesi": {
+    "nufus_2014": 7338,
+    "puan": 59.48508764551207,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beşiktaş__Nisbetiye Mahallesi": {
+    "nufus_2014": 12442,
+    "puan": 49.139873471714886,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Beşiktaş__Kültür Mahallesi": {
+    "nufus_2014": 4798,
+    "puan": 57.70698848065654,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beşiktaş__Arnavutköy Mahallesi": {
+    "nufus_2014": 4220,
+    "puan": 69.88376441610765,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beşiktaş__Kuruçeşme Mahallesi": {
+    "nufus_2014": 3310,
+    "puan": 53.07879664277255,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Beşiktaş__Konaklar Mahallesi": {
+    "nufus_2014": 16504,
+    "puan": 45.32993984667136,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Beşiktaş__Levent Mahallesi": {
+    "nufus_2014": 3180,
+    "puan": 66.9302291757752,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beşiktaş__Akat Mahallesi": {
+    "nufus_2014": 15582,
+    "puan": 58.018410318841774,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Beşiktaş__Bebek Mahallesi": {
+    "nufus_2014": 5847,
+    "puan": 62.408919313213104,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Beşiktaş__Etiler Mahallesi": {
+    "nufus_2014": 12248,
+    "puan": 65.54987445588876,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Büyükçekmece__Ahmediye Mahallesi": {
+    "nufus_2014": 1226,
+    "puan": 2.897644550173795,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Büyükçekmece__Celaliye Mahallesi": {
+    "nufus_2014": 4925,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Büyükçekmece__Kamiloba Mahallesi": {
+    "nufus_2014": 6067,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Büyükçekmece__Kumburgaz Mahallesi": {
+    "nufus_2014": 5953,
+    "puan": 5.761953821786383,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Büyükçekmece__Yenimahalle Mahallesi": {
+    "nufus_2014": 1747,
+    "puan": 4.686478028775797,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Büyükçekmece__Bahçelievler Mahallesi": {
+    "nufus_2014": 3123,
+    "puan": 2.6091443223989774,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Büyükçekmece__Türkoba Mahallesi": {
+    "nufus_2014": 12148,
+    "puan": 7.2299020733476365,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Büyükçekmece__Güzelce Mahallesi": {
+    "nufus_2014": 5917,
+    "puan": 17.86535660338093,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Büyükçekmece__Mimarsinan Mahallesi": {
+    "nufus_2014": 8115,
+    "puan": 39.294899505520874,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Büyükçekmece__Murat Çesme Mahallesi": {
+    "nufus_2014": 13552,
+    "puan": 54.36275043393657,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Büyükçekmece__Sinanoba Mahallesi": {
+    "nufus_2014": 13685,
+    "puan": 49.58891936112129,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Büyükçekmece__Mimaroba Mahallesi": {
+    "nufus_2014": 17423,
+    "puan": 66.23079501924417,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Büyükçekmece__Ekinoba Mahallesi": {
+    "nufus_2014": 10985,
+    "puan": 64.16063744199417,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Büyükçekmece__Ulus Mahallesi": {
+    "nufus_2014": 15166,
+    "puan": 4.100655661497159,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Büyükçekmece__Hürriyet Mahallesi": {
+    "nufus_2014": 18693,
+    "puan": 7.1916582267410165,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Büyükçekmece__Karaağaç Mahallesi": {
+    "nufus_2014": 1940,
+    "puan": 1.0793516484456447,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Büyükçekmece__Alkent 2000 Mahallesi": {
+    "nufus_2014": 3765,
+    "puan": 1.7255045308761874,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Büyükçekmece__Çakmaklı Mahallesi": {
+    "nufus_2014": 4622,
+    "puan": 10.352322723422414,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Büyükçekmece__19 Mayıs Mahallesi": {
+    "nufus_2014": 8337,
+    "puan": 1.1497896042117803,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Büyükçekmece__Dizdariye Mahallesi": {
+    "nufus_2014": 6998,
+    "puan": 52.371483136091285,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Büyükçekmece__Pınartepe Mahallesi": {
+    "nufus_2014": 15074,
+    "puan": 42.355719520827364,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Büyükçekmece__Fatih Mahallesi": {
+    "nufus_2014": 19027,
+    "puan": 59.62954959937237,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Büyükçekmece__Cumhuriyet Mahallesi": {
+    "nufus_2014": 6663,
+    "puan": 46.921211867152195,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Büyükçekmece__Atatürk Mahallesi": {
+    "nufus_2014": 18173,
+    "puan": 53.62903509987059,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Esenler__Çifte Havuzlar Mahallesi": {
+    "nufus_2014": 2709,
+    "puan": 53.58686361250491,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Esenler__Davutpaşa Mahallesi": {
+    "nufus_2014": 16751,
+    "puan": 77.86658517308211,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Esenler__Namık Kemal Mahallesi": {
+    "nufus_2014": 16647,
+    "puan": 84.51011471201691,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Esenler__Yavuz Selim Mahallesi": {
+    "nufus_2014": 3878,
+    "puan": 84.23539298847544,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Esenler__Fevzi Çakmak Mahallesi": {
+    "nufus_2014": 33845,
+    "puan": 72.10082534930437,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Esenler__Mimar Sinan Mahallesi": {
+    "nufus_2014": 12918,
+    "puan": 83.448636738627,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Esenler__Nine Hatun Mahallesi": {
+    "nufus_2014": 44209,
+    "puan": 74.36218153433428,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Esenler__Menderes Mahallesi": {
+    "nufus_2014": 33128,
+    "puan": 79.19741472675864,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Esenler__Fatih Mahallesi": {
+    "nufus_2014": 46035,
+    "puan": 76.15115527016748,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Esenler__Kazım Karabekir Mahallesi": {
+    "nufus_2014": 36362,
+    "puan": 71.7187161331554,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Esenler__Tuna Mahallesi": {
+    "nufus_2014": 34874,
+    "puan": 69.48113709518177,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Esenler__Kemer Mahallesi": {
+    "nufus_2014": 22140,
+    "puan": 51.0314469189806,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Esenler__Birlik Mahallesi": {
+    "nufus_2014": 28837,
+    "puan": 65.78252221997354,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Esenler__Turgut Reis Mahallesi": {
+    "nufus_2014": 48251,
+    "puan": 67.39729647100266,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Esenler__Oruçreis Mahallesi": {
+    "nufus_2014": 46802,
+    "puan": 44.22548490097928,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Esenyurt__Esenkent Mahallesi": {
+    "nufus_2014": 25292,
+    "puan": 59.615486382448495,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Esenyurt__Ardıçlı Mahallesi": {
+    "nufus_2014": 32734,
+    "puan": 46.329909440101375,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Esenyurt__Akçaburgaz Mahallesi": {
+    "nufus_2014": 12660,
+    "puan": 12.875582562120918,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Esenyurt__Yenikent Mahallesi": {
+    "nufus_2014": 42152,
+    "puan": 49.14780840198898,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Esenyurt__Atatürk Mahallesi": {
+    "nufus_2014": 65785,
+    "puan": 22.078554408745937,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Esenyurt__İncirtepe Mahallesi": {
+    "nufus_2014": 31914,
+    "puan": 55.592702297566674,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Esenyurt__İnönü Mahallesi": {
+    "nufus_2014": 39455,
+    "puan": 66.61656295472991,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Esenyurt__Namık Kemal Mahallesi": {
+    "nufus_2014": 22262,
+    "puan": 63.8984068720654,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Esenyurt__Saadetdere Mahallesi": {
+    "nufus_2014": 41103,
+    "puan": 67.49162750661404,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Esenyurt__Örnek Mahallesi": {
+    "nufus_2014": 55655,
+    "puan": 50.79079845406284,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Esenyurt__Cumhuriyet Mahallesi": {
+    "nufus_2014": 20068,
+    "puan": 80.45490937013439,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Esenyurt__Güzelyurt Mahallesi": {
+    "nufus_2014": 25254,
+    "puan": 63.95767508829562,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Esenyurt__Pınar Mahallesi": {
+    "nufus_2014": 30146,
+    "puan": 53.90419933436985,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Esenyurt__İstiklal Mahallesi": {
+    "nufus_2014": 70156,
+    "puan": 61.69420223788054,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Esenyurt__Mehterçeşme Mahallesi": {
+    "nufus_2014": 47888,
+    "puan": 62.32077108718272,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Esenyurt__Yeşilkent Mahallesi": {
+    "nufus_2014": 19988,
+    "puan": 55.61968527583981,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Esenyurt__Merkez Mahallesi": {
+    "nufus_2014": 24660,
+    "puan": 64.69695547561442,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Esenyurt__Fatih Mahallesi": {
+    "nufus_2014": 41108,
+    "puan": 61.972774323464996,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Esenyurt__Talatpaşa Mahallesi": {
+    "nufus_2014": 28351,
+    "puan": 52.32694533203494,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Fatih__Ayvansaray Mahallesi": {
+    "nufus_2014": 18504,
+    "puan": 80.06038883492863,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Balat Mahallesi": {
+    "nufus_2014": 15341,
+    "puan": 78.43278128011114,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Derviş Ali Mahallesi": {
+    "nufus_2014": 19825,
+    "puan": 83.14853575464112,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Atikali Mahallesi": {
+    "nufus_2014": 14969,
+    "puan": 71.92012126819502,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Yavuz Sultan Selim Mahallesi": {
+    "nufus_2014": 18948,
+    "puan": 89.4915732216603,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Karagümrük Mahallesi": {
+    "nufus_2014": 11230,
+    "puan": 84.39747545555336,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Hırka-i Şerif Mahallesi": {
+    "nufus_2014": 24539,
+    "puan": 77.94661258111671,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Topkapı Mahallesi": {
+    "nufus_2014": 11332,
+    "puan": 81.55020317878152,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Şehremini Mahallesi": {
+    "nufus_2014": 22117,
+    "puan": 86.02745398719335,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Mevlanakapı Mahallesi": {
+    "nufus_2014": 20137,
+    "puan": 79.78560055588558,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Seyyid Ömer Mahallesi": {
+    "nufus_2014": 26258,
+    "puan": 82.0425973886252,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Silivrikapı Mahallesi": {
+    "nufus_2014": 16997,
+    "puan": 77.5236305562666,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Sümbül Efendi Mahallesi": {
+    "nufus_2014": 17428,
+    "puan": 73.02871297405879,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Koca Mustafapaşa Mahallesi": {
+    "nufus_2014": 21651,
+    "puan": 86.89349017522599,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Yedikule Mahallesi": {
+    "nufus_2014": 17445,
+    "puan": 79.29805268535426,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Cerrahpaşa Mahallesi": {
+    "nufus_2014": 9368,
+    "puan": 70.33918494380383,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Haseki Sultan Mahallesi": {
+    "nufus_2014": 10145,
+    "puan": 86.98624965688141,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Molla Gürani Mahallesi": {
+    "nufus_2014": 14449,
+    "puan": 90.40857351452165,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Akşemsettin Mahallesi": {
+    "nufus_2014": 21066,
+    "puan": 89.94679456901504,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Ali Kuşçu Mahallesi": {
+    "nufus_2014": 11121,
+    "puan": 84.86669089288525,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Cibali Mahallesi": {
+    "nufus_2014": 8507,
+    "puan": 83.02841112037999,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Zeyrek Mahallesi": {
+    "nufus_2014": 14711,
+    "puan": 77.97909409849358,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__İskenderpaşa Mahallesi": {
+    "nufus_2014": 13526,
+    "puan": 86.654045966857,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Aksaray Mahallesi": {
+    "nufus_2014": 9795,
+    "puan": 54.25650952726323,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Fatih__Katip Kasım Mahallesi": {
+    "nufus_2014": 1938,
+    "puan": 78.97140361876994,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Mesihpaşa Mahallesi": {
+    "nufus_2014": 132,
+    "puan": 86.21836333565771,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Kemalpaşa Mahallesi": {
+    "nufus_2014": 383,
+    "puan": 87.46294944377041,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Kalenderhane Mahallesi": {
+    "nufus_2014": 1558,
+    "puan": 84.5750329839952,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Molla Hüsrev Mahallesi": {
+    "nufus_2014": 1549,
+    "puan": 86.9786155148799,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Hacı Kadın Mahallesi": {
+    "nufus_2014": 461,
+    "puan": 79.81984706637384,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Hoca Gıyasettin Mahallesi": {
+    "nufus_2014": 928,
+    "puan": 79.95627758179037,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Yavuz Sinan Mahallesi": {
+    "nufus_2014": 237,
+    "puan": 77.34059052025484,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Demirtaş Mahallesi": {
+    "nufus_2014": 331,
+    "puan": 80.90289272478442,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Sarıdemir Mahallesi": {
+    "nufus_2014": 13,
+    "puan": 81.30558394899876,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Süleymaniye Mahallesi": {
+    "nufus_2014": 471,
+    "puan": 72.82250718438438,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Balabanağa Mahallesi": {
+    "nufus_2014": 95,
+    "puan": 94.77964188054898,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Nişanca Mahallesi": {
+    "nufus_2014": 5607,
+    "puan": 74.690317723373,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Tahtakale Mahallesi": {
+    "nufus_2014": 20,
+    "puan": 82.12829126227527,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Rüstempaşa Mahallesi": {
+    "nufus_2014": 37,
+    "puan": 87.39888789724567,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Mercan Mahallesi": {
+    "nufus_2014": 55,
+    "puan": 80.69698569317485,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Taya Hatun Mahallesi": {
+    "nufus_2014": 149,
+    "puan": 81.319024476673,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Beyazıt Mahallesi": {
+    "nufus_2014": 51,
+    "puan": 80.38661283801696,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Mimar Kemalettin Mahallesi": {
+    "nufus_2014": 235,
+    "puan": 85.44235746531655,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Saraç İshak Mahallesi": {
+    "nufus_2014": 1158,
+    "puan": 78.32448711730665,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Mimar Hayrettin Mahallesi": {
+    "nufus_2014": 679,
+    "puan": 84.58800630888591,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Muhsine Hatun Mahallesi": {
+    "nufus_2014": 2414,
+    "puan": 75.16923944490324,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Şehsuvar Bey Mahallesi": {
+    "nufus_2014": 2599,
+    "puan": 85.44028089000412,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Emin Sinan Mahallesi": {
+    "nufus_2014": 1230,
+    "puan": 87.2675162845779,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Molla Fenari Mahallesi": {
+    "nufus_2014": 107,
+    "puan": 85.84450590861803,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Hobyar Mahallesi": {
+    "nufus_2014": 61,
+    "puan": 87.76897185783088,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Sultan Ahmet Mahallesi": {
+    "nufus_2014": 928,
+    "puan": 75.86417497352251,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Küçük Ayasofya Mahallesi": {
+    "nufus_2014": 2965,
+    "puan": 78.87436776635175,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Binbirdirek Mahallesi": {
+    "nufus_2014": 1900,
+    "puan": 87.39784969764217,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Alemdar Mahallesi": {
+    "nufus_2014": 241,
+    "puan": 90.54677578561412,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Hocapaşa Mahallesi": {
+    "nufus_2014": 222,
+    "puan": 80.91370112242966,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Cankurtaran Mahallesi": {
+    "nufus_2014": 1069,
+    "puan": 65.77935293168471,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Fatih__Sururi Mahallesi": {
+    "nufus_2014": 34,
+    "puan": 75.49001369003243,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Gaziosmanpaşa__Yıldıztabya Mahallesi": {
+    "nufus_2014": 25605,
+    "puan": 56.47010491949894,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Gaziosmanpaşa__Pazariçi Mahallesi": {
+    "nufus_2014": 12706,
+    "puan": 61.51262662962801,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Gaziosmanpaşa__Karlıtepe Mahallesi": {
+    "nufus_2014": 19295,
+    "puan": 67.31223882985287,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Gaziosmanpaşa__Yenidoğan Mahallesi": {
+    "nufus_2014": 9116,
+    "puan": 60.77795186096248,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Gaziosmanpaşa__Sarıgöl Mahallesi": {
+    "nufus_2014": 24470,
+    "puan": 67.91008566939117,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Gaziosmanpaşa__Merkez Mahallesi": {
+    "nufus_2014": 29320,
+    "puan": 82.06860327912676,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Gaziosmanpaşa__Bağlarbaşı Mahallesi": {
+    "nufus_2014": 29838,
+    "puan": 64.27586152307163,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Gaziosmanpaşa__Karadeniz Mahallesi": {
+    "nufus_2014": 72182,
+    "puan": 76.11711726957151,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Gaziosmanpaşa__Barbaros Hayrettin Paşa Mahallesi": {
+    "nufus_2014": 51246,
+    "puan": 72.02067532784908,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Gaziosmanpaşa__Hürriyet Mahallesi": {
+    "nufus_2014": 28624,
+    "puan": 78.25987945562139,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Gaziosmanpaşa__Şemsipaşa Mahallesi": {
+    "nufus_2014": 23646,
+    "puan": 79.59967898783111,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Gaziosmanpaşa__Karayolları Mahallesi": {
+    "nufus_2014": 41625,
+    "puan": 66.27586361063219,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Gaziosmanpaşa__Mevlana Mahallesi": {
+    "nufus_2014": 23015,
+    "puan": 72.53961696120899,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Gaziosmanpaşa__Fevzi Çakmak Mahallesi": {
+    "nufus_2014": 22204,
+    "puan": 72.07632491988723,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Gaziosmanpaşa__Kazım Karabekir Mahallesi": {
+    "nufus_2014": 48175,
+    "puan": 67.86433327397359,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Güngören__Haznedar Mahallesi": {
+    "nufus_2014": 21919,
+    "puan": 79.04907879935139,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Güngören__Abdurrahman Nafiz Gürman Mahallesi": {
+    "nufus_2014": 22847,
+    "puan": 70.8312103653236,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Güngören__Mehmet Nesih Özmen Mahallesi": {
+    "nufus_2014": 10024,
+    "puan": 68.98391232683672,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Güngören__Tozkoparan Mahallesi": {
+    "nufus_2014": 19908,
+    "puan": 73.9798581461579,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Güngören__Sanayi Mahallesi": {
+    "nufus_2014": 13933,
+    "puan": 63.96963084769739,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Güngören__Gençosman Mahallesi": {
+    "nufus_2014": 39626,
+    "puan": 66.34956573795795,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Güngören__Güven Mahallesi": {
+    "nufus_2014": 18217,
+    "puan": 76.11115006823962,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Güngören__Mareşal Çakmak Mahallesi": {
+    "nufus_2014": 32903,
+    "puan": 73.03427680246472,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Güngören__Akıncılar Mahallesi": {
+    "nufus_2014": 21702,
+    "puan": 84.1976293754481,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Güngören__Güneştepe Mahallesi": {
+    "nufus_2014": 52800,
+    "puan": 83.05746643692103,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Güngören__Merkez Mahallesi": {
+    "nufus_2014": 49492,
+    "puan": 79.4477776446158,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kadıköy__Kozyatağı Mahallesi": {
+    "nufus_2014": 36358,
+    "puan": 83.50113159276651,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kadıköy__Bostancı Mahallesi": {
+    "nufus_2014": 34140,
+    "puan": 81.42496606549281,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kadıköy__Suadiye Mahallesi": {
+    "nufus_2014": 24345,
+    "puan": 74.9122157972408,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kadıköy__Rasimpaşa Mahallesi": {
+    "nufus_2014": 13900,
+    "puan": 64.5279368549178,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kadıköy__Osmanağa Mahallesi": {
+    "nufus_2014": 8133,
+    "puan": 84.75262654509451,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kadıköy__Caferağa Mahallesi": {
+    "nufus_2014": 24312,
+    "puan": 79.68701502876992,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kadıköy__Koşuyolu Mahallesi": {
+    "nufus_2014": 8194,
+    "puan": 78.73437826885888,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kadıköy__Hasanpaşa Mahallesi": {
+    "nufus_2014": 15364,
+    "puan": 81.65688286100877,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kadıköy__Acıbadem Mahallesi": {
+    "nufus_2014": 30496,
+    "puan": 80.04310857761115,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kadıköy__Zühtüpaşa Mahallesi": {
+    "nufus_2014": 8022,
+    "puan": 67.72574327275937,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kadıköy__Eğitim Mahallesi": {
+    "nufus_2014": 13966,
+    "puan": 74.44601045172404,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kadıköy__Fikirtepe Mahallesi": {
+    "nufus_2014": 13896,
+    "puan": 82.65806162082042,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kadıköy__Feneryolu Mahallesi": {
+    "nufus_2014": 25679,
+    "puan": 80.04215101500074,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kadıköy__Fenerbahçe Mahallesi": {
+    "nufus_2014": 19337,
+    "puan": 70.24016815172662,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kadıköy__Dumlupınar Mahallesi": {
+    "nufus_2014": 15327,
+    "puan": 67.99635281054552,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kadıköy__Göztepe Mahallesi": {
+    "nufus_2014": 37190,
+    "puan": 78.05780767504348,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kadıköy__Merdivenköy Mahallesi": {
+    "nufus_2014": 36335,
+    "puan": 73.018776972564,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kadıköy__Caddebostan Mahallesi": {
+    "nufus_2014": 19090,
+    "puan": 75.90066502788525,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kadıköy__Sahrayıcedit Mahallesi": {
+    "nufus_2014": 32163,
+    "puan": 73.1808687815839,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kadıköy__19 Mayıs Mahallesi": {
+    "nufus_2014": 32058,
+    "puan": 81.08798607444194,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kadıköy__Erenköy Mahallesi": {
+    "nufus_2014": 34266,
+    "puan": 80.62945378998832,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kartal__Orhantepe Mahallesi": {
+    "nufus_2014": 29927,
+    "puan": 59.136416991636665,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Kartal__Kordonboyu Mahallesi": {
+    "nufus_2014": 12134,
+    "puan": 56.36760206921255,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Kartal__Atalar Mahallesi": {
+    "nufus_2014": 30711,
+    "puan": 77.88432869334088,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kartal__Cevizli Mahallesi": {
+    "nufus_2014": 27857,
+    "puan": 64.62521575820789,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kartal__Petrol İş Mahallesi": {
+    "nufus_2014": 29550,
+    "puan": 78.90744424428222,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kartal__Esentepe Mahallesi": {
+    "nufus_2014": 26737,
+    "puan": 62.171679548506226,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kartal__Yukarı Mahallesi": {
+    "nufus_2014": 7965,
+    "puan": 78.61522675309543,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kartal__Karlıktepe Mahallesi": {
+    "nufus_2014": 29060,
+    "puan": 70.90924716978944,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kartal__Çavuşoğlu Mahallesi": {
+    "nufus_2014": 14262,
+    "puan": 66.6308663304696,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kartal__Yunus Mahallesi": {
+    "nufus_2014": 14983,
+    "puan": 59.48999522070072,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Kartal__Yalı Mahallesi": {
+    "nufus_2014": 10688,
+    "puan": 70.32994976878969,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kartal__Cumhuriyet Mahallesi": {
+    "nufus_2014": 19329,
+    "puan": 74.10963140880531,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kartal__Orta Mahallesi": {
+    "nufus_2014": 17667,
+    "puan": 68.48876742867827,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kartal__Soğanlık Yeni Mahallesi": {
+    "nufus_2014": 25635,
+    "puan": 48.35945072229137,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Kartal__Gümüşpınar Mahallesi": {
+    "nufus_2014": 25245,
+    "puan": 66.01705603106,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kartal__Hürriyet Mahallesi": {
+    "nufus_2014": 45910,
+    "puan": 63.003262662679816,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kartal__Uğur Mumcu Mahallesi": {
+    "nufus_2014": 40176,
+    "puan": 69.17166163153004,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Kartal__Yakacık Yeni Mahallesi": {
+    "nufus_2014": 15157,
+    "puan": 7.93068503005723,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Küçükçekmece__Fevzi Çakmak Mahallesi": {
+    "nufus_2014": 24937,
+    "puan": 63.86635047433601,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Küçükçekmece__Cennet Mahallesi": {
+    "nufus_2014": 30800,
+    "puan": 72.69579844935618,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Küçükçekmece__Yeni Mahalle Mahallesi": {
+    "nufus_2014": 18625,
+    "puan": 71.09900861590566,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Küçükçekmece__Yeşilova Mahallesi": {
+    "nufus_2014": 33599,
+    "puan": 74.86580318734741,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Küçükçekmece__Gültepe Mahallesi": {
+    "nufus_2014": 29032,
+    "puan": 82.00841292378693,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Küçükçekmece__Beşyol Mahallesi": {
+    "nufus_2014": 3951,
+    "puan": 75.48840269893392,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Küçükçekmece__Kartaltepe Mahallesi": {
+    "nufus_2014": 11947,
+    "puan": 75.71045349049554,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Küçükçekmece__Kemalpaşa Mahallesi": {
+    "nufus_2014": 14535,
+    "puan": 79.41297359286794,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Küçükçekmece__Sultan Murat Mahallesi": {
+    "nufus_2014": 13107,
+    "puan": 73.88473251272653,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Küçükçekmece__Cumhuriyet Mahallesi": {
+    "nufus_2014": 50472,
+    "puan": 68.87650102593838,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Küçükçekmece__Tevfikbey Mahallesi": {
+    "nufus_2014": 37024,
+    "puan": 63.59949908048317,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Küçükçekmece__Kanarya Mahallesi": {
+    "nufus_2014": 65991,
+    "puan": 51.787111150489764,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Küçükçekmece__Söğütlü Çeşme Mahallesi": {
+    "nufus_2014": 33682,
+    "puan": 63.20489686937409,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Küçükçekmece__İnönü Mahallesi": {
+    "nufus_2014": 72629,
+    "puan": 46.265814456795326,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Küçükçekmece__İstasyon Mahallesi": {
+    "nufus_2014": 36321,
+    "puan": 38.24166123101402,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Küçükçekmece__Halkalı Merkez Mahallesi": {
+    "nufus_2014": 73983,
+    "puan": 49.32968278379902,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Küçükçekmece__Yarımburgaz Mahallesi": {
+    "nufus_2014": 10985,
+    "puan": 0.6090853372578943,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Küçükçekmece__Fatih Mahallesi": {
+    "nufus_2014": 11764,
+    "puan": 61.40273338990556,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Küçükçekmece__Atakent Mahallesi": {
+    "nufus_2014": 76088,
+    "puan": 46.24768930794228,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Küçükçekmece__Atatürk Mahallesi": {
+    "nufus_2014": 43575,
+    "puan": 61.78720594560245,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Küçükçekmece__Mehmet Akif Mahallesi": {
+    "nufus_2014": 55351,
+    "puan": 66.78369795074376,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Maltepe__Altıntepe Mahallesi": {
+    "nufus_2014": 31657,
+    "puan": 72.2120267498564,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Maltepe__Fındıklı Mahallesi": {
+    "nufus_2014": 53608,
+    "puan": 68.17635105946763,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Maltepe__Aydınevler Mahallesi": {
+    "nufus_2014": 18757,
+    "puan": 52.42323403955652,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Maltepe__Başıbüyük Mahallesi": {
+    "nufus_2014": 20752,
+    "puan": 18.620014752381085,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Maltepe__Büyükbakkalköy Mahallesi": {
+    "nufus_2014": 6837,
+    "puan": 10.34637735812917,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Maltepe__Çınar Mahallesi": {
+    "nufus_2014": 20029,
+    "puan": 63.78002156455477,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Maltepe__İdealtepe Mahallesi": {
+    "nufus_2014": 20565,
+    "puan": 67.85694610106108,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Maltepe__Yalı Mahallesi": {
+    "nufus_2014": 13180,
+    "puan": 47.53364281119719,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Maltepe__Feyzullah Mahallesi": {
+    "nufus_2014": 20031,
+    "puan": 80.30086994858522,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Maltepe__Altayçeşme Mahallesi": {
+    "nufus_2014": 29646,
+    "puan": 74.05727855856576,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Maltepe__Girne Mahallesi": {
+    "nufus_2014": 15101,
+    "puan": 75.626338840729,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Maltepe__Zümrütevler Mahallesi": {
+    "nufus_2014": 71549,
+    "puan": 65.91210982577313,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Maltepe__Bağlarbaşı Mahallesi": {
+    "nufus_2014": 41307,
+    "puan": 79.97144096547115,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Maltepe__Gülensu Mahallesi": {
+    "nufus_2014": 15703,
+    "puan": 53.886304220045005,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Maltepe__Cevizli Mahallesi": {
+    "nufus_2014": 32947,
+    "puan": 68.26681784898824,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Maltepe__Esenkent Mahallesi": {
+    "nufus_2014": 24138,
+    "puan": 38.74476787704076,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Maltepe__Gülsuyu Mahallesi": {
+    "nufus_2014": 15398,
+    "puan": 61.192915349407784,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Pendik__Ramazanoğlu Mahallesi": {
+    "nufus_2014": 2952,
+    "puan": 21.560683145546555,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Pendik__Çınardere Mahallesi": {
+    "nufus_2014": 19396,
+    "puan": 61.346541805377974,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Pendik__Göçbeyli Mahallesi": {
+    "nufus_2014": 1119,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Pendik__Ahmet Yesevi Mahallesi": {
+    "nufus_2014": 24450,
+    "puan": 61.93909852419352,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Pendik__Fatih Mahallesi": {
+    "nufus_2014": 20853,
+    "puan": 67.76150776968514,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Pendik__Esenyalı Mahallesi": {
+    "nufus_2014": 13702,
+    "puan": 63.25970034923109,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Pendik__Orhangazi Mahallesi": {
+    "nufus_2014": 27642,
+    "puan": 53.59456867021431,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Pendik__Güzelyalı Mahallesi": {
+    "nufus_2014": 32167,
+    "puan": 61.98678453949292,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Pendik__Kaynarca Mahallesi": {
+    "nufus_2014": 47290,
+    "puan": 49.26726558727567,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Pendik__Doğu Mahallesi": {
+    "nufus_2014": 16198,
+    "puan": 64.94600508098182,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Pendik__Batı Mahallesi": {
+    "nufus_2014": 15094,
+    "puan": 71.20521939933424,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Pendik__Yeşilbağlar Mahallesi": {
+    "nufus_2014": 5926,
+    "puan": 72.36978463056286,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Pendik__Sapan Bağları Mahallesi": {
+    "nufus_2014": 10057,
+    "puan": 65.06802891739129,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Pendik__Bahçelievler Mahallesi": {
+    "nufus_2014": 11835,
+    "puan": 73.79204992563301,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Pendik__Çamçeşme Mahallesi": {
+    "nufus_2014": 31249,
+    "puan": 58.07086989310212,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Pendik__Kavakpınar Mahallesi": {
+    "nufus_2014": 58063,
+    "puan": 57.28480983541954,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Pendik__Esenler Mahallesi": {
+    "nufus_2014": 29546,
+    "puan": 70.1894434760473,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Pendik__Fevzi Çakmak Mahallesi": {
+    "nufus_2014": 36215,
+    "puan": 69.57964410119905,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Pendik__Dumlupınar Mahallesi": {
+    "nufus_2014": 25398,
+    "puan": 53.46624698270158,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Pendik__Sanayi Mahallesi": {
+    "nufus_2014": 3565,
+    "puan": 5.328908601628796,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Pendik__Güllü Bağlar Mahallesi": {
+    "nufus_2014": 12941,
+    "puan": 69.02553093309882,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Pendik__Şeyhli Mahallesi": {
+    "nufus_2014": 14808,
+    "puan": 66.96190391821948,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Pendik__Orta Mahallesi": {
+    "nufus_2014": 5973,
+    "puan": 76.03881236372,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Pendik__Velibaba Mahallesi": {
+    "nufus_2014": 33737,
+    "puan": 53.2108063153719,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Pendik__Ertuğrul Gazi Mahallesi": {
+    "nufus_2014": 15204,
+    "puan": 19.131833842324337,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Pendik__Yayalar Mahallesi": {
+    "nufus_2014": 10922,
+    "puan": 65.24286955993476,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Pendik__Sülüntepe Mahallesi": {
+    "nufus_2014": 22653,
+    "puan": 57.2177324511738,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Pendik__Çamlık Mahallesi": {
+    "nufus_2014": 12692,
+    "puan": 40.37773419577301,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Pendik__Yenişehir Mahallesi": {
+    "nufus_2014": 50681,
+    "puan": 55.26345817349774,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Pendik__Kurna Mahallesi": {
+    "nufus_2014": 1272,
+    "puan": 1.2321604483437127,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Pendik__Harmandere Mahallesi": {
+    "nufus_2014": 7180,
+    "puan": 38.41335858231172,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Pendik__Kurtköy Mahallesi": {
+    "nufus_2014": 26973,
+    "puan": 75.4298225458778,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Pendik__Kurtdoğmuş Mahallesi": {
+    "nufus_2014": 448,
+    "puan": 2.042773908855731,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Pendik__Emirli Mahallesi": {
+    "nufus_2014": 290,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Pendik__Ballıca Mahallesi": {
+    "nufus_2014": 433,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Sancaktepe__Paşaköy Mahallesi": {
+    "nufus_2014": 1703,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Sancaktepe__Fatih Mahallesi": {
+    "nufus_2014": 18339,
+    "puan": 38.597949076518844,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sancaktepe__Akpınar Mahallesi": {
+    "nufus_2014": 18643,
+    "puan": 53.39457024860287,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sancaktepe__Emek Mahallesi": {
+    "nufus_2014": 21303,
+    "puan": 45.955118861074745,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sancaktepe__Meclis Mahallesi": {
+    "nufus_2014": 22930,
+    "puan": 79.0217435729261,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Sancaktepe__Veysel Karani Mahallesi": {
+    "nufus_2014": 18135,
+    "puan": 35.47399176491075,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sancaktepe__Sarıgazi Mahallesi": {
+    "nufus_2014": 17992,
+    "puan": 69.35434043231535,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Sancaktepe__İnönü Mahallesi": {
+    "nufus_2014": 19664,
+    "puan": 80.41058121603615,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Sancaktepe__Kemal Türkler Mahallesi": {
+    "nufus_2014": 17234,
+    "puan": 76.42274149335073,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Sancaktepe__Atatürk Mahallesi": {
+    "nufus_2014": 25000,
+    "puan": 63.66520019752485,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Sancaktepe__Eyüp Sultan Mahallesi": {
+    "nufus_2014": 14972,
+    "puan": 28.161532272088884,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sancaktepe__Osmangazi Mahallesi": {
+    "nufus_2014": 32066,
+    "puan": 54.65818440294594,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sancaktepe__Yenidoğan Mahallesi": {
+    "nufus_2014": 15590,
+    "puan": 53.47865691962138,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sancaktepe__Yunus Emre Mahallesi": {
+    "nufus_2014": 15700,
+    "puan": 51.7198289643703,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sancaktepe__Hilal Mahallesi": {
+    "nufus_2014": 5349,
+    "puan": 20.840446251394273,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Sancaktepe__Safa Mahallesi": {
+    "nufus_2014": 12579,
+    "puan": 50.6595992656416,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sancaktepe__Mevlana Mahallesi": {
+    "nufus_2014": 13062,
+    "puan": 35.99953055083243,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sancaktepe__Abdurrahmangazi Mahallesi": {
+    "nufus_2014": 23129,
+    "puan": 55.09974851723654,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sancaktepe__Merve Mahallesi": {
+    "nufus_2014": 16398,
+    "puan": 49.78986321214629,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Rumelihisarı Mahallesi": {
+    "nufus_2014": 10788,
+    "puan": 63.67736564574316,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Sarıyer__Baltalimanı Mahallesi": {
+    "nufus_2014": 5314,
+    "puan": 29.59440858630382,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Fatih Sultan Mehmet Mahallesi": {
+    "nufus_2014": 15813,
+    "puan": 48.853184278062315,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Emirgan Mahallesi": {
+    "nufus_2014": 9168,
+    "puan": 55.54550671794686,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Reşitpaşa Mahallesi": {
+    "nufus_2014": 17237,
+    "puan": 43.0617037137254,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Kısırkaya Mahallesi": {
+    "nufus_2014": 357,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Gümüşdere Mahallesi": {
+    "nufus_2014": 2746,
+    "puan": 2.063485003798148,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Maden Mahallesi": {
+    "nufus_2014": 13165,
+    "puan": 26.160836016268796,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Huzur Mahallesi": {
+    "nufus_2014": 9205,
+    "puan": 46.06220627014966,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Maslak Mahallesi": {
+    "nufus_2014": 4351,
+    "puan": 35.67956870060287,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Ayazağa Mahallesi": {
+    "nufus_2014": 34230,
+    "puan": 3.114807053129044,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Poligon Mahallesi": {
+    "nufus_2014": 6295,
+    "puan": 33.18587668258865,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Pınar Mahallesi": {
+    "nufus_2014": 11723,
+    "puan": 48.99959507799727,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Darüşşafaka Mahallesi": {
+    "nufus_2014": 9229,
+    "puan": 31.90839461046968,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Çamlıtepe Mahallesi": {
+    "nufus_2014": 6218,
+    "puan": 46.06855148535751,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Ferahevler Mahallesi": {
+    "nufus_2014": 15638,
+    "puan": 35.429333505286365,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__İstinye Mahallesi": {
+    "nufus_2014": 16516,
+    "puan": 46.29943528641796,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__PTT Evleri Mahallesi": {
+    "nufus_2014": 5844,
+    "puan": 8.253176414562184,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Bahçeköy Merkez Mahallesi": {
+    "nufus_2014": 3870,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Cumhuriyet Mahallesi": {
+    "nufus_2014": 11361,
+    "puan": 49.917353834846935,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Kazım Karabekir Paşa Mahallesi": {
+    "nufus_2014": 8414,
+    "puan": 3.3273168330868224,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Tarabya Mahallesi": {
+    "nufus_2014": 17922,
+    "puan": 36.91803274309829,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Kireçburnu Mahallesi": {
+    "nufus_2014": 6817,
+    "puan": 46.36502413014594,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Yeniköy Mahallesi": {
+    "nufus_2014": 16235,
+    "puan": 36.19026777590224,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Kocataş Mahallesi": {
+    "nufus_2014": 4340,
+    "puan": 3.1454123207577247,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Çayırbaşı Mahallesi": {
+    "nufus_2014": 5200,
+    "puan": 55.47803103270252,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Büyükdere Mahallesi": {
+    "nufus_2014": 9197,
+    "puan": 58.56772625656847,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Merkez Mahallesi": {
+    "nufus_2014": 12781,
+    "puan": 47.47949804345387,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Uskumruköy Mahallesi": {
+    "nufus_2014": 6217,
+    "puan": 2.0705373490492134,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Zekeriyaköy Mahallesi": {
+    "nufus_2014": 17581,
+    "puan": 16.609669424942773,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Rumelikavağı Mahallesi": {
+    "nufus_2014": 3778,
+    "puan": 2.731250468971747,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Garipçe Mahallesi": {
+    "nufus_2014": 575,
+    "puan": 1.614980190938061,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Sarıyer__Rumelifeneri Mahallesi": {
+    "nufus_2014": 4429,
+    "puan": 2.172504374792316,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Silivri__Cumhuriyet Mahallesi": {
+    "nufus_2014": 6961,
+    "puan": 21.156978009853276,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Silivri__Gazitepe Mahallesi": {
+    "nufus_2014": 1334,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Silivri__Kadıköy Mahallesi": {
+    "nufus_2014": 1533,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Silivri__Alipaşa Mahallesi": {
+    "nufus_2014": 997,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Silivri__Piri Mehmet Paşa Mahallesi": {
+    "nufus_2014": 8619,
+    "puan": 73.39583790898622,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Silivri__Alibey Mahallesi": {
+    "nufus_2014": 18107,
+    "puan": 72.61864767074384,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Silivri__Küçük Kılıçlı Mahallesi": {
+    "nufus_2014": 260,
+    "puan": 5.904080656998127,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Silivri__Akören Mahallesi": {
+    "nufus_2014": 1332,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Silivri__Bekirli Mahallesi": {
+    "nufus_2014": 198,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Silivri__Semizkumlar Mahallesi": {
+    "nufus_2014": 15759,
+    "puan": 3.979905015473906,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Silivri__Danamandıra Mahallesi": {
+    "nufus_2014": 1119,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Silivri__Sayalar Mahallesi": {
+    "nufus_2014": 826,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Silivri__Yolçatı Mahallesi": {
+    "nufus_2014": 389,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Silivri__Çeltik Mahallesi": {
+    "nufus_2014": 1016,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Silivri__Çayırdere Mahallesi": {
+    "nufus_2014": 1221,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Silivri__Küçük Sinekli Mahallesi": {
+    "nufus_2014": 140,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Silivri__Beyciler Mahallesi": {
+    "nufus_2014": 1477,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Silivri__Büyük Kılıçlı Mahallesi": {
+    "nufus_2014": 1197,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Silivri__Seymen Mahallesi": {
+    "nufus_2014": 1055,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Silivri__Kurfallı Mahallesi": {
+    "nufus_2014": 504,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Sultanbeyli__Necip Fazıl Mahallesi": {
+    "nufus_2014": 15311,
+    "puan": 27.4535847272275,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sultanbeyli__Orhangazi Mahallesi": {
+    "nufus_2014": 15213,
+    "puan": 64.8864014894981,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Sultanbeyli__Yavuz Selim Mahallesi": {
+    "nufus_2014": 19299,
+    "puan": 50.40872895273498,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sultanbeyli__Fatih Mahallesi": {
+    "nufus_2014": 21673,
+    "puan": 46.311530962980946,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sultanbeyli__Mehmet Akif Mahallesi": {
+    "nufus_2014": 27562,
+    "puan": 67.79434590433424,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Sultanbeyli__Abdurrahmangazi Mahallesi": {
+    "nufus_2014": 29016,
+    "puan": 56.705832135736415,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sultanbeyli__Hasanpaşa Mahallesi": {
+    "nufus_2014": 17084,
+    "puan": 74.4390936388011,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Sultanbeyli__Akşemsettin Mahallesi": {
+    "nufus_2014": 12594,
+    "puan": 65.30341375899607,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Sultanbeyli__Mecidiye Mahallesi": {
+    "nufus_2014": 22489,
+    "puan": 53.332640209315436,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sultanbeyli__Turgut Reis Mahallesi": {
+    "nufus_2014": 19948,
+    "puan": 49.6811349920431,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sultanbeyli__Adil Mahallesi": {
+    "nufus_2014": 12937,
+    "puan": 63.45128520737407,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Sultanbeyli__Battalgazi Mahallesi": {
+    "nufus_2014": 30557,
+    "puan": 57.5825720810347,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sultanbeyli__Mimar Sinan Mahallesi": {
+    "nufus_2014": 15924,
+    "puan": 60.10109286283148,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Sultanbeyli__Ahmet Yesevi Mahallesi": {
+    "nufus_2014": 28914,
+    "puan": 67.7190002792785,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Sultanbeyli__Hamidiye Mahallesi": {
+    "nufus_2014": 26501,
+    "puan": 63.86360595128966,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Sultangazi__Zübeyde Hanım Mahallesi": {
+    "nufus_2014": 31987,
+    "puan": 25.95080615635334,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sultangazi__Gazi Mahallesi": {
+    "nufus_2014": 32845,
+    "puan": 64.82724468041414,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Sultangazi__Yunus Emre Mahallesi": {
+    "nufus_2014": 45007,
+    "puan": 68.98185862643317,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Sultangazi__75. Yıl Mahallesi": {
+    "nufus_2014": 30810,
+    "puan": 47.58403199462273,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sultangazi__Cumhuriyet Mahallesi": {
+    "nufus_2014": 13898,
+    "puan": 71.569173714604,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Sultangazi__Esentepe Mahallesi": {
+    "nufus_2014": 62787,
+    "puan": 59.53536778740666,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sultangazi__50. Yıl Mahallesi": {
+    "nufus_2014": 72322,
+    "puan": 76.1823260999298,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Sultangazi__Uğur Mumcu Mahallesi": {
+    "nufus_2014": 40648,
+    "puan": 73.50507998264662,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Sultangazi__Sultançiftliği Mahallesi": {
+    "nufus_2014": 38314,
+    "puan": 86.57705211756198,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Sultangazi__İsmetpaşa Mahallesi": {
+    "nufus_2014": 54138,
+    "puan": 78.79935132933765,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Sultangazi__Cebeci Mahallesi": {
+    "nufus_2014": 58544,
+    "puan": 2.3956238057368227,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Sultangazi__Eski Habipler Mahallesi": {
+    "nufus_2014": 4061,
+    "puan": 67.77701555408613,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Sultangazi__Yayla Mahallesi": {
+    "nufus_2014": 8142,
+    "puan": 28.514108533343688,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Tuzla__Aydınlı Mahallesi": {
+    "nufus_2014": 45811,
+    "puan": 0.7912202066686551,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Tuzla__Mescit Mahallesi": {
+    "nufus_2014": 4386,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Tuzla__Orhanlı Mahallesi": {
+    "nufus_2014": 1924,
+    "puan": 8.398389302194987,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Tuzla__Anadolu Mahallesi": {
+    "nufus_2014": 860,
+    "puan": 14.601311288451058,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Tuzla__Fatih Mahallesi": {
+    "nufus_2014": 953,
+    "puan": 8.3660237979608,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Tuzla__Tepeören Mahallesi": {
+    "nufus_2014": 6039,
+    "puan": 2.1653084930283875,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Tuzla__Orta Mahallesi": {
+    "nufus_2014": 8890,
+    "puan": 11.341240266533905,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Tuzla__Akfırat Mahallesi": {
+    "nufus_2014": 2329,
+    "puan": 1.8113256031488572,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Tuzla__Şifa Mahallesi": {
+    "nufus_2014": 25739,
+    "puan": 43.58692983249177,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Tuzla__Mimar Sinan Mahallesi": {
+    "nufus_2014": 21874,
+    "puan": 51.008714834777734,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Tuzla__İstasyon Mahallesi": {
+    "nufus_2014": 19077,
+    "puan": 0.0,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Tuzla__Cami Mahallesi": {
+    "nufus_2014": 4903,
+    "puan": 59.99875535162724,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Tuzla__Yayla Mahallesi": {
+    "nufus_2014": 23750,
+    "puan": 61.68211412571794,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Tuzla__Postane Mahallesi": {
+    "nufus_2014": 17829,
+    "puan": 38.46885259630531,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Tuzla__Evliya Çelebi Mahallesi": {
+    "nufus_2014": 9704,
+    "puan": 7.653988290738436,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Tuzla__İçmeler Mahallesi": {
+    "nufus_2014": 10421,
+    "puan": 75.79298771916064,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Tuzla__Aydıntepe Mahallesi": {
+    "nufus_2014": 17131,
+    "puan": 45.673544346473776,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Zeytinburnu__Maltepe Mahallesi": {
+    "nufus_2014": 689,
+    "puan": 64.73770592229208,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Zeytinburnu__Merkezefendi Mahallesi": {
+    "nufus_2014": 19981,
+    "puan": 72.42163091285933,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Zeytinburnu__Seyitnizam Mahallesi": {
+    "nufus_2014": 24611,
+    "puan": 76.28116532355541,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Zeytinburnu__Telsiz Mahallesi": {
+    "nufus_2014": 38190,
+    "puan": 83.18158974579998,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Zeytinburnu__Beştelsiz Mahallesi": {
+    "nufus_2014": 25298,
+    "puan": 82.2094285261685,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Zeytinburnu__Çırpıcı Mahallesi": {
+    "nufus_2014": 29665,
+    "puan": 84.96128503281511,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Zeytinburnu__Kazlıçeşme Mahallesi": {
+    "nufus_2014": 1870,
+    "puan": 69.81822006043672,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Zeytinburnu__Yenidoğan Mahallesi": {
+    "nufus_2014": 10771,
+    "puan": 86.75991616613796,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Zeytinburnu__Gökalp Mahallesi": {
+    "nufus_2014": 20024,
+    "puan": 78.88546580120583,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Zeytinburnu__Nuripaşa Mahallesi": {
+    "nufus_2014": 27239,
+    "puan": 81.98272844181426,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Zeytinburnu__Yeşiltepe Mahallesi": {
+    "nufus_2014": 22033,
+    "puan": 72.17999286469666,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Zeytinburnu__Sümer Mahallesi": {
+    "nufus_2014": 38184,
+    "puan": 68.17261650358154,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Zeytinburnu__Veliefendi Mahallesi": {
+    "nufus_2014": 28668,
+    "puan": 74.63586114941523,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Çatalca__Muratbey Merkez Mahallesi": {
+    "nufus_2014": 1407,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Bahşayiş Mahallesi": {
+    "nufus_2014": 393,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Nakkaş Mahallesi": {
+    "nufus_2014": 835,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Ferhatpaşa Mahallesi": {
+    "nufus_2014": 18993,
+    "puan": 0.0,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Kaleiçi Mahallesi": {
+    "nufus_2014": 7898,
+    "puan": 0.1948387458565204,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__İzzettin Mahallesi": {
+    "nufus_2014": 1126,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Çakıl Mahallesi": {
+    "nufus_2014": 2481,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Ovayenice Mahallesi": {
+    "nufus_2014": 1218,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Elbasan Mahallesi": {
+    "nufus_2014": 624,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__İnceğiz Mahallesi": {
+    "nufus_2014": 720,
+    "puan": 0.34266300785905845,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Gökçeali Mahallesi": {
+    "nufus_2014": 1895,
+    "puan": 1.2821149644447674,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Kabakça Mahallesi": {
+    "nufus_2014": 1608,
+    "puan": 1.1977566330612786,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Akalan Mahallesi": {
+    "nufus_2014": 1132,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Subaşı Mahallesi": {
+    "nufus_2014": 1513,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Oklalı Mahallesi": {
+    "nufus_2014": 1385,
+    "puan": 1.2521262508332045,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Kestanelik Mahallesi": {
+    "nufus_2014": 2309,
+    "puan": 1.4198307913955295,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Örcünlü Mahallesi": {
+    "nufus_2014": 572,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Kızılcaali Mahallesi": {
+    "nufus_2014": 227,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Çanakça Mahallesi": {
+    "nufus_2014": 2579,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__İhsaniye Mahallesi": {
+    "nufus_2014": 1702,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Dağyenice Mahallesi": {
+    "nufus_2014": 734,
+    "puan": 2.1083309443542193,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Yazlık Mahallesi": {
+    "nufus_2014": 367,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Kalfa Mahallesi": {
+    "nufus_2014": 751,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Örencik Mahallesi": {
+    "nufus_2014": 801,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Celepköy Mahallesi": {
+    "nufus_2014": 242,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Başak Mahallesi": {
+    "nufus_2014": 396,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Gümüşpınar Mahallesi": {
+    "nufus_2014": 826,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Hisarbeyli Mahallesi": {
+    "nufus_2014": 412,
+    "puan": 1.5575763111408307,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Belgrat Mahallesi": {
+    "nufus_2014": 353,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Ormanlı Mahallesi": {
+    "nufus_2014": 1129,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Karamandere Mahallesi": {
+    "nufus_2014": 552,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Aydınlar Mahallesi": {
+    "nufus_2014": 907,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Yaylacık Mahallesi": {
+    "nufus_2014": 63,
+    "puan": 0.0659834793055376,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Karacaköy Merkez Mahallesi": {
+    "nufus_2014": 2487,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Hallaçlı Mahallesi": {
+    "nufus_2014": 1146,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Fatih Mahallesi": {
+    "nufus_2014": 1258,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Yalıköy Mahallesi": {
+    "nufus_2014": 1561,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çatalca__Atatürk Mahallesi": {
+    "nufus_2014": 1246,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çekmeköy__Taşdelen Mahallesi": {
+    "nufus_2014": 6387,
+    "puan": 9.164612246478628,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çekmeköy__Mehmet Akif Mahallesi": {
+    "nufus_2014": 28145,
+    "puan": 74.13096011003374,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Çekmeköy__Çamlık Mahallesi": {
+    "nufus_2014": 19362,
+    "puan": 73.17957362061989,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Çekmeköy__Hamidiye Mahallesi": {
+    "nufus_2014": 26941,
+    "puan": 66.63701220813921,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Çekmeköy__Mimar Sinan Mahallesi": {
+    "nufus_2014": 21974,
+    "puan": 61.67359727629311,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Çekmeköy__Merkez Mahallesi": {
+    "nufus_2014": 19589,
+    "puan": 22.066789491031052,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Çekmeköy__Kirazlıdere Mahallesi": {
+    "nufus_2014": 7698,
+    "puan": 59.466313539493804,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çekmeköy__Aydınlar Mahallesi": {
+    "nufus_2014": 14098,
+    "puan": 51.56151058930116,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Çekmeköy__Soğukpınar Mahallesi": {
+    "nufus_2014": 7551,
+    "puan": 53.64996050649406,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çekmeköy__Cumhuriyet Mahallesi": {
+    "nufus_2014": 10844,
+    "puan": 60.95681953788296,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Çekmeköy__Güngören Mahallesi": {
+    "nufus_2014": 6668,
+    "puan": 31.910409027045006,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çekmeköy__Sultançiftliği Mahallesi": {
+    "nufus_2014": 12961,
+    "puan": 4.712388774829724,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Çekmeköy__Ekşioğlu Mahallesi": {
+    "nufus_2014": 7248,
+    "puan": 38.574965951025966,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çekmeköy__Alemdağ Mahallesi": {
+    "nufus_2014": 6049,
+    "puan": 0.12358985461830163,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çekmeköy__Çatalmeşe Mahallesi": {
+    "nufus_2014": 7568,
+    "puan": 10.961180720747675,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çekmeköy__Reşadiye Mahallesi": {
+    "nufus_2014": 2073,
+    "puan": 1.2698088602342203,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çekmeköy__Nişantepe Mahallesi": {
+    "nufus_2014": 8553,
+    "puan": 5.098592916863299,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çekmeköy__Hüseyinli Mahallesi": {
+    "nufus_2014": 810,
+    "puan": 0.03933100497789277,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çekmeköy__Sırapınar Mahallesi": {
+    "nufus_2014": 838,
+    "puan": 0.6755044717995948,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çekmeköy__Koçullu Mahallesi": {
+    "nufus_2014": 1291,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Çekmeköy__Ömerli Mahallesi": {
+    "nufus_2014": 4008,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Ümraniye__Şerifali Mahallesi": {
+    "nufus_2014": 7359,
+    "puan": 60.33075506128425,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ümraniye__Yukarı Dudullu Mahallesi": {
+    "nufus_2014": 19319,
+    "puan": 70.12244419908392,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ümraniye__Esenşehir Mahallesi": {
+    "nufus_2014": 18136,
+    "puan": 63.686177959684045,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ümraniye__Madenler Mahallesi": {
+    "nufus_2014": 12851,
+    "puan": 74.4928178360232,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ümraniye__Esenkent Mahallesi": {
+    "nufus_2014": 17336,
+    "puan": 44.793712181311214,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Ümraniye__Necip Fazıl Mahallesi": {
+    "nufus_2014": 25309,
+    "puan": 63.202080000127246,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ümraniye__Aşağı Dudullu Mahallesi": {
+    "nufus_2014": 12094,
+    "puan": 63.69236342794362,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ümraniye__Huzur Mahallesi": {
+    "nufus_2014": 11322,
+    "puan": 59.852821570296705,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ümraniye__Adem Yavuz Mahallesi": {
+    "nufus_2014": 16917,
+    "puan": 69.6462123916725,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ümraniye__Parseller Mahallesi": {
+    "nufus_2014": 14455,
+    "puan": 42.47325314030103,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Ümraniye__Hekimbaşı Mahallesi": {
+    "nufus_2014": 8581,
+    "puan": 28.016090455307545,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Ümraniye__Topağacı Mahallesi": {
+    "nufus_2014": 15918,
+    "puan": 44.448488213821136,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Ümraniye__Kazım Karabekir Mahallesi": {
+    "nufus_2014": 17913,
+    "puan": 64.95402871223295,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ümraniye__İnkılap Mahallesi": {
+    "nufus_2014": 28055,
+    "puan": 52.98967720046278,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Ümraniye__Dumlupınar Mahallesi": {
+    "nufus_2014": 13589,
+    "puan": 49.451786190638686,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Ümraniye__Elmalıkent Mahallesi": {
+    "nufus_2014": 22280,
+    "puan": 56.2657050855826,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Ümraniye__Tantavi Mahallesi": {
+    "nufus_2014": 9064,
+    "puan": 72.2908307463517,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ümraniye__Atatürk Mahallesi": {
+    "nufus_2014": 24537,
+    "puan": 82.27130596506063,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ümraniye__Yamanevler Mahallesi": {
+    "nufus_2014": 13383,
+    "puan": 68.19134095814175,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ümraniye__Namık Kemal Mahallesi": {
+    "nufus_2014": 28147,
+    "puan": 77.2422569066187,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ümraniye__Fatih Sultan Mehmet Mahallesi": {
+    "nufus_2014": 3955,
+    "puan": 3.1955125007939027,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Ümraniye__Esenevler Mahallesi": {
+    "nufus_2014": 26397,
+    "puan": 74.49698998057237,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ümraniye__İstiklal Mahallesi": {
+    "nufus_2014": 46195,
+    "puan": 70.65390099715047,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ümraniye__Atakent Mahallesi": {
+    "nufus_2014": 21537,
+    "puan": 73.19227404292258,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ümraniye__Armağanevler Mahallesi": {
+    "nufus_2014": 34606,
+    "puan": 70.3281894623393,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ümraniye__Site Mahallesi": {
+    "nufus_2014": 25025,
+    "puan": 68.92881242051487,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ümraniye__Çamlık Mahallesi": {
+    "nufus_2014": 21137,
+    "puan": 56.44605403248125,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Ümraniye__Tatlısu Mahallesi": {
+    "nufus_2014": 18426,
+    "puan": 71.8964181156761,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ümraniye__Çakmak Mahallesi": {
+    "nufus_2014": 34988,
+    "puan": 69.45770714895961,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ümraniye__Tepeüstü Mahallesi": {
+    "nufus_2014": 13732,
+    "puan": 79.58303654934656,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ümraniye__Ihlamurkuyu Mahallesi": {
+    "nufus_2014": 16167,
+    "puan": 54.050724795215906,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Ümraniye__Mehmet Akif Mahallesi": {
+    "nufus_2014": 23053,
+    "puan": 74.93749959214325,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ümraniye__Altınşehir Mahallesi": {
+    "nufus_2014": 27720,
+    "puan": 70.81649296984354,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Ümraniye__Cemil Meriç Mahallesi": {
+    "nufus_2014": 22799,
+    "puan": 10.478858955472955,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Üsküdar__Cumhuriyet Mahallesi": {
+    "nufus_2014": 34846,
+    "puan": 75.31185870705417,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Üsküdar__Ünalan Mahallesi": {
+    "nufus_2014": 34237,
+    "puan": 66.61260365552677,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Üsküdar__Bulgurlu Mahallesi": {
+    "nufus_2014": 31005,
+    "puan": 80.91809402287896,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Üsküdar__Kısıklı Mahallesi": {
+    "nufus_2014": 19770,
+    "puan": 76.25439516850867,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Üsküdar__Selimiye Mahallesi": {
+    "nufus_2014": 9048,
+    "puan": 56.178021917824594,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Üsküdar__Salacak Mahallesi": {
+    "nufus_2014": 9732,
+    "puan": 67.83129076870429,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Üsküdar__Aziz Mahmut Hüdayi Mahallesi": {
+    "nufus_2014": 9225,
+    "puan": 82.45825615528739,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Üsküdar__Ahmediye Mahallesi": {
+    "nufus_2014": 9846,
+    "puan": 75.45108586932842,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Üsküdar__Mimar Sinan Mahallesi": {
+    "nufus_2014": 12346,
+    "puan": 78.82138942076539,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Üsküdar__Sultantepe Mahallesi": {
+    "nufus_2014": 11420,
+    "puan": 75.17191844986144,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Üsküdar__Zeynep Kamil Mahallesi": {
+    "nufus_2014": 12946,
+    "puan": 73.14361237958511,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Üsküdar__Barbaros Mahallesi": {
+    "nufus_2014": 18242,
+    "puan": 61.87018665917736,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Üsküdar__Valide-i Atik Mahallesi": {
+    "nufus_2014": 21619,
+    "puan": 73.8426800601672,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Üsküdar__Muratreis Mahallesi": {
+    "nufus_2014": 13958,
+    "puan": 80.35086443238183,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Üsküdar__Selami Ali Mahallesi": {
+    "nufus_2014": 12971,
+    "puan": 87.06910066622395,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Üsküdar__Kuzguncuk Mahallesi": {
+    "nufus_2014": 4447,
+    "puan": 56.93277745643852,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Üsküdar__Kandilli Mahallesi": {
+    "nufus_2014": 1571,
+    "puan": 39.46048534726422,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Üsküdar__İcadiye Mahallesi": {
+    "nufus_2014": 17916,
+    "puan": 80.97748501551887,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Üsküdar__Beylerbeyi Mahallesi": {
+    "nufus_2014": 5877,
+    "puan": 60.722938966339356,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Üsküdar__Çengelköy Mahallesi": {
+    "nufus_2014": 14303,
+    "puan": 52.380778029009065,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Üsküdar__Küçük Çamlıca Mahallesi": {
+    "nufus_2014": 9833,
+    "puan": 71.7978525555399,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Üsküdar__Burhaniye Mahallesi": {
+    "nufus_2014": 16599,
+    "puan": 68.52908367768958,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Üsküdar__Kuleli Mahallesi": {
+    "nufus_2014": 3513,
+    "puan": 42.227300949735394,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Üsküdar__Acıbadem Mahallesi": {
+    "nufus_2014": 24624,
+    "puan": 66.88995566963976,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Üsküdar__Altunizade Mahallesi": {
+    "nufus_2014": 14289,
+    "puan": 75.89939500911474,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Üsküdar__Küplüce Mahallesi": {
+    "nufus_2014": 17639,
+    "puan": 61.39351792499808,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Üsküdar__Kirazlıtepe Mahallesi": {
+    "nufus_2014": 13435,
+    "puan": 59.06772256361483,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Üsküdar__Ferah Mahallesi": {
+    "nufus_2014": 19872,
+    "puan": 57.23378665248876,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Üsküdar__Mehmet Akif Ersoy Mahallesi": {
+    "nufus_2014": 21044,
+    "puan": 60.374392034384265,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Üsküdar__Küçüksu Mahallesi": {
+    "nufus_2014": 19073,
+    "puan": 58.15445574850841,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Üsküdar__Güzeltepe Mahallesi": {
+    "nufus_2014": 13067,
+    "puan": 54.715296745275175,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Üsküdar__Bahçelievler Mahallesi": {
+    "nufus_2014": 21623,
+    "puan": 51.57356958644343,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Üsküdar__Yavuztürk Mahallesi": {
+    "nufus_2014": 35034,
+    "puan": 56.946483857134254,
+    "kadran": "KRİTİK ÖNCELİK (Yüksek nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Kadıköy Mahallesi": {
+    "nufus_2014": 179,
+    "puan": 3.2954379778508702,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Çelebi Mahallesi": {
+    "nufus_2014": 150,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Bucaklı Mahallesi": {
+    "nufus_2014": 334,
+    "puan": 3.522279321564368,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Geredeli Mahallesi": {
+    "nufus_2014": 561,
+    "puan": 2.408153718342976,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Göçe Mahallesi": {
+    "nufus_2014": 652,
+    "puan": 5.153122001389285,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Ağva Merkez Mahallesi": {
+    "nufus_2014": 1909,
+    "puan": 56.27413951918622,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Kurfallı Mahallesi": {
+    "nufus_2014": 238,
+    "puan": 4.824973173840337,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__İsaköy Mahallesi": {
+    "nufus_2014": 143,
+    "puan": 3.7026583272434537,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Soğullu Mahallesi": {
+    "nufus_2014": 193,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Kalem Mahallesi": {
+    "nufus_2014": 218,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Çataklı Mahallesi": {
+    "nufus_2014": 219,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Göksu Mahallesi": {
+    "nufus_2014": 239,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Gökmaşlı Mahallesi": {
+    "nufus_2014": 177,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Şuayipli Mahallesi": {
+    "nufus_2014": 248,
+    "puan": 2.829425954646114,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Hacıllı Mahallesi": {
+    "nufus_2014": 255,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Karacaköy Mahallesi": {
+    "nufus_2014": 275,
+    "puan": 1.9379862447201346,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__İmrenli Mahallesi": {
+    "nufus_2014": 231,
+    "puan": 2.5251764007501962,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Sortullu Mahallesi": {
+    "nufus_2014": 118,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Karabeyli Mahallesi": {
+    "nufus_2014": 213,
+    "puan": 1.5404085934891645,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Akçakese Mahallesi": {
+    "nufus_2014": 331,
+    "puan": 0.7006253070458024,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Kabakoz Mahallesi": {
+    "nufus_2014": 506,
+    "puan": 1.3533770143241148,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Balibey Mahallesi": {
+    "nufus_2014": 3136,
+    "puan": 10.069408488861963,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Hacı Kasım Mahallesi": {
+    "nufus_2014": 945,
+    "puan": 64.17898534458024,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Şile__Çavuş Mahallesi": {
+    "nufus_2014": 7753,
+    "puan": 18.53359677375589,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__İmrendere Mahallesi": {
+    "nufus_2014": 243,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Ağaçdere Mahallesi": {
+    "nufus_2014": 100,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Osmanköy Mahallesi": {
+    "nufus_2014": 272,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Yeniköy Mahallesi": {
+    "nufus_2014": 407,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Yaylalı Mahallesi": {
+    "nufus_2014": 61,
+    "puan": 0.8103270021909279,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Çayırbaşı Mahallesi": {
+    "nufus_2014": 819,
+    "puan": 3.145234703281807,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Kumbaba Mahallesi": {
+    "nufus_2014": 595,
+    "puan": 42.34895599807668,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Ahmetli Mahallesi": {
+    "nufus_2014": 1332,
+    "puan": 3.2422394122504303,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Meşrutiyet Mahallesi": {
+    "nufus_2014": 1569,
+    "puan": 2.707608316825257,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Çengilli Mahallesi": {
+    "nufus_2014": 188,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Hasanlı Mahallesi": {
+    "nufus_2014": 224,
+    "puan": 1.3167314916023074,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Yazımanayır Mahallesi": {
+    "nufus_2014": 213,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Yaka Mahallesi": {
+    "nufus_2014": 207,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Değirmen Çayırı Mahallesi": {
+    "nufus_2014": 474,
+    "puan": 2.463450962488655,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Darlık Mahallesi": {
+    "nufus_2014": 119,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Oruçoğlu Mahallesi": {
+    "nufus_2014": 338,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Ulupelit Mahallesi": {
+    "nufus_2014": 177,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Karamandere Mahallesi": {
+    "nufus_2014": 318,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Ovacık Mahallesi": {
+    "nufus_2014": 152,
+    "puan": 0.7219626722955543,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Korucu Mahallesi": {
+    "nufus_2014": 197,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Satmazlı Mahallesi": {
+    "nufus_2014": 314,
+    "puan": 0.9986401009666499,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Erenler Mahallesi": {
+    "nufus_2014": 130,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Karakiraz Mahallesi": {
+    "nufus_2014": 291,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Kurna Mahallesi": {
+    "nufus_2014": 151,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Sofular Mahallesi": {
+    "nufus_2014": 305,
+    "puan": 1.805280242312986,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Alacalı Mahallesi": {
+    "nufus_2014": 455,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Doğancılı Mahallesi": {
+    "nufus_2014": 676,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Avcıkoru Mahallesi": {
+    "nufus_2014": 113,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Yeşilvadi Mahallesi": {
+    "nufus_2014": 170,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Bıçkıdere Mahallesi": {
+    "nufus_2014": 273,
+    "puan": 0.6625035690050745,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Kervansaray Mahallesi": {
+    "nufus_2014": 265,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Esenceli Mahallesi": {
+    "nufus_2014": 46,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Kömürlük Mahallesi": {
+    "nufus_2014": 213,
+    "puan": 0.2988338182603931,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Üvezli Mahallesi": {
+    "nufus_2014": 336,
+    "puan": 3.064499956939503,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şile__Sahilköy Mahallesi": {
+    "nufus_2014": 813,
+    "puan": 0.0,
+    "kadran": "Düşük Öncelik (Düşük nüfus + Düşük erişilebilirlik)"
+  },
+  "Şişli__Harbiye Mahallesi": {
+    "nufus_2014": 2692,
+    "puan": 65.22861133910021,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Şişli__İnönü Mahallesi": {
+    "nufus_2014": 3631,
+    "puan": 77.7636831168689,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Şişli__Ergenekon Mahallesi": {
+    "nufus_2014": 2586,
+    "puan": 77.14426970223766,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Şişli__Eskişehir Mahallesi": {
+    "nufus_2014": 12189,
+    "puan": 72.57203460501947,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Şişli__Bozkurt Mahallesi": {
+    "nufus_2014": 10969,
+    "puan": 75.76050896980739,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Şişli__Feriköy Mahallesi": {
+    "nufus_2014": 14602,
+    "puan": 76.02024119901309,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Şişli__Kaptanpaşa Mahallesi": {
+    "nufus_2014": 3370,
+    "puan": 67.54097315064489,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Şişli__Paşa Mahallesi": {
+    "nufus_2014": 17266,
+    "puan": 60.74010951619137,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Şişli__Duatepe Mahallesi": {
+    "nufus_2014": 8247,
+    "puan": 80.09044854768868,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Şişli__Yayla Mahallesi": {
+    "nufus_2014": 11225,
+    "puan": 68.28693644993056,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Şişli__İzzetpaşa Mahallesi": {
+    "nufus_2014": 8362,
+    "puan": 82.39363731862808,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Şişli__Merkez Mahallesi": {
+    "nufus_2014": 13706,
+    "puan": 79.75446327777544,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Şişli__Cumhuriyet Mahallesi": {
+    "nufus_2014": 6789,
+    "puan": 83.79081919887241,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Şişli__19 Mayıs Mahallesi": {
+    "nufus_2014": 11302,
+    "puan": 77.72294718379436,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Şişli__Halaskargazi Mahallesi": {
+    "nufus_2014": 1728,
+    "puan": 87.55251504319332,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Şişli__Meşrutiyet Mahallesi": {
+    "nufus_2014": 8018,
+    "puan": 77.6137195161781,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Şişli__Teşvikiye Mahallesi": {
+    "nufus_2014": 12073,
+    "puan": 81.8596754525312,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Şişli__Fulya Mahallesi": {
+    "nufus_2014": 17538,
+    "puan": 81.71429953711231,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Şişli__Esentepe Mahallesi": {
+    "nufus_2014": 7402,
+    "puan": 74.64383756959148,
+    "kadran": "Verimli Küçük Yerleşim (Düşük nüfus + Yüksek erişilebilirlik)"
+  },
+  "Şişli__Mecidiyeköy Mahallesi": {
+    "nufus_2014": 19960,
+    "puan": 81.18054649114431,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Şişli__Gülbahar Mahallesi": {
+    "nufus_2014": 22313,
+    "puan": 75.44977499652273,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  },
+  "Şişli__Kuştepe Mahallesi": {
+    "nufus_2014": 16711,
+    "puan": 77.54156480792685,
+    "kadran": "İyi Durumda Yoğun (Yüksek nüfus + Yüksek erişilebilirlik)"
+  }
+}

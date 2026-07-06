@@ -1,0 +1,1028 @@
+{
+  "Rumelihisarı Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 9.740225441456374,
+      "poi_saglik": 5.562843969503303,
+      "poi_egitim": 7.3071877920731385,
+      "yuksek_kapasite": 9.367499935114784,
+      "poi_otobus_duragi": 5.908602594255807,
+      "poi_yesil_alan": 5.4759213378787255,
+      "poi_gunluk_hizmet": 5.94966459897639,
+      "poi_sosyal_kulturel": 6.202548429827489
+    },
+    "scores": {
+      "poi_gida": 51.29887279271813,
+      "poi_saglik": 72.18578015248347,
+      "poi_egitim": 63.46406103963431,
+      "yuksek_kapasite": 37.55000043256811,
+      "poi_otobus_duragi": 76.36558962297677,
+      "poi_yesil_alan": 78.0963146484851,
+      "poi_gunluk_hizmet": 76.20134160409444,
+      "poi_sosyal_kulturel": 75.18980628069004
+    },
+    "composite": 63.67736564574316,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.740225441456374
+  },
+  "Baltalimanı Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 16.406305374224083,
+      "poi_saglik": 14.90859523270965,
+      "poi_egitim": 11.2287185708222,
+      "yuksek_kapasite": 38.22006735531518,
+      "poi_otobus_duragi": 2.923597296824018,
+      "poi_yesil_alan": 11.955480459661462,
+      "poi_gunluk_hizmet": 19.160580943525,
+      "poi_sosyal_kulturel": 19.110175869697215
+    },
+    "scores": {
+      "poi_gida": 17.96847312887959,
+      "poi_saglik": 25.457023836451743,
+      "poi_egitim": 43.856407145889,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 88.30561081270393,
+      "poi_yesil_alan": 52.17807816135416,
+      "poi_gunluk_hizmet": 23.357676225899993,
+      "poi_sosyal_kulturel": 23.559296521211138
+    },
+    "composite": 29.59440858630382,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 16.406305374224083
+  },
+  "Fatih Sultan Mehmet Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 6.2663098544326585,
+      "poi_saglik": 7.207284803309285,
+      "poi_egitim": 8.182366313247513,
+      "yuksek_kapasite": 25.214049600557782,
+      "poi_otobus_duragi": 2.7410066932466504,
+      "poi_yesil_alan": 9.096557424396028,
+      "poi_gunluk_hizmet": 20.617151156708175,
+      "poi_sosyal_kulturel": 19.14700151656725
+    },
+    "scores": {
+      "poi_gida": 68.6684507278367,
+      "poi_saglik": 63.963575983453566,
+      "poi_egitim": 59.08816843376243,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 89.0359732270134,
+      "poi_yesil_alan": 63.61377030241589,
+      "poi_gunluk_hizmet": 17.531395373167303,
+      "poi_sosyal_kulturel": 23.411993933731
+    },
+    "composite": 48.853184278062315,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.182366313247513
+  },
+  "Emirgan Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 7.514095632805834,
+      "poi_saglik": 8.677465083250572,
+      "poi_egitim": 7.936304511436279,
+      "yuksek_kapasite": 32.830715447671125,
+      "poi_otobus_duragi": 4.415825692644203,
+      "poi_yesil_alan": 5.237758288853252,
+      "poi_gunluk_hizmet": 15.497532202326244,
+      "poi_sosyal_kulturel": 5.917816225552606
+    },
+    "scores": {
+      "poi_gida": 62.42952183597084,
+      "poi_saglik": 56.612674583747136,
+      "poi_egitim": 60.318477442818605,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 82.33669722942318,
+      "poi_yesil_alan": 79.048966844587,
+      "poi_gunluk_hizmet": 38.00987119069502,
+      "poi_sosyal_kulturel": 76.32873509778958
+    },
+    "composite": 55.54550671794686,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.677465083250572
+  },
+  "Reşitpaşa Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 7.995436137122509,
+      "poi_saglik": 15.465357934127823,
+      "poi_egitim": 15.17932692524573,
+      "yuksek_kapasite": 14.977846971834452,
+      "poi_otobus_duragi": 4.278209937286559,
+      "poi_yesil_alan": 8.398547461395042,
+      "poi_gunluk_hizmet": 11.34428318894956,
+      "poi_sosyal_kulturel": 6.908959263002101
+    },
+    "scores": {
+      "poi_gida": 60.022819314387455,
+      "poi_saglik": 22.67321032936088,
+      "poi_egitim": 24.103365373771346,
+      "yuksek_kapasite": 0.14768685443697915,
+      "poi_otobus_duragi": 82.88716025085377,
+      "poi_yesil_alan": 66.40581015441983,
+      "poi_gunluk_hizmet": 54.62286724420176,
+      "poi_sosyal_kulturel": 72.36416294799159
+    },
+    "composite": 43.0617037137254,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 15.465357934127823
+  },
+  "Kısırkaya Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 49.51627407114947,
+      "poi_saglik": 99.68185783177614,
+      "poi_egitim": 62.353776403885085,
+      "yuksek_kapasite": 211.75310076250744,
+      "poi_otobus_duragi": 34.10770431347304,
+      "poi_yesil_alan": 77.62311539390582,
+      "poi_gunluk_hizmet": 117.64762493497274,
+      "poi_sosyal_kulturel": 50.01311108268387
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 99.68185783177614
+  },
+  "Gümüşdere Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 24.177551403183504,
+      "poi_saglik": 59.67429427078651,
+      "poi_egitim": 36.548311211916335,
+      "yuksek_kapasite": 186.6378635732634,
+      "poi_otobus_duragi": 16.402145817507716,
+      "poi_yesil_alan": 38.08837421062619,
+      "poi_gunluk_hizmet": 80.20479246069709,
+      "poi_sosyal_kulturel": 25.00365924389742
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 34.39141672996914,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 2.063485003798148,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 59.67429427078651
+  },
+  "Maden Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 15.684268746773155,
+      "poi_saglik": 14.887009314369054,
+      "poi_egitim": 11.903768524570069,
+      "yuksek_kapasite": 90.77639288651692,
+      "poi_otobus_duragi": 4.4657900437559475,
+      "poi_yesil_alan": 13.617962467808615,
+      "poi_gunluk_hizmet": 25.178545579153806,
+      "poi_sosyal_kulturel": 21.738404362439088
+    },
+    "scores": {
+      "poi_gida": 21.57865626613422,
+      "poi_saglik": 25.564953428154723,
+      "poi_egitim": 40.48115737714966,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 82.13683982497622,
+      "poi_yesil_alan": 45.528150128765546,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 13.046382550243651
+    },
+    "composite": 26.160836016268796,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 15.684268746773155
+  },
+  "Huzur Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 12.323842895405813,
+      "poi_saglik": 8.626635254517115,
+      "poi_egitim": 11.169780193004136,
+      "yuksek_kapasite": 11.901852264117602,
+      "poi_otobus_duragi": 2.56407878540868,
+      "poi_yesil_alan": 12.492643849971337,
+      "poi_gunluk_hizmet": 11.81040391630809,
+      "poi_sosyal_kulturel": 13.430248982509632
+    },
+    "scores": {
+      "poi_gida": 38.38078552297094,
+      "poi_saglik": 56.86682372741443,
+      "poi_egitim": 44.15109903497931,
+      "yuksek_kapasite": 20.654318239215986,
+      "poi_otobus_duragi": 89.74368485836528,
+      "poi_yesil_alan": 50.02942460011466,
+      "poi_gunluk_hizmet": 52.75838433476764,
+      "poi_sosyal_kulturel": 46.27900406996147
+    },
+    "composite": 46.06220627014966,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 12.323842895405813
+  },
+  "Maslak Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 11.385822724012693,
+      "poi_saglik": 10.522677031638915,
+      "poi_egitim": 15.958001433966711,
+      "yuksek_kapasite": 19.17523468088267,
+      "poi_otobus_duragi": 6.401720462045825,
+      "poi_yesil_alan": 17.26898719928939,
+      "poi_gunluk_hizmet": 13.194679876240087,
+      "poi_sosyal_kulturel": 12.655954911380874
+    },
+    "scores": {
+      "poi_gida": 43.07088637993653,
+      "poi_saglik": 47.38661484180542,
+      "poi_egitim": 20.209992830166446,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 74.39311815181671,
+      "poi_yesil_alan": 30.92405120284244,
+      "poi_gunluk_hizmet": 47.22128049503965,
+      "poi_sosyal_kulturel": 49.3761803544765
+    },
+    "composite": 35.67956870060287,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 15.958001433966711
+  },
+  "Ayazağa Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 31.23520723435555,
+      "poi_saglik": 31.798528150225856,
+      "poi_egitim": 30.557010248205234,
+      "yuksek_kapasite": 39.58961240115817,
+      "poi_otobus_duragi": 12.021637278628981,
+      "poi_yesil_alan": 27.918012826385933,
+      "poi_gunluk_hizmet": 31.26883208508192,
+      "poi_sosyal_kulturel": 32.4705841140233
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 51.91345088548407,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 3.114807053129044,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 31.798528150225856
+  },
+  "Poligon Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 17.238408620240275,
+      "poi_saglik": 17.244255038500498,
+      "poi_egitim": 7.535663450831387,
+      "yuksek_kapasite": 29.09921895244865,
+      "poi_otobus_duragi": 4.9681239255343135,
+      "poi_yesil_alan": 6.408375472894392,
+      "poi_gunluk_hizmet": 26.37916683650784,
+      "poi_sosyal_kulturel": 13.243416236397778
+    },
+    "scores": {
+      "poi_gida": 13.807956898798624,
+      "poi_saglik": 13.778724807497511,
+      "poi_egitim": 62.32168274584306,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 80.12750429786276,
+      "poi_yesil_alan": 74.36649810842243,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 47.02633505440888
+    },
+    "composite": 33.18587668258865,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 17.244255038500498
+  },
+  "Pınar Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 4.720140144682915,
+      "poi_saglik": 17.803252767044665,
+      "poi_egitim": 6.197050514879928,
+      "yuksek_kapasite": 14.830271684577028,
+      "poi_otobus_duragi": 2.5145769142186065,
+      "poi_yesil_alan": 11.481999737824271,
+      "poi_gunluk_hizmet": 11.962955308036346,
+      "poi_sosyal_kulturel": 6.05055707814702
+    },
+    "scores": {
+      "poi_gida": 76.39929927658542,
+      "poi_saglik": 10.98373616477668,
+      "poi_egitim": 69.01474742560036,
+      "yuksek_kapasite": 1.1315221028198152,
+      "poi_otobus_duragi": 89.94169234312557,
+      "poi_yesil_alan": 54.07200104870291,
+      "poi_gunluk_hizmet": 52.148178767854624,
+      "poi_sosyal_kulturel": 75.79777168741192
+    },
+    "composite": 48.99959507799727,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 17.803252767044665
+  },
+  "Darüşşafaka Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 14.896758897607628,
+      "poi_saglik": 15.145395821879735,
+      "poi_egitim": 8.93559982300062,
+      "yuksek_kapasite": 16.16888896305797,
+      "poi_otobus_duragi": 3.74124210688949,
+      "poi_yesil_alan": 8.251319676818301,
+      "poi_gunluk_hizmet": 18.554440874138795,
+      "poi_sosyal_kulturel": 23.637611967946953
+    },
+    "scores": {
+      "poi_gida": 25.516205511961864,
+      "poi_saglik": 24.273020890601327,
+      "poi_egitim": 55.3220008849969,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 85.03503157244204,
+      "poi_yesil_alan": 66.9947212927268,
+      "poi_gunluk_hizmet": 25.78223650344482,
+      "poi_sosyal_kulturel": 5.449552128212187
+    },
+    "composite": 31.90839461046968,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 15.145395821879735
+  },
+  "Çamlıtepe Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 9.633621231172805,
+      "poi_saglik": 10.904444341183389,
+      "poi_egitim": 11.122488608652345,
+      "yuksek_kapasite": 11.017656298166527,
+      "poi_otobus_duragi": 5.269905126716429,
+      "poi_yesil_alan": 11.146022571765151,
+      "poi_gunluk_hizmet": 14.567416350673145,
+      "poi_sosyal_kulturel": 15.053590349722745
+    },
+    "scores": {
+      "poi_gida": 51.831893844135976,
+      "poi_saglik": 45.47777829408306,
+      "poi_egitim": 44.38755695673827,
+      "yuksek_kapasite": 26.548958012223157,
+      "poi_otobus_duragi": 78.92037949313429,
+      "poi_yesil_alan": 55.415909712939396,
+      "poi_gunluk_hizmet": 41.73033459730742,
+      "poi_sosyal_kulturel": 39.78563860110902
+    },
+    "composite": 46.06855148535751,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 11.122488608652345
+  },
+  "Ferahevler Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 15.305792183388908,
+      "poi_saglik": 13.862968892734294,
+      "poi_egitim": 8.90513444519387,
+      "yuksek_kapasite": 24.402997675174802,
+      "poi_otobus_duragi": 4.065936174726864,
+      "poi_yesil_alan": 9.05226573770714,
+      "poi_gunluk_hizmet": 9.319633900250038,
+      "poi_sosyal_kulturel": 20.798988523405356
+    },
+    "scores": {
+      "poi_gida": 23.471039083055455,
+      "poi_saglik": 30.685155536328534,
+      "poi_egitim": 55.474327774030655,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 83.73625530109254,
+      "poi_yesil_alan": 63.79093704917145,
+      "poi_gunluk_hizmet": 62.72146439899985,
+      "poi_sosyal_kulturel": 16.804045906378573
+    },
+    "composite": 35.429333505286365,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 15.305792183388908
+  },
+  "İstinye Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 10.795478770305103,
+      "poi_saglik": 8.682302914920264,
+      "poi_egitim": 7.564282001414182,
+      "yuksek_kapasite": 32.258944366702266,
+      "poi_otobus_duragi": 3.922229419127195,
+      "poi_yesil_alan": 11.39060513149201,
+      "poi_gunluk_hizmet": 20.41561293958968,
+      "poi_sosyal_kulturel": 11.05459495640767
+    },
+    "scores": {
+      "poi_gida": 46.02260614847449,
+      "poi_saglik": 56.58848542539868,
+      "poi_egitim": 62.17858999292909,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 84.31108232349122,
+      "poi_yesil_alan": 54.43757947403196,
+      "poi_gunluk_hizmet": 18.337548241641286,
+      "poi_sosyal_kulturel": 55.781620174369316
+    },
+    "composite": 46.29943528641796,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 10.795478770305103
+  },
+  "PTT Evleri Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 22.162925521829163,
+      "poi_saglik": 20.39023506946082,
+      "poi_egitim": 22.82960714275384,
+      "yuksek_kapasite": 47.96241351690854,
+      "poi_otobus_duragi": 8.301315002668089,
+      "poi_yesil_alan": 18.48126872844303,
+      "poi_gunluk_hizmet": 23.21833708578219,
+      "poi_sosyal_kulturel": 23.959543393438874
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 66.79473998932764,
+      "poi_yesil_alan": 26.074925086227875,
+      "poi_gunluk_hizmet": 7.126651656871241,
+      "poi_sosyal_kulturel": 4.161826426244497
+    },
+    "composite": 8.253176414562184,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 22.82960714275384
+  },
+  "Bahçeköy Kemer Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 29.595132117110683,
+      "poi_saglik": 34.26796587766392,
+      "poi_egitim": 29.166387705409367,
+      "yuksek_kapasite": 89.47089653558236,
+      "poi_otobus_duragi": 17.39911683965504,
+      "poi_yesil_alan": 28.537401212695215,
+      "poi_gunluk_hizmet": 34.602957364252866,
+      "poi_sosyal_kulturel": 22.611034264145314
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 30.403532641379837,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 9.555862943418747
+    },
+    "composite": 2.9709155116930397,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 34.26796587766392
+  },
+  "Bahçeköy Merkez Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 41.478008679427454,
+      "poi_saglik": 42.52584244388046,
+      "poi_egitim": 46.95005368190373,
+      "yuksek_kapasite": 134.10668316616702,
+      "poi_otobus_duragi": 34.37850113504675,
+      "poi_yesil_alan": 48.78375336604042,
+      "poi_gunluk_hizmet": 46.78273626862424,
+      "poi_sosyal_kulturel": 39.887500734182616
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 46.95005368190373
+  },
+  "Bahçeköy Yeni Mahalle": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 11.49349938783897,
+      "poi_saglik": 14.582764182434412,
+      "poi_egitim": 10.33022712911512,
+      "yuksek_kapasite": 90.38397369863387,
+      "poi_otobus_duragi": 6.733946190147511,
+      "poi_yesil_alan": 28.10607789160854,
+      "poi_gunluk_hizmet": 13.159248261546745,
+      "poi_sosyal_kulturel": 13.140363975574743
+    },
+    "scores": {
+      "poi_gida": 42.53250306080515,
+      "poi_saglik": 27.086179087827944,
+      "poi_egitim": 48.34886435442441,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 73.06421523940996,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 47.36300695381303,
+      "poi_sosyal_kulturel": 47.438544097701026
+    },
+    "composite": 31.2613437066085,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 14.582764182434412
+  },
+  "Cumhuriyet Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 6.182427806096525,
+      "poi_saglik": 6.504401765347623,
+      "poi_egitim": 17.724062390419586,
+      "yuksek_kapasite": 14.712148048618397,
+      "poi_otobus_duragi": 4.404008787730538,
+      "poi_yesil_alan": 8.747236571976066,
+      "poi_gunluk_hizmet": 9.927060134864261,
+      "poi_sosyal_kulturel": 10.084945406263472
+    },
+    "scores": {
+      "poi_gida": 69.08786096951738,
+      "poi_saglik": 67.47799117326188,
+      "poi_egitim": 11.37968804790207,
+      "yuksek_kapasite": 1.9190130092106794,
+      "poi_otobus_duragi": 82.38396484907786,
+      "poi_yesil_alan": 65.01105371209574,
+      "poi_gunluk_hizmet": 60.29175946054295,
+      "poi_sosyal_kulturel": 59.660218374946105
+    },
+    "composite": 49.917353834846935,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 17.724062390419586
+  },
+  "Kazım Karabekir Paşa Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 20.373770528619644,
+      "poi_saglik": 26.75284013469285,
+      "poi_egitim": 20.18698167984679,
+      "yuksek_kapasite": 66.51939226603342,
+      "poi_otobus_duragi": 11.13617986213824,
+      "poi_yesil_alan": 26.558487125092395,
+      "poi_gunluk_hizmet": 25.767224292732134,
+      "poi_sosyal_kulturel": 31.16245928041864
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 55.45528055144704,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 3.3273168330868224,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 26.75284013469285
+  },
+  "Tarabya Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 12.011109528979432,
+      "poi_saglik": 10.313937465334982,
+      "poi_egitim": 16.12078723404804,
+      "yuksek_kapasite": 21.738828470804524,
+      "poi_otobus_duragi": 6.106712709376506,
+      "poi_yesil_alan": 7.580777281909933,
+      "poi_gunluk_hizmet": 16.013480448001904,
+      "poi_sosyal_kulturel": 18.54292069467418
+    },
+    "scores": {
+      "poi_gida": 39.94445235510285,
+      "poi_saglik": 48.43031267332509,
+      "poi_egitim": 19.39606382975979,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 75.57314916249398,
+      "poi_yesil_alan": 69.67689087236026,
+      "poi_gunluk_hizmet": 35.946078207992386,
+      "poi_sosyal_kulturel": 25.828317221303276
+    },
+    "composite": 36.91803274309829,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 16.12078723404804
+  },
+  "Kireçburnu Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 9.291187690704755,
+      "poi_saglik": 7.5369772348036,
+      "poi_egitim": 20.34081108362598,
+      "yuksek_kapasite": 30.5045719913565,
+      "poi_otobus_duragi": 1.923274508073462,
+      "poi_yesil_alan": 6.9172607133707285,
+      "poi_gunluk_hizmet": 18.60229332073709,
+      "poi_sosyal_kulturel": 5.647098583038999
+    },
+    "scores": {
+      "poi_gida": 53.54406154647623,
+      "poi_saglik": 62.315113825982,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 92.30690196770615,
+      "poi_yesil_alan": 72.3309571465171,
+      "poi_gunluk_hizmet": 25.59082671705164,
+      "poi_sosyal_kulturel": 77.41160566784401
+    },
+    "composite": 46.36502413014594,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 20.34081108362598
+  },
+  "Yeniköy Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 13.318823723221476,
+      "poi_saglik": 11.87908129299652,
+      "poi_egitim": 16.176199376465263,
+      "yuksek_kapasite": 45.17414698172729,
+      "poi_otobus_duragi": 6.0435655763373,
+      "poi_yesil_alan": 10.65394262541063,
+      "poi_gunluk_hizmet": 12.502104305268986,
+      "poi_sosyal_kulturel": 12.762836146272631
+    },
+    "scores": {
+      "poi_gida": 33.40588138389262,
+      "poi_saglik": 40.6045935350174,
+      "poi_egitim": 19.11900311767368,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 75.8257376946508,
+      "poi_yesil_alan": 57.38422949835748,
+      "poi_gunluk_hizmet": 49.99158277892406,
+      "poi_sosyal_kulturel": 48.94865541490947
+    },
+    "composite": 36.19026777590224,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 16.176199376465263
+  },
+  "Kocataş Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 25.24082793754908,
+      "poi_saglik": 28.05056221386409,
+      "poi_egitim": 25.18156276703618,
+      "yuksek_kapasite": 84.68303905966732,
+      "poi_otobus_duragi": 11.894115330176145,
+      "poi_yesil_alan": 28.804927850250902,
+      "poi_gunluk_hizmet": 40.6624548775714,
+      "poi_sosyal_kulturel": 31.954921458822902
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 52.42353867929541,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 3.1454123207577247,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 28.05056221386409
+  },
+  "Çayırbaşı Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 7.346891763716651,
+      "poi_saglik": 6.571293122092064,
+      "poi_egitim": 6.430593541141214,
+      "yuksek_kapasite": 38.42937869434413,
+      "poi_otobus_duragi": 2.147838456769088,
+      "poi_yesil_alan": 10.754973755086587,
+      "poi_gunluk_hizmet": 7.452714532661457,
+      "poi_sosyal_kulturel": 10.868971415679056
+    },
+    "scores": {
+      "poi_gida": 63.26554118141674,
+      "poi_saglik": 67.14353438953968,
+      "poi_egitim": 67.84703229429392,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 91.40864617292365,
+      "poi_yesil_alan": 56.980104979653646,
+      "poi_gunluk_hizmet": 70.18914186935416,
+      "poi_sosyal_kulturel": 56.52411433728377
+    },
+    "composite": 55.47803103270252,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.346891763716651
+  },
+  "Büyükdere Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 4.92262175298589,
+      "poi_saglik": 4.9932869016272745,
+      "poi_egitim": 12.133340725157742,
+      "yuksek_kapasite": 44.90318050591481,
+      "poi_otobus_duragi": 4.213061335425429,
+      "poi_yesil_alan": 5.816958887189435,
+      "poi_gunluk_hizmet": 14.993910188023056,
+      "poi_sosyal_kulturel": 5.388643965587346
+    },
+    "scores": {
+      "poi_gida": 75.38689123507055,
+      "poi_saglik": 75.03356549186363,
+      "poi_egitim": 39.333296374211294,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 83.14775465829828,
+      "poi_yesil_alan": 76.73216445124226,
+      "poi_gunluk_hizmet": 40.02435924790777,
+      "poi_sosyal_kulturel": 78.4454241376506
+    },
+    "composite": 58.56772625656847,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 12.133340725157742
+  },
+  "Yeni Mahalle": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 14.267236797990973,
+      "poi_saglik": 12.855918287861131,
+      "poi_egitim": 15.99922497407514,
+      "yuksek_kapasite": 72.70025706463429,
+      "poi_otobus_duragi": 1.6395366830315155,
+      "poi_yesil_alan": 7.393808322011082,
+      "poi_gunluk_hizmet": 13.832021560863938,
+      "poi_sosyal_kulturel": 12.660483513280786
+    },
+    "scores": {
+      "poi_gida": 28.663816010045128,
+      "poi_saglik": 35.72040856069434,
+      "poi_egitim": 20.003875129624294,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 93.44185326787394,
+      "poi_yesil_alan": 70.42476671195568,
+      "poi_gunluk_hizmet": 44.67191375654424,
+      "poi_sosyal_kulturel": 49.35806594687686
+    },
+    "composite": 37.107958659663375,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 15.99922497407514
+  },
+  "Merkez Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 11.208319682750764,
+      "poi_saglik": 10.877053137757327,
+      "poi_egitim": 6.387705244568946,
+      "yuksek_kapasite": 62.849724726259595,
+      "poi_otobus_duragi": 3.9220888993057454,
+      "poi_yesil_alan": 10.083717681168414,
+      "poi_gunluk_hizmet": 10.716639885329949,
+      "poi_sosyal_kulturel": 10.757282295858513
+    },
+    "scores": {
+      "poi_gida": 43.958401586246175,
+      "poi_saglik": 45.61473431121337,
+      "poi_egitim": 68.06147377715527,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 84.31164440277702,
+      "poi_yesil_alan": 59.66512927532634,
+      "poi_gunluk_hizmet": 57.133440458680205,
+      "poi_sosyal_kulturel": 56.970870816565956
+    },
+    "composite": 47.47949804345387,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 11.208319682750764
+  },
+  "Uskumruköy Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 27.59371395010599,
+      "poi_saglik": 25.653534718172654,
+      "poi_egitim": 25.151119219962286,
+      "yuksek_kapasite": 154.98239572501035,
+      "poi_otobus_duragi": 19.723984510518875,
+      "poi_yesil_alan": 23.453281477742802,
+      "poi_gunluk_hizmet": 40.88794187534374,
+      "poi_sosyal_kulturel": 33.041142691068536
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 21.104061957924504,
+      "poi_yesil_alan": 6.186874089028793,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 2.0705373490492134,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 27.59371395010599
+  },
+  "Zekeriyaköy Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 16.931456219748146,
+      "poi_saglik": 15.74272271427229,
+      "poi_egitim": 19.299471568578927,
+      "yuksek_kapasite": 112.92759433933536,
+      "poi_otobus_duragi": 4.678775573270154,
+      "poi_yesil_alan": 20.963951820759053,
+      "poi_gunluk_hizmet": 27.52063221906256,
+      "poi_sosyal_kulturel": 19.614066521839558
+    },
+    "scores": {
+      "poi_gida": 15.342718901259268,
+      "poi_saglik": 21.286386428638547,
+      "poi_egitim": 3.5026421571053623,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 81.28489770691938,
+      "poi_yesil_alan": 16.14419271696379,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 21.54373391264177
+    },
+    "composite": 16.609669424942773,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 19.299471568578927
+  },
+  "Kumköy (Kilyos) Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 37.48737247764893,
+      "poi_saglik": 16.14525443032927,
+      "poi_egitim": 15.478325602117712,
+      "yuksek_kapasite": 188.90724044067935,
+      "poi_otobus_duragi": 13.584355651418823,
+      "poi_yesil_alan": 14.348428350549813,
+      "poi_gunluk_hizmet": 61.097507899881805,
+      "poi_sosyal_kulturel": 19.261354118830173
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 19.27372784835365,
+      "poi_egitim": 22.608371989411435,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 45.662577394324714,
+      "poi_yesil_alan": 42.60628659780075,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 22.954583524679308
+    },
+    "composite": 17.44148129566224,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 37.48737247764893
+  },
+  "Rumelikavağı Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 31.428110948956267,
+      "poi_saglik": 26.443256164784152,
+      "poi_egitim": 45.46648349676359,
+      "yuksek_kapasite": 112.88658823785158,
+      "poi_otobus_duragi": 15.223653586000372,
+      "poi_yesil_alan": 31.50527510828497,
+      "poi_gunluk_hizmet": 43.18197705148259,
+      "poi_sosyal_kulturel": 24.198068063308675
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 39.10538565599852,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 3.2077277467652987
+    },
+    "composite": 2.731250468971747,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 45.46648349676359
+  },
+  "Demirciköy Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 17.273983522594783,
+      "poi_saglik": 16.542479805728874,
+      "poi_egitim": 36.1988679750658,
+      "yuksek_kapasite": 167.28118828726807,
+      "poi_otobus_duragi": 14.627299882780045,
+      "poi_yesil_alan": 15.559296161856565,
+      "poi_gunluk_hizmet": 61.194758544472656,
+      "poi_sosyal_kulturel": 36.24199361979811
+    },
+    "scores": {
+      "poi_gida": 13.630082387026087,
+      "poi_saglik": 17.287600971355634,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 41.49080046887982,
+      "poi_yesil_alan": 37.76281535257374,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 12.963797028476085,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 36.1988679750658
+  },
+  "Garipçe Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 45.35697386826142,
+      "poi_saglik": 55.6834025161084,
+      "poi_egitim": 85.82369358541285,
+      "yuksek_kapasite": 153.75726072251672,
+      "poi_otobus_duragi": 18.27091587109141,
+      "poi_yesil_alan": 41.39448933442566,
+      "poi_gunluk_hizmet": 55.55357130384253,
+      "poi_sosyal_kulturel": 39.64290814768881
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 26.916336515634352,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 1.614980190938061,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 85.82369358541285
+  },
+  "Rumelifeneri Mahallesi": {
+    "ilce_adi": "Sarıyer",
+    "avg_times": {
+      "poi_gida": 26.451590053686353,
+      "poi_saglik": 40.31216824262196,
+      "poi_egitim": 70.83546217064944,
+      "yuksek_kapasite": 151.85585961880216,
+      "poi_otobus_duragi": 15.947898438365348,
+      "poi_yesil_alan": 33.24436483013523,
+      "poi_gunluk_hizmet": 39.623316338639505,
+      "poi_sosyal_kulturel": 25.96864395454776
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 36.2084062465386,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 2.172504374792316,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 70.83546217064944
+  }
+}

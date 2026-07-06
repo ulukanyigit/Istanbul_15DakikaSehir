@@ -1,0 +1,1163 @@
+{
+  "Akşemseddin Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 13.526278020328009,
+      "poi_saglik": 10.584839470728925,
+      "poi_egitim": 7.031194839292206,
+      "yuksek_kapasite": 30.6539766292375,
+      "poi_otobus_duragi": 2.7804490619262356,
+      "poi_yesil_alan": 7.408044851194975,
+      "poi_gunluk_hizmet": 14.584201959248105,
+      "poi_sosyal_kulturel": 11.649749601412813
+    },
+    "scores": {
+      "poi_gida": 32.368609898359956,
+      "poi_saglik": 47.07580264635538,
+      "poi_egitim": 64.84402580353897,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 88.87820375229506,
+      "poi_yesil_alan": 70.3678205952201,
+      "poi_gunluk_hizmet": 41.66319216300758,
+      "poi_sosyal_kulturel": 53.40100159434875
+    },
+    "composite": 45.70150631449737,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 13.526278020328009
+  },
+  "Aşık Veysel Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 4.108315952853239,
+      "poi_saglik": 4.919099268876575,
+      "poi_egitim": 4.801202335860561,
+      "yuksek_kapasite": 33.998107240886455,
+      "poi_otobus_duragi": 3.415535511344989,
+      "poi_yesil_alan": 3.3901210577374408,
+      "poi_gunluk_hizmet": 4.513636709085928,
+      "poi_sosyal_kulturel": 5.135914284247964
+    },
+    "scores": {
+      "poi_gida": 79.45842023573381,
+      "poi_saglik": 75.40450365561713,
+      "poi_egitim": 75.9939883206972,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 86.33785795462005,
+      "poi_yesil_alan": 86.43951576905023,
+      "poi_gunluk_hizmet": 81.9454531636563,
+      "poi_sosyal_kulturel": 79.45634286300815
+    },
+    "composite": 67.80398711113133,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.919099268876575
+  },
+  "Esenkent Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 7.1478929575341,
+      "poi_saglik": 6.734127335822965,
+      "poi_egitim": 3.1947370697401034,
+      "yuksek_kapasite": 34.60564160777916,
+      "poi_otobus_duragi": 3.5526897879823585,
+      "poi_yesil_alan": 5.87615760076714,
+      "poi_gunluk_hizmet": 9.821495057505544,
+      "poi_sosyal_kulturel": 10.294936969131857
+    },
+    "scores": {
+      "poi_gida": 64.2605352123295,
+      "poi_saglik": 66.32936332088516,
+      "poi_egitim": 84.02631465129949,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 85.78924084807056,
+      "poi_yesil_alan": 76.49536959693144,
+      "poi_gunluk_hizmet": 60.714019769977824,
+      "poi_sosyal_kulturel": 58.82025212347257
+    },
+    "composite": 59.615486382448495,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.1478929575341
+  },
+  "Ardıçlı Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 5.646758717383052,
+      "poi_saglik": 13.221778069638049,
+      "poi_egitim": 12.812950561591002,
+      "yuksek_kapasite": 65.02105782853415,
+      "poi_otobus_duragi": 7.6114054463738485,
+      "poi_yesil_alan": 6.704530353037444,
+      "poi_gunluk_hizmet": 25.591572422406585,
+      "poi_sosyal_kulturel": 6.347701032992266
+    },
+    "scores": {
+      "poi_gida": 71.76620641308475,
+      "poi_saglik": 33.89110965180976,
+      "poi_egitim": 35.935247192045,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 69.55437821450461,
+      "poi_yesil_alan": 73.18187858785022,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 74.60919586803094
+    },
+    "composite": 46.329909440101375,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 13.221778069638049
+  },
+  "Akçaburgaz Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 19.861019884386884,
+      "poi_saglik": 23.75341338960885,
+      "poi_egitim": 16.051414110792177,
+      "yuksek_kapasite": 69.70072103523572,
+      "poi_otobus_duragi": 6.843290655474618,
+      "poi_yesil_alan": 14.603286132979457,
+      "poi_gunluk_hizmet": 23.77604263795579,
+      "poi_sosyal_kulturel": 24.63494436637831
+    },
+    "scores": {
+      "poi_gida": 0.6949005780655826,
+      "poi_saglik": 0.0,
+      "poi_egitim": 19.742929446039113,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 72.62683737810153,
+      "poi_yesil_alan": 41.58685546808217,
+      "poi_gunluk_hizmet": 4.895829448176836,
+      "poi_sosyal_kulturel": 1.4602225344867659
+    },
+    "composite": 12.875582562120918,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 23.75341338960885
+  },
+  "Orhan Gazi Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 10.960464900319453,
+      "poi_saglik": 12.370730211272425,
+      "poi_egitim": 15.789738372950483,
+      "yuksek_kapasite": 43.61405583724518,
+      "poi_otobus_duragi": 7.673245409455724,
+      "poi_yesil_alan": 18.00058930879829,
+      "poi_gunluk_hizmet": 30.058158405803525,
+      "poi_sosyal_kulturel": 21.734043418810483
+    },
+    "scores": {
+      "poi_gida": 45.19767549840273,
+      "poi_saglik": 38.146348943637875,
+      "poi_egitim": 21.05130813524758,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 69.3070183621771,
+      "poi_yesil_alan": 27.99764276480684,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 13.063826324758065
+    },
+    "composite": 27.104368277275977,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 15.789738372950483
+  },
+  "Koza Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 8.208483883066458,
+      "poi_saglik": 6.192794037461248,
+      "poi_egitim": 8.42385245011993,
+      "yuksek_kapasite": 41.682734776703654,
+      "poi_otobus_duragi": 3.4853330645343,
+      "poi_yesil_alan": 10.662980989179918,
+      "poi_gunluk_hizmet": 11.039512967959789,
+      "poi_sosyal_kulturel": 11.022646238084738
+    },
+    "scores": {
+      "poi_gida": 58.95758058466771,
+      "poi_saglik": 69.03602981269377,
+      "poi_egitim": 57.880737749400346,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 86.0586677418628,
+      "poi_yesil_alan": 57.34807604328033,
+      "poi_gunluk_hizmet": 55.841948128160844,
+      "poi_sosyal_kulturel": 55.90941504766105
+    },
+    "composite": 52.683342941212686,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.42385245011993
+  },
+  "Osmangazi Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 11.455345511609059,
+      "poi_saglik": 16.4843902379359,
+      "poi_egitim": 9.98281403201645,
+      "yuksek_kapasite": 46.446031083277255,
+      "poi_otobus_duragi": 5.326580366807183,
+      "poi_yesil_alan": 12.785187601259933,
+      "poi_gunluk_hizmet": 13.832324485247359,
+      "poi_sosyal_kulturel": 16.41234372683485
+    },
+    "scores": {
+      "poi_gida": 42.723272441954705,
+      "poi_saglik": 17.57804881032049,
+      "poi_egitim": 50.08592983991775,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 78.69367853277127,
+      "poi_yesil_alan": 48.85924959496026,
+      "poi_gunluk_hizmet": 44.67070205901057,
+      "poi_sosyal_kulturel": 34.35062509266059
+    },
+    "composite": 34.794341977979755,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 16.4843902379359
+  },
+  "Süleymaniye Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 13.086786155828802,
+      "poi_saglik": 6.4194011526049195,
+      "poi_egitim": 6.834245941885978,
+      "yuksek_kapasite": 63.01990597984872,
+      "poi_otobus_duragi": 2.2671970078922503,
+      "poi_yesil_alan": 2.4786587996853524,
+      "poi_gunluk_hizmet": 23.239884085262663,
+      "poi_sosyal_kulturel": 7.112362576531346
+    },
+    "scores": {
+      "poi_gida": 34.56606922085599,
+      "poi_saglik": 67.9029942369754,
+      "poi_egitim": 65.8287702905701,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 90.931211968431,
+      "poi_yesil_alan": 90.08536480125859,
+      "poi_gunluk_hizmet": 7.0404636589493474,
+      "poi_sosyal_kulturel": 71.55054969387461
+    },
+    "composite": 53.10723084866566,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 13.086786155828802
+  },
+  "Yenikent Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 16.57826941109676,
+      "poi_saglik": 5.161524179786849,
+      "poi_egitim": 4.986432818943941,
+      "yuksek_kapasite": 56.995913010124845,
+      "poi_otobus_duragi": 5.874629181134093,
+      "poi_yesil_alan": 4.928020920846985,
+      "poi_gunluk_hizmet": 19.053539315773378,
+      "poi_sosyal_kulturel": 10.962513100906087
+    },
+    "scores": {
+      "poi_gida": 17.1086529445162,
+      "poi_saglik": 74.19237910106575,
+      "poi_egitim": 75.0678359052803,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 76.50148327546363,
+      "poi_yesil_alan": 80.28791631661207,
+      "poi_gunluk_hizmet": 23.785842736906492,
+      "poi_sosyal_kulturel": 56.14994759637566
+    },
+    "composite": 49.14780840198898,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 16.57826941109676
+  },
+  "Gökevler Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 8.704333276886143,
+      "poi_saglik": 9.29430762058045,
+      "poi_egitim": 7.621614753132625,
+      "yuksek_kapasite": 12.220918586165899,
+      "poi_otobus_duragi": 5.394126365929363,
+      "poi_yesil_alan": 15.879616310072992,
+      "poi_gunluk_hizmet": 10.705631268716894,
+      "poi_sosyal_kulturel": 8.464450958391891
+    },
+    "scores": {
+      "poi_gida": 56.478333615569284,
+      "poi_saglik": 53.528461897097756,
+      "poi_egitim": 61.89192623433688,
+      "yuksek_kapasite": 18.527209425560677,
+      "poi_otobus_duragi": 78.42349453628255,
+      "poi_yesil_alan": 36.48153475970803,
+      "poi_gunluk_hizmet": 57.17747492513242,
+      "poi_sosyal_kulturel": 66.14219616643243
+    },
+    "composite": 50.87020149374547,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.29430762058045
+  },
+  "Atatürk Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 18.440718334372285,
+      "poi_saglik": 21.504161613356306,
+      "poi_egitim": 16.8586427887092,
+      "yuksek_kapasite": 28.522072286306724,
+      "poi_otobus_duragi": 3.4524480920100604,
+      "poi_yesil_alan": 7.494253521375022,
+      "poi_gunluk_hizmet": 14.666300546507292,
+      "poi_sosyal_kulturel": 20.224628739914873
+    },
+    "scores": {
+      "poi_gida": 7.796408328138571,
+      "poi_saglik": 0.0,
+      "poi_egitim": 15.706786056453993,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 86.19020763195977,
+      "poi_yesil_alan": 70.02298591449991,
+      "poi_gunluk_hizmet": 41.33479781397082,
+      "poi_sosyal_kulturel": 19.101485040340506
+    },
+    "composite": 22.078554408745937,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 21.504161613356306
+  },
+  "Yunus Emre Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 14.534938432000166,
+      "poi_saglik": 8.542010523207212,
+      "poi_egitim": 4.238763479873239,
+      "yuksek_kapasite": 40.7448343324196,
+      "poi_otobus_duragi": 1.8575061013054697,
+      "poi_yesil_alan": 5.622499011995469,
+      "poi_gunluk_hizmet": 11.817367687582438,
+      "poi_sosyal_kulturel": 10.404703186067223
+    },
+    "scores": {
+      "poi_gida": 27.32530783999917,
+      "poi_saglik": 57.289947383963934,
+      "poi_egitim": 78.8061826006338,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 92.56997559477811,
+      "poi_yesil_alan": 77.51000395201812,
+      "poi_gunluk_hizmet": 52.730529249670255,
+      "poi_sosyal_kulturel": 58.381187255731106
+    },
+    "composite": 50.748317661016046,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 14.534938432000166
+  },
+  "İncirtepe Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 10.534791402104732,
+      "poi_saglik": 7.549372476967963,
+      "poi_egitim": 4.495869191318419,
+      "yuksek_kapasite": 34.611922643985174,
+      "poi_otobus_duragi": 3.771253900792423,
+      "poi_yesil_alan": 7.057355465967358,
+      "poi_gunluk_hizmet": 6.501335139123261,
+      "poi_sosyal_kulturel": 9.029255063735567
+    },
+    "scores": {
+      "poi_gida": 47.326042989476335,
+      "poi_saglik": 62.253137615160185,
+      "poi_egitim": 77.52065404340792,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 84.9149843968303,
+      "poi_yesil_alan": 71.77057813613057,
+      "poi_gunluk_hizmet": 73.99465944350696,
+      "poi_sosyal_kulturel": 63.88297974505773
+    },
+    "composite": 55.592702297566674,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 10.534791402104732
+  },
+  "Sultaniye Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 12.441421495118153,
+      "poi_saglik": 4.703024972636054,
+      "poi_egitim": 4.805767248153083,
+      "yuksek_kapasite": 48.02884862392441,
+      "poi_otobus_duragi": 3.5063270695905784,
+      "poi_yesil_alan": 3.5429175412744316,
+      "poi_gunluk_hizmet": 13.133018476506749,
+      "poi_sosyal_kulturel": 5.957807053712837
+    },
+    "scores": {
+      "poi_gida": 37.79289252440924,
+      "poi_saglik": 76.48487513681972,
+      "poi_egitim": 75.97116375923459,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 85.97469172163768,
+      "poi_yesil_alan": 85.82832983490228,
+      "poi_gunluk_hizmet": 47.467926093973,
+      "poi_sosyal_kulturel": 76.16877178514865
+    },
+    "composite": 58.27606276847375,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 12.441421495118153
+  },
+  "Balıkyolu Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 19.980078831351094,
+      "poi_saglik": 4.390627612054017,
+      "poi_egitim": 5.135523256650567,
+      "yuksek_kapasite": 54.856848604202156,
+      "poi_otobus_duragi": 1.3203109664357702,
+      "poi_yesil_alan": 7.373397329709388,
+      "poi_gunluk_hizmet": 19.02311945188312,
+      "poi_sosyal_kulturel": 13.894182070025737
+    },
+    "scores": {
+      "poi_gida": 0.09960584324453237,
+      "poi_saglik": 78.04686193972992,
+      "poi_egitim": 74.32238371674717,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 94.71875613425692,
+      "poi_yesil_alan": 70.50641068116245,
+      "poi_gunluk_hizmet": 23.907522192467525,
+      "poi_sosyal_kulturel": 44.42327171989705
+    },
+    "composite": 45.10340155673009,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 19.980078831351094
+  },
+  "İnönü Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 4.8817650883587085,
+      "poi_saglik": 4.781081891900936,
+      "poi_egitim": 4.831156041429794,
+      "yuksek_kapasite": 36.48755839032386,
+      "poi_otobus_duragi": 3.5656818675863136,
+      "poi_yesil_alan": 5.050186651004816,
+      "poi_gunluk_hizmet": 2.706343674322309,
+      "poi_sosyal_kulturel": 5.257278946873656
+    },
+    "scores": {
+      "poi_gida": 75.59117455820645,
+      "poi_saglik": 76.09459054049532,
+      "poi_egitim": 75.84421979285104,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 85.73727252965475,
+      "poi_yesil_alan": 79.79925339598073,
+      "poi_gunluk_hizmet": 89.17462530271077,
+      "poi_sosyal_kulturel": 78.97088421250538
+    },
+    "composite": 66.61656295472991,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.8817650883587085
+  },
+  "Zafer Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 7.547657539470595,
+      "poi_saglik": 8.239126216616835,
+      "poi_egitim": 8.668098779465138,
+      "yuksek_kapasite": 20.368388986092537,
+      "poi_otobus_duragi": 3.268078612804695,
+      "poi_yesil_alan": 9.34194699533459,
+      "poi_gunluk_hizmet": 6.714448342750816,
+      "poi_sosyal_kulturel": 7.5754557388953385
+    },
+    "scores": {
+      "poi_gida": 62.26171230264702,
+      "poi_saglik": 58.80436891691583,
+      "poi_egitim": 56.65950610267431,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 86.92768554878121,
+      "poi_yesil_alan": 62.63221201866165,
+      "poi_gunluk_hizmet": 73.14220662899673,
+      "poi_sosyal_kulturel": 69.69817704441866
+    },
+    "composite": 54.536370685001934,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.668098779465138
+  },
+  "Namık Kemal Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 7.102359716528551,
+      "poi_saglik": 7.529739828485937,
+      "poi_egitim": 4.871935414394524,
+      "yuksek_kapasite": 10.221517506507512,
+      "poi_otobus_duragi": 3.0707029283854945,
+      "poi_yesil_alan": 6.365671494464211,
+      "poi_gunluk_hizmet": 8.32501368060272,
+      "poi_sosyal_kulturel": 7.983973740631571
+    },
+    "scores": {
+      "poi_gida": 64.48820141735725,
+      "poi_saglik": 62.351300857570315,
+      "poi_egitim": 75.64032292802739,
+      "yuksek_kapasite": 31.856549956616586,
+      "poi_otobus_duragi": 87.71718828645803,
+      "poi_yesil_alan": 74.53731402214316,
+      "poi_gunluk_hizmet": 66.69994527758912,
+      "poi_sosyal_kulturel": 68.06410503747371
+    },
+    "composite": 63.8984068720654,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.529739828485937
+  },
+  "Turgut Özal Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 1.906004667141116,
+      "poi_saglik": 5.337290795804076,
+      "poi_egitim": 7.0326016859707,
+      "yuksek_kapasite": 5.245006194231875,
+      "poi_otobus_duragi": 4.243592236856675,
+      "poi_yesil_alan": 5.341922551698119,
+      "poi_gunluk_hizmet": 5.568865543122355,
+      "poi_sosyal_kulturel": 2.1687843449897244
+    },
+    "scores": {
+      "poi_gida": 90.46997666429442,
+      "poi_saglik": 73.31354602097962,
+      "poi_egitim": 64.8369915701465,
+      "yuksek_kapasite": 65.03329203845416,
+      "poi_otobus_duragi": 83.0256310525733,
+      "poi_yesil_alan": 78.63230979320753,
+      "poi_gunluk_hizmet": 77.72453782751059,
+      "poi_sosyal_kulturel": 91.3248626200411
+    },
+    "composite": 77.71378533528834,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.0326016859707
+  },
+  "Saadetdere Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 4.529108424285904,
+      "poi_saglik": 0.5751454829260952,
+      "poi_egitim": 3.6397116974135635,
+      "yuksek_kapasite": 14.547892715862119,
+      "poi_otobus_duragi": 4.540575367717599,
+      "poi_yesil_alan": 7.877513543638883,
+      "poi_gunluk_hizmet": 7.014257566740837,
+      "poi_sosyal_kulturel": 9.191545861295028
+    },
+    "scores": {
+      "poi_gida": 77.35445787857049,
+      "poi_saglik": 97.12427258536952,
+      "poi_egitim": 81.80144151293219,
+      "yuksek_kapasite": 3.0140485609192025,
+      "poi_otobus_duragi": 81.83769852912961,
+      "poi_yesil_alan": 68.48994582544448,
+      "poi_gunluk_hizmet": 71.94296973303665,
+      "poi_sosyal_kulturel": 63.23381655481989
+    },
+    "composite": 67.49162750661404,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.540575367717599
+  },
+  "Örnek Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 17.38128746920606,
+      "poi_saglik": 1.965511682926805,
+      "poi_egitim": 3.8535514080961146,
+      "yuksek_kapasite": 54.57470011201647,
+      "poi_otobus_duragi": 3.6838325923250523,
+      "poi_yesil_alan": 7.325839352736531,
+      "poi_gunluk_hizmet": 10.927551888530816,
+      "poi_sosyal_kulturel": 15.444181730141528
+    },
+    "scores": {
+      "poi_gida": 13.093562653969693,
+      "poi_saglik": 90.17244158536597,
+      "poi_egitim": 80.73224295951943,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 85.26466963069979,
+      "poi_yesil_alan": 70.69664258905388,
+      "poi_gunluk_hizmet": 56.28979244587673,
+      "poi_sosyal_kulturel": 38.22327307943388
+    },
+    "composite": 50.79079845406284,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 17.38128746920606
+  },
+  "Çınar Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 16.515903668904055,
+      "poi_saglik": 3.7677236322045946,
+      "poi_egitim": 3.1244745439947383,
+      "yuksek_kapasite": 49.22670617114517,
+      "poi_otobus_duragi": 1.8378006391703774,
+      "poi_yesil_alan": 6.236324755525087,
+      "poi_gunluk_hizmet": 6.428541143703982,
+      "poi_sosyal_kulturel": 11.843038851406108
+    },
+    "scores": {
+      "poi_gida": 17.420481655479726,
+      "poi_saglik": 81.16138183897704,
+      "poi_egitim": 84.37762728002632,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 92.64879744331849,
+      "poi_yesil_alan": 75.05470097789966,
+      "poi_gunluk_hizmet": 74.28583542518408,
+      "poi_sosyal_kulturel": 52.627844594375574
+    },
+    "composite": 54.059499071715976,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 16.515903668904055
+  },
+  "Selahaddin Eyyubi Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 24.764796771887426,
+      "poi_saglik": 16.51776430486694,
+      "poi_egitim": 12.869630431563033,
+      "yuksek_kapasite": 61.44943916681389,
+      "poi_otobus_duragi": 10.189475260352697,
+      "poi_yesil_alan": 7.441449160958944,
+      "poi_gunluk_hizmet": 25.259230220538324,
+      "poi_sosyal_kulturel": 26.862688295695673
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 17.411178475665302,
+      "poi_egitim": 35.651847842184836,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 59.24209895858921,
+      "poi_yesil_alan": 70.23420335616422,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 20.453724718920483,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 24.764796771887426
+  },
+  "Mevlana Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 4.594193496602304,
+      "poi_saglik": 4.246312858729431,
+      "poi_egitim": 3.7924325614476224,
+      "yuksek_kapasite": 7.055382109020223,
+      "poi_otobus_duragi": 3.631131811715623,
+      "poi_yesil_alan": 3.06859224320962,
+      "poi_gunluk_hizmet": 4.7095639227969714,
+      "poi_sosyal_kulturel": 3.0839395381617196
+    },
+    "scores": {
+      "poi_gida": 77.02903251698848,
+      "poi_saglik": 78.76843570635285,
+      "poi_egitim": 81.03783719276188,
+      "yuksek_kapasite": 52.964119273198506,
+      "poi_otobus_duragi": 85.47547275313751,
+      "poi_yesil_alan": 87.72563102716153,
+      "poi_gunluk_hizmet": 81.16174430881212,
+      "poi_sosyal_kulturel": 87.66424184735313
+    },
+    "composite": 77.6337376420825,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.594193496602304
+  },
+  "Cumhuriyet Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 2.6919140882157215,
+      "poi_saglik": 2.484086090139138,
+      "poi_egitim": 0.2795424224867644,
+      "yuksek_kapasite": 10.671633165872482,
+      "poi_otobus_duragi": 3.4847103089377036,
+      "poi_yesil_alan": 2.171542828929011,
+      "poi_gunluk_hizmet": 2.400239109707572,
+      "poi_sosyal_kulturel": 3.3078628369327316
+    },
+    "scores": {
+      "poi_gida": 86.54042955892139,
+      "poi_saglik": 87.57956954930431,
+      "poi_egitim": 98.60228788756618,
+      "yuksek_kapasite": 28.85577889418346,
+      "poi_otobus_duragi": 86.06115876424919,
+      "poi_yesil_alan": 91.31382868428396,
+      "poi_gunluk_hizmet": 90.3990435611697,
+      "poi_sosyal_kulturel": 86.76854865226908
+    },
+    "composite": 80.45490937013439,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.4847103089377036
+  },
+  "Piri Reis Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 4.420738485323662,
+      "poi_saglik": 6.802365833867257,
+      "poi_egitim": 5.556225236144099,
+      "yuksek_kapasite": 16.593583649141603,
+      "poi_otobus_duragi": 2.4782024198989725,
+      "poi_yesil_alan": 7.243851325696799,
+      "poi_gunluk_hizmet": 9.303531925529898,
+      "poi_sosyal_kulturel": 9.799314133295187
+    },
+    "scores": {
+      "poi_gida": 77.89630757338169,
+      "poi_saglik": 65.98817083066372,
+      "poi_egitim": 72.21887381927951,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 90.0871903204041,
+      "poi_yesil_alan": 71.0245946972128,
+      "poi_gunluk_hizmet": 62.78587229788041,
+      "poi_sosyal_kulturel": 60.80274346681925
+    },
+    "composite": 60.361711270008755,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.802365833867257
+  },
+  "Barbaros Hayrettin Paşa Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 5.057602259908574,
+      "poi_saglik": 2.965496159797271,
+      "poi_egitim": 5.538834714959869,
+      "yuksek_kapasite": 8.469033303932315,
+      "poi_otobus_duragi": 2.0828149171373775,
+      "poi_yesil_alan": 5.859178325449756,
+      "poi_gunluk_hizmet": 7.281724518399198,
+      "poi_sosyal_kulturel": 6.815493617073012
+    },
+    "scores": {
+      "poi_gida": 74.71198870045713,
+      "poi_saglik": 85.17251920101366,
+      "poi_egitim": 72.30582642520066,
+      "yuksek_kapasite": 43.53977797378457,
+      "poi_otobus_duragi": 91.6687403314505,
+      "poi_yesil_alan": 76.56328669820097,
+      "poi_gunluk_hizmet": 70.87310192640321,
+      "poi_sosyal_kulturel": 72.73802553170795
+    },
+    "composite": 72.43550540438679,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.538834714959869
+  },
+  "Güzelyurt Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 13.602591746973188,
+      "poi_saglik": 5.5644779531214335,
+      "poi_egitim": 4.878131283506545,
+      "yuksek_kapasite": 6.589526929482039,
+      "poi_otobus_duragi": 3.103735789501793,
+      "poi_yesil_alan": 4.881143501801565,
+      "poi_gunluk_hizmet": 12.776240106996251,
+      "poi_sosyal_kulturel": 6.652730595919646
+    },
+    "scores": {
+      "poi_gida": 31.987041265134064,
+      "poi_saglik": 72.17761023439283,
+      "poi_egitim": 75.60934358246728,
+      "yuksek_kapasite": 56.069820470119744,
+      "poi_otobus_duragi": 87.58505684199282,
+      "poi_yesil_alan": 80.47542599279373,
+      "poi_gunluk_hizmet": 48.895039572014994,
+      "poi_sosyal_kulturel": 73.3890776163214
+    },
+    "composite": 63.95767508829562,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 13.602591746973188
+  },
+  "Pınar Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 12.571501428499847,
+      "poi_saglik": 7.898666240431953,
+      "poi_egitim": 1.4370524223343297,
+      "yuksek_kapasite": 40.13934183895083,
+      "poi_otobus_duragi": 3.0835159168688637,
+      "poi_yesil_alan": 5.664547886126808,
+      "poi_gunluk_hizmet": 10.59918828334916,
+      "poi_sosyal_kulturel": 12.360665232437324
+    },
+    "scores": {
+      "poi_gida": 37.14249285750076,
+      "poi_saglik": 60.506668797840234,
+      "poi_egitim": 92.81473788832835,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 87.66593633252454,
+      "poi_yesil_alan": 77.34180845549277,
+      "poi_gunluk_hizmet": 57.603246866603364,
+      "poi_sosyal_kulturel": 50.557339070250706
+    },
+    "composite": 53.90419933436985,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 12.571501428499847
+  },
+  "Battalgazi Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 12.700376510366075,
+      "poi_saglik": 6.493952230615968,
+      "poi_egitim": 6.390251203621094,
+      "yuksek_kapasite": 41.27341094976337,
+      "poi_otobus_duragi": 4.4431861897126685,
+      "poi_yesil_alan": 5.3286615198532505,
+      "poi_gunluk_hizmet": 10.321140725683664,
+      "poi_sosyal_kulturel": 8.909408988530137
+    },
+    "scores": {
+      "poi_gida": 36.49811744816962,
+      "poi_saglik": 67.53023884692016,
+      "poi_egitim": 68.04874398189453,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 82.22725524114932,
+      "poi_yesil_alan": 78.685353920587,
+      "poi_gunluk_hizmet": 58.715437097265344,
+      "poi_sosyal_kulturel": 64.36236404587945
+    },
+    "composite": 53.393427715276516,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 12.700376510366075
+  },
+  "Şehitler Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 17.8105879289371,
+      "poi_saglik": 8.96954848103359,
+      "poi_egitim": 5.737304846527071,
+      "yuksek_kapasite": 34.27550590833399,
+      "poi_otobus_duragi": 3.103044649608177,
+      "poi_yesil_alan": 4.197746646876645,
+      "poi_gunluk_hizmet": 3.7503838293267813,
+      "poi_sosyal_kulturel": 5.680802395525917
+    },
+    "scores": {
+      "poi_gida": 10.947060355314498,
+      "poi_saglik": 55.15225759483206,
+      "poi_egitim": 71.31347576736464,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 87.58782140156728,
+      "poi_yesil_alan": 83.20901341249342,
+      "poi_gunluk_hizmet": 84.99846468269287,
+      "poi_sosyal_kulturel": 77.27679041789634
+    },
+    "composite": 50.76420819278417,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 17.8105879289371
+  },
+  "Necip Fazıl Kısakürek Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 15.760183222912673,
+      "poi_saglik": 5.356121137605906,
+      "poi_egitim": 2.019923529925816,
+      "yuksek_kapasite": 28.251160932459907,
+      "poi_otobus_duragi": 2.5936020044319013,
+      "poi_yesil_alan": 7.10991202928252,
+      "poi_gunluk_hizmet": 2.9921388247999614,
+      "poi_sosyal_kulturel": 5.652435930201741
+    },
+    "scores": {
+      "poi_gida": 21.199083885436632,
+      "poi_saglik": 73.21939431197046,
+      "poi_egitim": 89.90038235037092,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 89.6255919822724,
+      "poi_yesil_alan": 71.56035188286992,
+      "poi_gunluk_hizmet": 88.03144470080015,
+      "poi_sosyal_kulturel": 77.39025627919304
+    },
+    "composite": 57.0511600333341,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 15.760183222912673
+  },
+  "Hürriyet Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 13.928183258998235,
+      "poi_saglik": 12.275816616166477,
+      "poi_egitim": 5.037305056072306,
+      "yuksek_kapasite": 24.835644590642485,
+      "poi_otobus_duragi": 4.099531904425819,
+      "poi_yesil_alan": 11.458718220096571,
+      "poi_gunluk_hizmet": 10.874516133059174,
+      "poi_sosyal_kulturel": 9.726996741340598
+    },
+    "scores": {
+      "poi_gida": 30.35908370500883,
+      "poi_saglik": 38.62091691916761,
+      "poi_egitim": 74.81347471963848,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 83.60187238229673,
+      "poi_yesil_alan": 54.16512711961372,
+      "poi_gunluk_hizmet": 56.501935467763296,
+      "poi_sosyal_kulturel": 61.0920130346376
+    },
+    "composite": 44.355869031937026,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 13.928183258998235
+  },
+  "İstiklal Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 7.682609504651648,
+      "poi_saglik": 4.849045807261455,
+      "poi_egitim": 5.1367583806054125,
+      "yuksek_kapasite": 33.36814905489813,
+      "poi_otobus_duragi": 2.7915621552861016,
+      "poi_yesil_alan": 6.6450469994665,
+      "poi_gunluk_hizmet": 9.070966824270428,
+      "poi_sosyal_kulturel": 5.7267131503308635
+    },
+    "scores": {
+      "poi_gida": 61.586952476741764,
+      "poi_saglik": 75.75477096369272,
+      "poi_egitim": 74.31620809697293,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 88.8337513788556,
+      "poi_yesil_alan": 73.419812002134,
+      "poi_gunluk_hizmet": 63.716132702918294,
+      "poi_sosyal_kulturel": 77.09314739867654
+    },
+    "composite": 61.69420223788054,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.682609504651648
+  },
+  "Mehterçeşme Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 7.5430915082429735,
+      "poi_saglik": 2.9705114407481474,
+      "poi_egitim": 5.982431753116308,
+      "yuksek_kapasite": 16.825077860614417,
+      "poi_otobus_duragi": 2.4515991599626425,
+      "poi_yesil_alan": 4.174970624205408,
+      "poi_gunluk_hizmet": 13.188741419034189,
+      "poi_sosyal_kulturel": 8.190185025864565
+    },
+    "scores": {
+      "poi_gida": 62.28454245878513,
+      "poi_saglik": 85.14744279625927,
+      "poi_egitim": 70.08784123441846,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 90.19360336014944,
+      "poi_yesil_alan": 83.30011750317836,
+      "poi_gunluk_hizmet": 47.245034323863244,
+      "poi_sosyal_kulturel": 67.23925989654174
+    },
+    "composite": 62.32077108718272,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.5430915082429735
+  },
+  "Yeşilkent Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 5.794608145510512,
+      "poi_saglik": 5.894053395413393,
+      "poi_egitim": 7.496627918182802,
+      "yuksek_kapasite": 26.27158184736807,
+      "poi_otobus_duragi": 2.9701413935063012,
+      "poi_yesil_alan": 6.857189521490545,
+      "poi_gunluk_hizmet": 13.032483402236968,
+      "poi_sosyal_kulturel": 14.797170884262234
+    },
+    "scores": {
+      "poi_gida": 71.02695927244744,
+      "poi_saglik": 70.52973302293304,
+      "poi_egitim": 62.51686040908599,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 88.1194344259748,
+      "poi_yesil_alan": 72.57124191403783,
+      "poi_gunluk_hizmet": 47.87006639105213,
+      "poi_sosyal_kulturel": 40.81131646295106
+    },
+    "composite": 55.61968527583981,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.496627918182802
+  },
+  "Merkez Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 8.349694187630039,
+      "poi_saglik": 4.2246103370481665,
+      "poi_egitim": 3.8145878599481153,
+      "yuksek_kapasite": 47.853139981235415,
+      "poi_otobus_duragi": 2.5803090514213505,
+      "poi_yesil_alan": 2.0385631389185974,
+      "poi_gunluk_hizmet": 10.455163533336712,
+      "poi_sosyal_kulturel": 5.700684649922465
+    },
+    "scores": {
+      "poi_gida": 58.25152906184981,
+      "poi_saglik": 78.87694831475916,
+      "poi_egitim": 80.92706070025942,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 89.67876379431459,
+      "poi_yesil_alan": 91.84574744432561,
+      "poi_gunluk_hizmet": 58.179345866653144,
+      "poi_sosyal_kulturel": 77.19726140031014
+    },
+    "composite": 64.69695547561442,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.349694187630039
+  },
+  "Üçevler Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 6.223810134494536,
+      "poi_saglik": 3.864651195233295,
+      "poi_egitim": 6.176136577915389,
+      "yuksek_kapasite": 35.5045779275016,
+      "poi_otobus_duragi": 4.0979460420282114,
+      "poi_yesil_alan": 3.9334536764329036,
+      "poi_gunluk_hizmet": 9.116323397203919,
+      "poi_sosyal_kulturel": 4.973925318017717
+    },
+    "scores": {
+      "poi_gida": 68.88094932752732,
+      "poi_saglik": 80.67674402383352,
+      "poi_egitim": 69.11931711042305,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 83.60821583188715,
+      "poi_yesil_alan": 84.2661852942684,
+      "poi_gunluk_hizmet": 63.53470641118433,
+      "poi_sosyal_kulturel": 80.10429872792912
+    },
+    "composite": 64.66624423367878,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.223810134494536
+  },
+  "Fatih Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 7.232797965685343,
+      "poi_saglik": 3.174742774031653,
+      "poi_egitim": 3.917340653150112,
+      "yuksek_kapasite": 37.93957282357594,
+      "poi_otobus_duragi": 3.651181598951264,
+      "poi_yesil_alan": 6.0199412891404,
+      "poi_gunluk_hizmet": 15.49480019064831,
+      "poi_sosyal_kulturel": 8.351155195856585
+    },
+    "scores": {
+      "poi_gida": 63.836010171573285,
+      "poi_saglik": 84.12628612984173,
+      "poi_egitim": 80.41329673424944,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 85.39527360419494,
+      "poi_yesil_alan": 75.9202348434384,
+      "poi_gunluk_hizmet": 38.02079923740676,
+      "poi_sosyal_kulturel": 66.59537921657366
+    },
+    "composite": 61.972774323464996,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.232797965685343
+  },
+  "Talatpaşa Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 14.531552859455138,
+      "poi_saglik": 4.441332429761545,
+      "poi_egitim": 4.185366780121479,
+      "yuksek_kapasite": 28.18213866051308,
+      "poi_otobus_duragi": 2.2601429805256026,
+      "poi_yesil_alan": 7.074445091546869,
+      "poi_gunluk_hizmet": 17.143840876723164,
+      "poi_sosyal_kulturel": 10.889699088158197
+    },
+    "scores": {
+      "poi_gida": 27.342235702724317,
+      "poi_saglik": 77.79333785119228,
+      "poi_egitim": 79.07316609939261,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 90.95942807789758,
+      "poi_yesil_alan": 71.70221963381252,
+      "poi_gunluk_hizmet": 31.42463649310734,
+      "poi_sosyal_kulturel": 56.44120364736721
+    },
+    "composite": 52.32694533203494,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 14.531552859455138
+  },
+  "Akevler Mahallesi 7 sokak": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 15.754939301013229,
+      "poi_saglik": 4.597804814567114,
+      "poi_egitim": 7.294037947513107,
+      "yuksek_kapasite": 24.181241710780913,
+      "poi_otobus_duragi": 2.113775768779774,
+      "poi_yesil_alan": 5.500303922574454,
+      "poi_gunluk_hizmet": 12.015852550096513,
+      "poi_sosyal_kulturel": 4.485195400501025
+    },
+    "scores": {
+      "poi_gida": 21.225303494933854,
+      "poi_saglik": 77.01097592716442,
+      "poi_egitim": 63.52981026243446,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 91.5448969248809,
+      "poi_yesil_alan": 77.99878430970219,
+      "poi_gunluk_hizmet": 51.936589799613955,
+      "poi_sosyal_kulturel": 82.0592183979959
+    },
+    "composite": 54.01787710358851,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 15.754939301013229
+  },
+  "Mehmet Akif Ersoy Mahallesi": {
+    "ilce_adi": "Esenyurt",
+    "avg_times": {
+      "poi_gida": 15.26782794156339,
+      "poi_saglik": 7.577496600869347,
+      "poi_egitim": 8.233551472615344,
+      "yuksek_kapasite": 14.633442322213263,
+      "poi_otobus_duragi": 3.7420600912112265,
+      "poi_yesil_alan": 4.094893605288097,
+      "poi_gunluk_hizmet": 15.10406886471663,
+      "poi_sosyal_kulturel": 6.178432114945672
+    },
+    "scores": {
+      "poi_gida": 23.66086029218305,
+      "poi_saglik": 62.112516995653266,
+      "poi_egitim": 58.83224263692328,
+      "yuksek_kapasite": 2.4437178519115865,
+      "poi_otobus_duragi": 85.0317596351551,
+      "poi_yesil_alan": 83.62042557884762,
+      "poi_gunluk_hizmet": 39.58372454113348,
+      "poi_sosyal_kulturel": 75.28627154021731
+    },
+    "composite": 50.440056847639546,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 15.26782794156339
+  }
+}

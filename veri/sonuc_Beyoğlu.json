@@ -1,0 +1,1217 @@
+{
+  "Bereketzade Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 1.3671542263490037,
+      "poi_saglik": 1.5772137434599927,
+      "poi_egitim": 3.9590668975873236,
+      "yuksek_kapasite": 5.483682180644345,
+      "poi_otobus_duragi": 5.335232012197577,
+      "poi_yesil_alan": 9.003481085867588,
+      "poi_gunluk_hizmet": 1.3350779562083595,
+      "poi_sosyal_kulturel": 0.6970538411019113
+    },
+    "scores": {
+      "poi_gida": 93.16422886825498,
+      "poi_saglik": 92.11393128270004,
+      "poi_egitim": 80.20466551206337,
+      "yuksek_kapasite": 63.44211879570436,
+      "poi_otobus_duragi": 78.6590719512097,
+      "poi_yesil_alan": 63.98607565652965,
+      "poi_gunluk_hizmet": 94.65968817516656,
+      "poi_sosyal_kulturel": 97.21178463559235
+    },
+    "composite": 82.72912588054665,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.335232012197577
+  },
+  "Emekyemez Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 1.9038179215757371,
+      "poi_saglik": 4.364017883380692,
+      "poi_egitim": 4.405696179226209,
+      "yuksek_kapasite": 5.121096906650826,
+      "poi_otobus_duragi": 4.2608254987583924,
+      "poi_yesil_alan": 10.384538719441908,
+      "poi_gunluk_hizmet": 2.0010757727972845,
+      "poi_sosyal_kulturel": 1.3874477315210352
+    },
+    "scores": {
+      "poi_gida": 90.48091039212132,
+      "poi_saglik": 78.17991058309654,
+      "poi_egitim": 77.97151910386896,
+      "yuksek_kapasite": 65.85935395566116,
+      "poi_otobus_duragi": 82.95669800496643,
+      "poi_yesil_alan": 58.46184512223237,
+      "poi_gunluk_hizmet": 91.99569690881087,
+      "poi_sosyal_kulturel": 94.45020907391586
+    },
+    "composite": 78.88540003288999,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.405696179226209
+  },
+  "Kemankeş Karamustafa Paşa Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 0.10430558796325431,
+      "poi_saglik": 3.9777608889647342,
+      "poi_egitim": 3.893940706733951,
+      "yuksek_kapasite": 4.5388212771814604,
+      "poi_otobus_duragi": 4.021357868361256,
+      "poi_yesil_alan": 4.987065913097913,
+      "poi_gunluk_hizmet": 1.8935058677722614,
+      "poi_sosyal_kulturel": 0.28624145651392285
+    },
+    "scores": {
+      "poi_gida": 99.47847206018373,
+      "poi_saglik": 80.11119555517632,
+      "poi_egitim": 80.53029646633024,
+      "yuksek_kapasite": 69.74119148545694,
+      "poi_otobus_duragi": 83.91456852655497,
+      "poi_yesil_alan": 80.05173634760835,
+      "poi_gunluk_hizmet": 92.42597652891095,
+      "poi_sosyal_kulturel": 98.85503417394432
+    },
+    "composite": 85.18176019830753,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.021357868361256
+  },
+  "Arap Cami Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 2.8889716701398225,
+      "poi_saglik": 3.4273777962435332,
+      "poi_egitim": 3.031122295789741,
+      "yuksek_kapasite": 3.542847890626033,
+      "poi_otobus_duragi": 3.243921915883723,
+      "poi_yesil_alan": 11.041615153536792,
+      "poi_gunluk_hizmet": 1.8320115818089875,
+      "poi_sosyal_kulturel": 2.2071648215720994
+    },
+    "scores": {
+      "poi_gida": 85.5551416493009,
+      "poi_saglik": 82.86311101878233,
+      "poi_egitim": 84.8443885210513,
+      "yuksek_kapasite": 76.38101406249311,
+      "poi_otobus_duragi": 87.0243123364651,
+      "poi_yesil_alan": 55.83353938585282,
+      "poi_gunluk_hizmet": 92.67195367276405,
+      "poi_sosyal_kulturel": 91.1713407137116
+    },
+    "composite": 80.85618552699799,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.4273777962435332
+  },
+  "Şahkulu Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 0.16239138193817704,
+      "poi_saglik": 2.7759914725629375,
+      "poi_egitim": 3.9464384419443794,
+      "yuksek_kapasite": 2.2509141768973593,
+      "poi_otobus_duragi": 4.401292954183209,
+      "poi_yesil_alan": 6.199701948761043,
+      "poi_gunluk_hizmet": 0.8438159903371013,
+      "poi_sosyal_kulturel": 0.37876154554537594
+    },
+    "scores": {
+      "poi_gida": 99.18804309030912,
+      "poi_saglik": 86.1200426371853,
+      "poi_egitim": 80.2678077902781,
+      "yuksek_kapasite": 84.99390548735094,
+      "poi_otobus_duragi": 82.39482818326717,
+      "poi_yesil_alan": 75.20119220495583,
+      "poi_gunluk_hizmet": 96.62473603865159,
+      "poi_sosyal_kulturel": 98.48495381781849
+    },
+    "composite": 87.90863220449889,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.9464384419443794
+  },
+  "Hacımimi Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 0.020008222133860977,
+      "poi_saglik": 0.08848312240107975,
+      "poi_egitim": 1.5647470006352817,
+      "yuksek_kapasite": 2.9066258452119955,
+      "poi_otobus_duragi": 2.203984478727401,
+      "poi_yesil_alan": 2.104814551830064,
+      "poi_gunluk_hizmet": 3.1292478660398704,
+      "poi_sosyal_kulturel": 0.31785449036982083
+    },
+    "scores": {
+      "poi_gida": 99.89995888933069,
+      "poi_saglik": 99.55758438799461,
+      "poi_egitim": 92.17626499682359,
+      "yuksek_kapasite": 80.62249436525336,
+      "poi_otobus_duragi": 91.1840620850904,
+      "poi_yesil_alan": 91.58074179267975,
+      "poi_gunluk_hizmet": 87.48300853584053,
+      "poi_sosyal_kulturel": 98.72858203852071
+    },
+    "composite": 93.57676682386193,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 2.203984478727401
+  },
+  "Müeyyedzade Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 1.8923393611071155,
+      "poi_saglik": 1.6005276168311846,
+      "poi_egitim": 1.2858550709069538,
+      "yuksek_kapasite": 4.168006554919228,
+      "poi_otobus_duragi": 1.4132722325342584,
+      "poi_yesil_alan": 5.56448499235584,
+      "poi_gunluk_hizmet": 1.1446154845482126,
+      "poi_sosyal_kulturel": 0.9591476706204501
+    },
+    "scores": {
+      "poi_gida": 90.53830319446442,
+      "poi_saglik": 91.99736191584408,
+      "poi_egitim": 93.57072464546523,
+      "yuksek_kapasite": 72.21328963387181,
+      "poi_otobus_duragi": 94.34691106986297,
+      "poi_yesil_alan": 77.74206003057664,
+      "poi_gunluk_hizmet": 95.42153806180715,
+      "poi_sosyal_kulturel": 96.1634093175182
+    },
+    "composite": 87.93057585820607,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 1.8923393611071155
+  },
+  "Kılıçali Paşa Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 0.5724822909638371,
+      "poi_saglik": 4.7651343665211785,
+      "poi_egitim": 6.14743372960914,
+      "yuksek_kapasite": 4.643412236042415,
+      "poi_otobus_duragi": 0.6668185456647514,
+      "poi_yesil_alan": 3.316516372894044,
+      "poi_gunluk_hizmet": 0.4461956094858197,
+      "poi_sosyal_kulturel": 0.6042576801258065
+    },
+    "scores": {
+      "poi_gida": 97.13758854518082,
+      "poi_saglik": 76.17432816739411,
+      "poi_egitim": 69.2628313519543,
+      "yuksek_kapasite": 69.04391842638391,
+      "poi_otobus_duragi": 97.33272581734099,
+      "poi_yesil_alan": 86.73393450842383,
+      "poi_gunluk_hizmet": 98.21521756205672,
+      "poi_sosyal_kulturel": 97.58296927949678
+    },
+    "composite": 84.29299307475314,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.14743372960914
+  },
+  "Firuzağa Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 1.2808382687113289,
+      "poi_saglik": 2.666303674092627,
+      "poi_egitim": 1.463878270364469,
+      "yuksek_kapasite": 5.404370809514751,
+      "poi_otobus_duragi": 5.3543343398523024,
+      "poi_yesil_alan": 1.9353536635386543,
+      "poi_gunluk_hizmet": 2.4874635770781923,
+      "poi_sosyal_kulturel": 1.6050978442190549
+    },
+    "scores": {
+      "poi_gida": 93.59580865644335,
+      "poi_saglik": 86.66848162953687,
+      "poi_egitim": 92.68060864817765,
+      "yuksek_kapasite": 63.97086126990166,
+      "poi_otobus_duragi": 78.5826626405908,
+      "poi_yesil_alan": 92.25858534584538,
+      "poi_gunluk_hizmet": 90.05014569168723,
+      "poi_sosyal_kulturel": 93.57960862312378
+    },
+    "composite": 86.53231673897935,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.3543343398523024
+  },
+  "Tomtom Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 2.9740406609912102,
+      "poi_saglik": 2.5648774826290945,
+      "poi_egitim": 1.162701648621502,
+      "yuksek_kapasite": 3.798365784905623,
+      "poi_otobus_duragi": 6.821553057408631,
+      "poi_yesil_alan": 1.2737818428795666,
+      "poi_gunluk_hizmet": 2.1979474790692235,
+      "poi_sosyal_kulturel": 2.1375707707197913
+    },
+    "scores": {
+      "poi_gida": 85.12979669504395,
+      "poi_saglik": 87.17561258685453,
+      "poi_egitim": 94.1864917568925,
+      "yuksek_kapasite": 74.67756143396251,
+      "poi_otobus_duragi": 72.71378777036549,
+      "poi_yesil_alan": 94.90487262848173,
+      "poi_gunluk_hizmet": 91.2082100837231,
+      "poi_sosyal_kulturel": 91.44971691712084
+    },
+    "composite": 86.69568905639733,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.798365784905623
+  },
+  "Asmalı Mescit Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 1.2870208799182794,
+      "poi_saglik": 1.0762276541389642,
+      "poi_egitim": 3.094900656446323,
+      "yuksek_kapasite": 2.329864077416818,
+      "poi_otobus_duragi": 3.8695458380060535,
+      "poi_yesil_alan": 1.290028597361096,
+      "poi_gunluk_hizmet": 1.0570530949845014,
+      "poi_sosyal_kulturel": 1.0255684029535264
+    },
+    "scores": {
+      "poi_gida": 93.5648956004086,
+      "poi_saglik": 94.61886172930518,
+      "poi_egitim": 84.52549671776839,
+      "yuksek_kapasite": 84.46757281722121,
+      "poi_otobus_duragi": 84.52181664797578,
+      "poi_yesil_alan": 94.83988561055561,
+      "poi_gunluk_hizmet": 95.771787620062,
+      "poi_sosyal_kulturel": 95.8977263881859
+    },
+    "composite": 91.22833749107774,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.094900656446323
+  },
+  "Evliya Çelebi Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 1.2959514077794767,
+      "poi_saglik": 1.9277243267514457,
+      "poi_egitim": 0.7572773573700042,
+      "yuksek_kapasite": 4.564172276383501,
+      "poi_otobus_duragi": 2.2694158922638588,
+      "poi_yesil_alan": 2.499937436353321,
+      "poi_gunluk_hizmet": 2.266961933976727,
+      "poi_sosyal_kulturel": 1.3120548961227918
+    },
+    "scores": {
+      "poi_gida": 93.52024296110261,
+      "poi_saglik": 90.36137836624277,
+      "poi_egitim": 96.21361321314998,
+      "yuksek_kapasite": 69.57218482411,
+      "poi_otobus_duragi": 90.92233643094457,
+      "poi_yesil_alan": 90.00025025458672,
+      "poi_gunluk_hizmet": 90.93215226409309,
+      "poi_sosyal_kulturel": 94.75178041550883
+    },
+    "composite": 89.11448326226683,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 2.2694158922638588
+  },
+  "Bedrettin Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 6.01336013166354,
+      "poi_saglik": 7.782536615255192,
+      "poi_egitim": 15.87977731605634,
+      "yuksek_kapasite": 16.67356666987188,
+      "poi_otobus_duragi": 3.2743911744011185,
+      "poi_yesil_alan": 2.9121616951451497,
+      "poi_gunluk_hizmet": 9.87168922192803,
+      "poi_sosyal_kulturel": 6.586794445020803
+    },
+    "scores": {
+      "poi_gida": 69.9331993416823,
+      "poi_saglik": 61.087316923724046,
+      "poi_egitim": 20.60111341971831,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 86.90243530239552,
+      "poi_yesil_alan": 88.35135321941941,
+      "poi_gunluk_hizmet": 60.513243112287874,
+      "poi_sosyal_kulturel": 73.65282221991679
+    },
+    "composite": 54.82566053100918,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 15.87977731605634
+  },
+  "Katip Mustafa Çelebi Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 0.46039523649859837,
+      "poi_saglik": 1.9265715269819959,
+      "poi_egitim": 0.499776602784441,
+      "yuksek_kapasite": 3.2723609777264513,
+      "poi_otobus_duragi": 4.184319158685735,
+      "poi_yesil_alan": 5.080985392655956,
+      "poi_gunluk_hizmet": 1.9118033540029786,
+      "poi_sosyal_kulturel": 0.1656951227803821
+    },
+    "scores": {
+      "poi_gida": 97.698023817507,
+      "poi_saglik": 90.36714236509002,
+      "poi_egitim": 97.50111698607779,
+      "yuksek_kapasite": 78.18426014849032,
+      "poi_otobus_duragi": 83.26272336525706,
+      "poi_yesil_alan": 79.67605842937617,
+      "poi_gunluk_hizmet": 92.35278658398809,
+      "poi_sosyal_kulturel": 99.33721950887848
+    },
+    "composite": 90.14627081133027,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.2723609777264513
+  },
+  "Cihangir Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 1.522574688051395,
+      "poi_saglik": 0.2871031494231647,
+      "poi_egitim": 3.5047324406516727,
+      "yuksek_kapasite": 6.825075484425542,
+      "poi_otobus_duragi": 5.3134772443963865,
+      "poi_yesil_alan": 2.143284262864275,
+      "poi_gunluk_hizmet": 2.3255298396291546,
+      "poi_sosyal_kulturel": 0.48965361138181457
+    },
+    "scores": {
+      "poi_gida": 92.38712655974302,
+      "poi_saglik": 98.56448425288417,
+      "poi_egitim": 82.47633779674163,
+      "yuksek_kapasite": 54.49949677049639,
+      "poi_otobus_duragi": 78.74609102241446,
+      "poi_yesil_alan": 91.42686294854289,
+      "poi_gunluk_hizmet": 90.69788064148338,
+      "poi_sosyal_kulturel": 98.04138555447274
+    },
+    "composite": 86.1782563186901,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.3134772443963865
+  },
+  "Gümüşsuyu Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 4.502353306138876,
+      "poi_saglik": 4.22505385361289,
+      "poi_egitim": 8.135442679738265,
+      "yuksek_kapasite": 4.26546082427109,
+      "poi_otobus_duragi": 1.164807392373206,
+      "poi_yesil_alan": 3.9011314150987673,
+      "poi_gunluk_hizmet": 1.7541473684972315,
+      "poi_sosyal_kulturel": 0.5010503176397054
+    },
+    "scores": {
+      "poi_gida": 77.48823346930563,
+      "poi_saglik": 78.87473073193554,
+      "poi_egitim": 59.32278660130868,
+      "yuksek_kapasite": 71.56359450485941,
+      "poi_otobus_duragi": 95.34077043050718,
+      "poi_yesil_alan": 84.39547433960493,
+      "poi_gunluk_hizmet": 92.98341052601107,
+      "poi_sosyal_kulturel": 97.99579872944118
+    },
+    "composite": 79.69235925393501,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.135442679738265
+  },
+  "Ömer Avni Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 0.9506812589278567,
+      "poi_saglik": 3.493504509632097,
+      "poi_egitim": 8.097224581268618,
+      "yuksek_kapasite": 7.299830447459203,
+      "poi_otobus_duragi": 3.884986397276244,
+      "poi_yesil_alan": 4.752072098436201,
+      "poi_gunluk_hizmet": 4.765388810215566,
+      "poi_sosyal_kulturel": 0.8619874000430348
+    },
+    "scores": {
+      "poi_gida": 95.24659370536071,
+      "poi_saglik": 82.53247745183951,
+      "poi_egitim": 59.51387709365691,
+      "yuksek_kapasite": 51.334463683605314,
+      "poi_otobus_duragi": 84.46005441089503,
+      "poi_yesil_alan": 80.9917116062552,
+      "poi_gunluk_hizmet": 80.93844475913774,
+      "poi_sosyal_kulturel": 96.55205039982786
+    },
+    "composite": 78.66690044241534,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.097224581268618
+  },
+  "Pürtelaş Hasan Efendi Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 1.4348710308192423,
+      "poi_saglik": 1.5488075305169644,
+      "poi_egitim": 1.7194827602714302,
+      "yuksek_kapasite": 3.0121651570806325,
+      "poi_otobus_duragi": 2.7313172901857725,
+      "poi_yesil_alan": 0.9970070855283394,
+      "poi_gunluk_hizmet": 2.3310392571170038,
+      "poi_sosyal_kulturel": 1.1640945063214765
+    },
+    "scores": {
+      "poi_gida": 92.82564484590378,
+      "poi_saglik": 92.25596234741518,
+      "poi_egitim": 91.40258619864285,
+      "yuksek_kapasite": 79.91889895279579,
+      "poi_otobus_duragi": 89.07473083925692,
+      "poi_yesil_alan": 96.01197165788665,
+      "poi_gunluk_hizmet": 90.67584297153198,
+      "poi_sosyal_kulturel": 95.3436219747141
+    },
+    "composite": 90.98592729496332,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 2.7313172901857725
+  },
+  "Yenişehir Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 4.02309176953397,
+      "poi_saglik": 3.395377880097815,
+      "poi_egitim": 7.811844871455659,
+      "yuksek_kapasite": 12.327498851538186,
+      "poi_otobus_duragi": 3.458904717549115,
+      "poi_yesil_alan": 4.261405489414198,
+      "poi_gunluk_hizmet": 4.346560206124965,
+      "poi_sosyal_kulturel": 4.421321887998439
+    },
+    "scores": {
+      "poi_gida": 79.88454115233014,
+      "poi_saglik": 83.02311059951093,
+      "poi_egitim": 60.940775642721704,
+      "yuksek_kapasite": 17.816674323078765,
+      "poi_otobus_duragi": 86.16438112980353,
+      "poi_yesil_alan": 82.95437804234321,
+      "poi_gunluk_hizmet": 82.61375917550014,
+      "poi_sosyal_kulturel": 82.31471244800625
+    },
+    "composite": 69.88056476317561,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.811844871455659
+  },
+  "Bostan Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 2.2906376000265474,
+      "poi_saglik": 2.1494131031284094,
+      "poi_egitim": 5.672854678412964,
+      "yuksek_kapasite": 7.955560775602445,
+      "poi_otobus_duragi": 1.401845649155673,
+      "poi_yesil_alan": 7.3161661762560755,
+      "poi_gunluk_hizmet": 5.833134202280492,
+      "poi_sosyal_kulturel": 0.7099188558564918
+    },
+    "scores": {
+      "poi_gida": 88.54681199986726,
+      "poi_saglik": 89.25293448435795,
+      "poi_egitim": 71.63572660793518,
+      "yuksek_kapasite": 46.962928162650364,
+      "poi_otobus_duragi": 94.39261740337732,
+      "poi_yesil_alan": 70.7353352949757,
+      "poi_gunluk_hizmet": 76.66746319087802,
+      "poi_sosyal_kulturel": 97.16032457657403
+    },
+    "composite": 78.71280079187193,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.672854678412964
+  },
+  "Kalyoncu Kulluğu Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 0.9698434202898457,
+      "poi_saglik": 1.3183411808709253,
+      "poi_egitim": 5.026894770072568,
+      "yuksek_kapasite": 5.557240804050871,
+      "poi_otobus_duragi": 1.6438308011048914,
+      "poi_yesil_alan": 8.14479950558987,
+      "poi_gunluk_hizmet": 3.989865845502858,
+      "poi_sosyal_kulturel": 0.9199182797792202
+    },
+    "scores": {
+      "poi_gida": 95.15078289855077,
+      "poi_saglik": 93.40829409564537,
+      "poi_egitim": 74.86552614963716,
+      "yuksek_kapasite": 62.9517279729942,
+      "poi_otobus_duragi": 93.42467679558042,
+      "poi_yesil_alan": 67.42080197764052,
+      "poi_gunluk_hizmet": 84.04053661798856,
+      "poi_sosyal_kulturel": 96.32032688088313
+    },
+    "composite": 83.24656237579076,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.026894770072568
+  },
+  "Çukur Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 2.219454333712345,
+      "poi_saglik": 2.576582510723539,
+      "poi_egitim": 6.110706758411935,
+      "yuksek_kapasite": 5.516042939574855,
+      "poi_otobus_duragi": 3.9267644179359054,
+      "poi_yesil_alan": 9.909322614494075,
+      "poi_gunluk_hizmet": 5.4110512370145365,
+      "poi_sosyal_kulturel": 2.3178448457477603
+    },
+    "scores": {
+      "poi_gida": 88.90272833143827,
+      "poi_saglik": 87.1170874463823,
+      "poi_egitim": 69.44646620794033,
+      "yuksek_kapasite": 63.2263804028343,
+      "poi_otobus_duragi": 84.29294232825639,
+      "poi_yesil_alan": 60.362709542023694,
+      "poi_gunluk_hizmet": 78.35579505194185,
+      "poi_sosyal_kulturel": 90.72862061700896
+    },
+    "composite": 77.90551751426172,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.110706758411935
+  },
+  "Bülbül Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 1.1511006814935842,
+      "poi_saglik": 1.4707876605242072,
+      "poi_egitim": 7.256093462411371,
+      "yuksek_kapasite": 7.101424375673814,
+      "poi_otobus_duragi": 2.819654069996891,
+      "poi_yesil_alan": 9.014377068729452,
+      "poi_gunluk_hizmet": 5.75131829828849,
+      "poi_sosyal_kulturel": 3.694977180798308
+    },
+    "scores": {
+      "poi_gida": 94.24449659253207,
+      "poi_saglik": 92.64606169737897,
+      "poi_egitim": 63.71953268794315,
+      "yuksek_kapasite": 52.657170828841245,
+      "poi_otobus_duragi": 88.72138372001244,
+      "poi_yesil_alan": 63.94249172508219,
+      "poi_gunluk_hizmet": 76.99472680684603,
+      "poi_sosyal_kulturel": 85.22009127680677
+    },
+    "composite": 77.53436960696332,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.256093462411371
+  },
+  "Kocatepe Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 0.5051429227832379,
+      "poi_saglik": 1.3088564159792544,
+      "poi_egitim": 8.445694231317647,
+      "yuksek_kapasite": 5.514239245236302,
+      "poi_otobus_duragi": 1.3820587449342128,
+      "poi_yesil_alan": 5.066686974401584,
+      "poi_gunluk_hizmet": 0.7882580062643285,
+      "poi_sosyal_kulturel": 1.1318365027941104
+    },
+    "scores": {
+      "poi_gida": 97.47428538608382,
+      "poi_saglik": 93.45571792010374,
+      "poi_egitim": 57.771528843411765,
+      "yuksek_kapasite": 63.238405031757985,
+      "poi_otobus_duragi": 94.47176502026315,
+      "poi_yesil_alan": 79.73325210239366,
+      "poi_gunluk_hizmet": 96.84696797494269,
+      "poi_sosyal_kulturel": 95.47265398882357
+    },
+    "composite": 83.6961556514539,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.445694231317647
+  },
+  "Şehit Muhtar Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 2.1111716551821536,
+      "poi_saglik": 1.5655362963068853,
+      "poi_egitim": 3.5074174006705294,
+      "yuksek_kapasite": 4.599148779497585,
+      "poi_otobus_duragi": 1.217102500653522,
+      "poi_yesil_alan": 8.985581797198758,
+      "poi_gunluk_hizmet": 3.247216691858518,
+      "poi_sosyal_kulturel": 2.906020909868529
+    },
+    "scores": {
+      "poi_gida": 89.44414172408923,
+      "poi_saglik": 92.17231851846557,
+      "poi_egitim": 82.46291299664735,
+      "yuksek_kapasite": 69.33900813668276,
+      "poi_otobus_duragi": 95.13158999738592,
+      "poi_yesil_alan": 64.05767281120497,
+      "poi_gunluk_hizmet": 87.01113323256592,
+      "poi_sosyal_kulturel": 88.37591636052589
+    },
+    "composite": 82.80305224391763,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.5074174006705294
+  },
+  "Hüseyinağa Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 0.015096412665213402,
+      "poi_saglik": 2.2521238578823426,
+      "poi_egitim": 2.2577403471906305,
+      "yuksek_kapasite": 2.5316747226026317,
+      "poi_otobus_duragi": 1.4325185408796124,
+      "poi_yesil_alan": 6.74728410462458,
+      "poi_gunluk_hizmet": 0.31245672830718035,
+      "poi_sosyal_kulturel": 1.0349721619315624
+    },
+    "scores": {
+      "poi_gida": 99.92451793667392,
+      "poi_saglik": 88.73938071058829,
+      "poi_egitim": 88.71129826404685,
+      "yuksek_kapasite": 83.12216851598245,
+      "poi_otobus_duragi": 94.26992583648155,
+      "poi_yesil_alan": 73.01086358150168,
+      "poi_gunluk_hizmet": 98.75017308677127,
+      "poi_sosyal_kulturel": 95.86011135227375
+    },
+    "composite": 89.54862564062618,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 2.2577403471906305
+  },
+  "Kamer Hatun Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 4.575604646634268,
+      "poi_saglik": 5.116544691979371,
+      "poi_egitim": 7.441176264830708,
+      "yuksek_kapasite": 6.406894241791708,
+      "poi_otobus_duragi": 3.3879893249287885,
+      "poi_yesil_alan": 5.542199750710513,
+      "poi_gunluk_hizmet": 4.302224925108445,
+      "poi_sosyal_kulturel": 3.5969971371876137
+    },
+    "scores": {
+      "poi_gida": 77.12197676682865,
+      "poi_saglik": 74.41727654010315,
+      "poi_egitim": 62.794118675846455,
+      "yuksek_kapasite": 57.28737172138862,
+      "poi_otobus_duragi": 86.44804270028484,
+      "poi_yesil_alan": 77.83120099715795,
+      "poi_gunluk_hizmet": 82.79110029956622,
+      "poi_sosyal_kulturel": 85.61201145124954
+    },
+    "composite": 73.75134186209193,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.441176264830708
+  },
+  "Yahya Kahya Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 2.1157251159430337,
+      "poi_saglik": 1.551813028112289,
+      "poi_egitim": 4.31135030605063,
+      "yuksek_kapasite": 10.716603144062002,
+      "poi_otobus_duragi": 2.851094280256771,
+      "poi_yesil_alan": 6.440193049596332,
+      "poi_gunluk_hizmet": 2.835168220636273,
+      "poi_sosyal_kulturel": 3.0101284654078215
+    },
+    "scores": {
+      "poi_gida": 89.42137442028482,
+      "poi_saglik": 92.24093485943855,
+      "poi_egitim": 78.44324846974685,
+      "yuksek_kapasite": 28.555979039586653,
+      "poi_otobus_duragi": 88.59562287897292,
+      "poi_yesil_alan": 74.23922780161467,
+      "poi_gunluk_hizmet": 88.65932711745491,
+      "poi_sosyal_kulturel": 87.95948613836872
+    },
+    "composite": 77.13517650678057,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.31135030605063
+  },
+  "Çatma Mescit Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 1.3164099017677817,
+      "poi_saglik": 3.8032098310439806,
+      "poi_egitim": 3.8174674828098465,
+      "yuksek_kapasite": 6.491102009745403,
+      "poi_otobus_duragi": 4.185926609553902,
+      "poi_yesil_alan": 4.323552069605588,
+      "poi_gunluk_hizmet": 4.090576567228994,
+      "poi_sosyal_kulturel": 1.515391970258239
+    },
+    "scores": {
+      "poi_gida": 93.4179504911611,
+      "poi_saglik": 80.9839508447801,
+      "poi_egitim": 80.91266258595077,
+      "yuksek_kapasite": 56.72598660169731,
+      "poi_otobus_duragi": 83.25629356178439,
+      "poi_yesil_alan": 82.70579172157765,
+      "poi_gunluk_hizmet": 83.63769373108403,
+      "poi_sosyal_kulturel": 93.93843211896704
+    },
+    "composite": 81.62151344524001,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.185926609553902
+  },
+  "Kuloğlu Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 1.6369350722349096,
+      "poi_saglik": 2.277434349820947,
+      "poi_egitim": 2.310230967844468,
+      "yuksek_kapasite": 3.385150361140955,
+      "poi_otobus_duragi": 5.077069255130144,
+      "poi_yesil_alan": 4.486411769139469,
+      "poi_gunluk_hizmet": 2.2722833045197968,
+      "poi_sosyal_kulturel": 1.3239195050365653
+    },
+    "scores": {
+      "poi_gida": 91.81532463882544,
+      "poi_saglik": 88.61282825089528,
+      "poi_egitim": 88.44884516077765,
+      "yuksek_kapasite": 77.43233092572697,
+      "poi_otobus_duragi": 79.69172297947942,
+      "poi_yesil_alan": 82.05435292344212,
+      "poi_gunluk_hizmet": 90.91086678192082,
+      "poi_sosyal_kulturel": 94.70432197985373
+    },
+    "composite": 86.9488982654046,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.385150361140955
+  },
+  "Kadı Mehmet Efendi Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 4.365395610222559,
+      "poi_saglik": 0.5945620717680882,
+      "poi_egitim": 9.092216165974442,
+      "yuksek_kapasite": 15.581803608703687,
+      "poi_otobus_duragi": 3.873894154729145,
+      "poi_yesil_alan": 4.235959196703098,
+      "poi_gunluk_hizmet": 5.618760586227657,
+      "poi_sosyal_kulturel": 5.077744453609109
+    },
+    "scores": {
+      "poi_gida": 78.1730219488872,
+      "poi_saglik": 97.02718964115957,
+      "poi_egitim": 54.538919170127784,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 84.50442338108341,
+      "poi_yesil_alan": 83.0561632131876,
+      "poi_gunluk_hizmet": 77.52495765508938,
+      "poi_sosyal_kulturel": 79.68902218556356
+    },
+    "composite": 67.93259474392651,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.092216165974442
+  },
+  "Camiikebir Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 8.795156775651124,
+      "poi_saglik": 3.8366581985180064,
+      "poi_egitim": 6.69975690186188,
+      "yuksek_kapasite": 19.455363313859472,
+      "poi_otobus_duragi": 1.167898799232885,
+      "poi_yesil_alan": 7.4475216013652155,
+      "poi_gunluk_hizmet": 10.787689219830138,
+      "poi_sosyal_kulturel": 2.8180975077043766
+    },
+    "scores": {
+      "poi_gida": 56.024216121744374,
+      "poi_saglik": 80.81670900740997,
+      "poi_egitim": 66.5012154906906,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 95.32840480306845,
+      "poi_yesil_alan": 70.20991359453915,
+      "poi_gunluk_hizmet": 56.849243120679446,
+      "poi_sosyal_kulturel": 88.7276099691825
+    },
+    "composite": 61.61329294484763,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.795156775651124
+  },
+  "Küçük Piyale Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 2.6021553509867275,
+      "poi_saglik": 3.6084457731130195,
+      "poi_egitim": 5.440069021368387,
+      "yuksek_kapasite": 15.203533127978472,
+      "poi_otobus_duragi": 3.6722559294136548,
+      "poi_yesil_alan": 5.786960797896791,
+      "poi_gunluk_hizmet": 4.020628163642368,
+      "poi_sosyal_kulturel": 6.520534013401543
+    },
+    "scores": {
+      "poi_gida": 86.98922324506636,
+      "poi_saglik": 81.95777113443489,
+      "poi_egitim": 72.79965489315806,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 85.31097628234538,
+      "poi_yesil_alan": 76.85215680841284,
+      "poi_gunluk_hizmet": 83.91748734543053,
+      "poi_sosyal_kulturel": 73.91786394639384
+    },
+    "composite": 68.04987112729395,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.440069021368387
+  },
+  "İstiklal Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 9.174944662298913,
+      "poi_saglik": 7.271368041848253,
+      "poi_egitim": 7.519131433502693,
+      "yuksek_kapasite": 16.940771686390747,
+      "poi_otobus_duragi": 5.102650713871517,
+      "poi_yesil_alan": 4.4385959892702695,
+      "poi_gunluk_hizmet": 8.40407948682613,
+      "poi_sosyal_kulturel": 7.1314816946017086
+    },
+    "scores": {
+      "poi_gida": 54.125276688505444,
+      "poi_saglik": 63.643159790758745,
+      "poi_egitim": 62.404342832486535,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 79.58939714451392,
+      "poi_yesil_alan": 82.24561604291893,
+      "poi_gunluk_hizmet": 66.38368205269546,
+      "poi_sosyal_kulturel": 71.47407322159316
+    },
+    "composite": 56.67424993796705,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.174944662298913
+  },
+  "Hacıahmet Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 7.3562555849344635,
+      "poi_saglik": 1.322648176092197,
+      "poi_egitim": 4.227733444927896,
+      "yuksek_kapasite": 15.65137811960128,
+      "poi_otobus_duragi": 6.169732811600994,
+      "poi_yesil_alan": 1.9425159378894317,
+      "poi_gunluk_hizmet": 8.135111158146035,
+      "poi_sosyal_kulturel": 4.6206769447367435
+    },
+    "scores": {
+      "poi_gida": 63.21872207532768,
+      "poi_saglik": 93.38675911953902,
+      "poi_egitim": 78.86133277536051,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 75.32106875359602,
+      "poi_yesil_alan": 92.22993624844227,
+      "poi_gunluk_hizmet": 67.45955536741586,
+      "poi_sosyal_kulturel": 81.51729222105303
+    },
+    "composite": 68.10516854828329,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.3562555849344635
+  },
+  "Sururi Mehmet Efendi Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 1.6283838803642803,
+      "poi_saglik": 4.968203970816451,
+      "poi_egitim": 0.4876208312851319,
+      "yuksek_kapasite": 8.054932948021271,
+      "poi_otobus_duragi": 5.189938861684575,
+      "poi_yesil_alan": 5.536761175397279,
+      "poi_gunluk_hizmet": 4.262607293107401,
+      "poi_sosyal_kulturel": 3.4004542334576127
+    },
+    "scores": {
+      "poi_gida": 91.85808059817859,
+      "poi_saglik": 75.15898014591774,
+      "poi_egitim": 97.56189584357435,
+      "yuksek_kapasite": 46.30044701319152,
+      "poi_otobus_duragi": 79.24024455326169,
+      "poi_yesil_alan": 77.85295529841089,
+      "poi_gunluk_hizmet": 82.9495708275704,
+      "poi_sosyal_kulturel": 86.39818306616955
+    },
+    "composite": 79.08174381688872,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.189938861684575
+  },
+  "Kaptanpaşa Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 3.882499741513567,
+      "poi_saglik": 4.894036959980395,
+      "poi_egitim": 4.255293780640321,
+      "yuksek_kapasite": 22.943308807065627,
+      "poi_otobus_duragi": 2.025035536096395,
+      "poi_yesil_alan": 5.5955355215500235,
+      "poi_gunluk_hizmet": 10.928814593452664,
+      "poi_sosyal_kulturel": 7.431912770142748
+    },
+    "scores": {
+      "poi_gida": 80.58750129243217,
+      "poi_saglik": 75.52981520009803,
+      "poi_egitim": 78.7235310967984,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 91.89985785561441,
+      "poi_yesil_alan": 77.61785791379991,
+      "poi_gunluk_hizmet": 56.28474162618935,
+      "poi_sosyal_kulturel": 70.272348919429
+    },
+    "composite": 65.18640796301104,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.894036959980395
+  },
+  "Keçeci Piri Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 1.468157740718944,
+      "poi_saglik": 5.293216914104163,
+      "poi_egitim": 4.325340499867617,
+      "yuksek_kapasite": 19.996813435939718,
+      "poi_otobus_duragi": 3.7109948242548296,
+      "poi_yesil_alan": 1.808657854124543,
+      "poi_gunluk_hizmet": 12.599401214030552,
+      "poi_sosyal_kulturel": 6.50527944657307
+    },
+    "scores": {
+      "poi_gida": 92.65921129640529,
+      "poi_saglik": 73.53391542947918,
+      "poi_egitim": 78.3732975006619,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 85.15602070298068,
+      "poi_yesil_alan": 92.76536858350183,
+      "poi_gunluk_hizmet": 49.6023951438778,
+      "poi_sosyal_kulturel": 73.97888221370772
+    },
+    "composite": 68.62973626661815,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.293216914104163
+  },
+  "Kulaksız Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 6.320784028025715,
+      "poi_saglik": 5.675090261521835,
+      "poi_egitim": 6.26178232260129,
+      "yuksek_kapasite": 22.00159194797177,
+      "poi_otobus_duragi": 2.176941709572353,
+      "poi_yesil_alan": 5.141487511717678,
+      "poi_gunluk_hizmet": 9.113670692211207,
+      "poi_sosyal_kulturel": 6.053173468715878
+    },
+    "scores": {
+      "poi_gida": 68.39607985987143,
+      "poi_saglik": 71.62454869239082,
+      "poi_egitim": 68.69108838699354,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 91.29223316171058,
+      "poi_yesil_alan": 79.43404995312929,
+      "poi_gunluk_hizmet": 63.545317231155174,
+      "poi_sosyal_kulturel": 75.7873061251365
+    },
+    "composite": 62.209257709899944,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.320784028025715
+  },
+  "Sütlüce Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 15.812903258105118,
+      "poi_saglik": 6.142311284873943,
+      "poi_egitim": 11.576919785651361,
+      "yuksek_kapasite": 9.063149550711977,
+      "poi_otobus_duragi": 2.7124022886906958,
+      "poi_yesil_alan": 7.668324312199776,
+      "poi_gunluk_hizmet": 10.47308535948043,
+      "poi_sosyal_kulturel": 5.757891764754508
+    },
+    "scores": {
+      "poi_gida": 20.93548370947441,
+      "poi_saglik": 69.28844357563028,
+      "poi_egitim": 42.1154010717432,
+      "yuksek_kapasite": 39.57900299525349,
+      "poi_otobus_duragi": 89.15039084523721,
+      "poi_yesil_alan": 69.3267027512009,
+      "poi_gunluk_hizmet": 58.10765856207828,
+      "poi_sosyal_kulturel": 76.96843294098197
+    },
+    "composite": 54.15524918932559,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 15.812903258105118
+  },
+  "Halıcıoğlu Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 8.280729130317274,
+      "poi_saglik": 1.4972866526663466,
+      "poi_egitim": 5.424595907579125,
+      "yuksek_kapasite": 6.085994755634719,
+      "poi_otobus_duragi": 2.3570383036489746,
+      "poi_yesil_alan": 2.2381385647359533,
+      "poi_gunluk_hizmet": 9.28122189455425,
+      "poi_sosyal_kulturel": 1.6365123314379446
+    },
+    "scores": {
+      "poi_gida": 58.59635434841363,
+      "poi_saglik": 92.51356673666827,
+      "poi_egitim": 72.87702046210438,
+      "yuksek_kapasite": 59.42670162910188,
+      "poi_otobus_duragi": 90.57184678540409,
+      "poi_yesil_alan": 91.0474457410562,
+      "poi_gunluk_hizmet": 62.87511242178301,
+      "poi_sosyal_kulturel": 93.45395067424822
+    },
+    "composite": 77.21651215521408,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.280729130317274
+  },
+  "Piri Paşa Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 4.4824312995870015,
+      "poi_saglik": 2.4888928847959706,
+      "poi_egitim": 4.371230638444103,
+      "yuksek_kapasite": 12.26359503923813,
+      "poi_otobus_duragi": 1.4868691941948673,
+      "poi_yesil_alan": 2.420990003578805,
+      "poi_gunluk_hizmet": 5.249082369768333,
+      "poi_sosyal_kulturel": 6.232758420027028
+    },
+    "scores": {
+      "poi_gida": 77.58784350206498,
+      "poi_saglik": 87.55553557602015,
+      "poi_egitim": 78.14384680777948,
+      "yuksek_kapasite": 18.242699738412472,
+      "poi_otobus_duragi": 94.05252322322053,
+      "poi_yesil_alan": 90.31603998568478,
+      "poi_gunluk_hizmet": 79.00367052092668,
+      "poi_sosyal_kulturel": 75.06896631989189
+    },
+    "composite": 72.96360935579413,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.4824312995870015
+  },
+  "Örnektepe Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 16.128428010765493,
+      "poi_saglik": 8.508125496163277,
+      "poi_egitim": 9.582505319257066,
+      "yuksek_kapasite": 12.732611090763966,
+      "poi_otobus_duragi": 2.919972772850601,
+      "poi_yesil_alan": 3.6118475382090924,
+      "poi_gunluk_hizmet": 9.32125483356443,
+      "poi_sosyal_kulturel": 12.680196266487059
+    },
+    "scores": {
+      "poi_gida": 19.35785994617254,
+      "poi_saglik": 57.45937251918362,
+      "poi_egitim": 52.08747340371467,
+      "yuksek_kapasite": 15.115926061573559,
+      "poi_otobus_duragi": 88.32010890859759,
+      "poi_yesil_alan": 85.55260984716362,
+      "poi_gunluk_hizmet": 62.71498066574228,
+      "poi_sosyal_kulturel": 49.279214934051765
+    },
+    "composite": 48.3361629355035,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 16.128428010765493
+  },
+  "Fetihtepe Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 2.4619161865168464,
+      "poi_saglik": 3.9854227730176297,
+      "poi_egitim": 2.643651760978846,
+      "yuksek_kapasite": 15.419223806835982,
+      "poi_otobus_duragi": 1.8230419986456992,
+      "poi_yesil_alan": 6.052139441958173,
+      "poi_gunluk_hizmet": 1.9746644515804954,
+      "poi_sosyal_kulturel": 2.00607119043295
+    },
+    "scores": {
+      "poi_gida": 87.69041906741577,
+      "poi_saglik": 80.07288613491185,
+      "poi_egitim": 86.78174119510578,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 92.7078320054172,
+      "poi_yesil_alan": 75.7914422321673,
+      "poi_gunluk_hizmet": 92.10134219367802,
+      "poi_sosyal_kulturel": 91.9757152382682
+    },
+    "composite": 72.53653164056558,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.9854227730176297
+  },
+  "Piyalepaşa Mahallesi": {
+    "ilce_adi": "Beyoğlu",
+    "avg_times": {
+      "poi_gida": 3.224626890910864,
+      "poi_saglik": 3.8801977298801433,
+      "poi_egitim": 5.231477279052261,
+      "yuksek_kapasite": 16.787669634374932,
+      "poi_otobus_duragi": 2.6873865451128673,
+      "poi_yesil_alan": 3.0000873939273416,
+      "poi_gunluk_hizmet": 7.819837774320173,
+      "poi_sosyal_kulturel": 5.045463241856491
+    },
+    "scores": {
+      "poi_gida": 83.87686554544568,
+      "poi_saglik": 80.59901135059928,
+      "poi_egitim": 73.84261360473869,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 89.25045381954853,
+      "poi_yesil_alan": 87.99965042429064,
+      "poi_gunluk_hizmet": 68.7206489027193,
+      "poi_sosyal_kulturel": 79.81814703257403
+    },
+    "composite": 69.01438948327967,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.231477279052261
+  }
+}

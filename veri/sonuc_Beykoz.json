@@ -1,0 +1,1217 @@
+{
+  "Göksu Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 6.0704169748749806,
+      "poi_saglik": 6.01957557323515,
+      "poi_egitim": 8.152733611009943,
+      "yuksek_kapasite": 64.88971302103158,
+      "poi_otobus_duragi": 3.0908419206915543,
+      "poi_yesil_alan": 3.5981132513905316,
+      "poi_gunluk_hizmet": 30.86427040837104,
+      "poi_sosyal_kulturel": 7.930426902499592
+    },
+    "scores": {
+      "poi_gida": 69.64791512562509,
+      "poi_saglik": 69.90212213382425,
+      "poi_egitim": 59.23633194495028,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 87.63663231723379,
+      "poi_yesil_alan": 85.60754699443788,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 68.27829239000162
+    },
+    "composite": 57.400303994655566,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.152733611009943
+  },
+  "İshaklı Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 137.02638441780357,
+      "poi_saglik": 42.31413651064707,
+      "poi_egitim": 75.96126666426744,
+      "yuksek_kapasite": 308.53252696395117,
+      "poi_otobus_duragi": 27.455081432402313,
+      "poi_yesil_alan": 35.325819265570516,
+      "poi_gunluk_hizmet": 208.16084979383507,
+      "poi_sosyal_kulturel": 47.51430722975344
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 137.02638441780357
+  },
+  "Kılıçlı Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 139.36926077969215,
+      "poi_saglik": 72.76347594672944,
+      "poi_egitim": 88.15727084969716,
+      "yuksek_kapasite": 334.28298218000697,
+      "poi_otobus_duragi": 42.38421686477991,
+      "poi_yesil_alan": 58.69051590612003,
+      "poi_gunluk_hizmet": 232.30280804002822,
+      "poi_sosyal_kulturel": 75.84011556953288
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 139.36926077969215
+  },
+  "Bozhane Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 136.02533420150476,
+      "poi_saglik": 107.8385553683363,
+      "poi_egitim": 63.99828655453308,
+      "yuksek_kapasite": 349.6491304511399,
+      "poi_otobus_duragi": 46.2928039570321,
+      "poi_yesil_alan": 50.26121971508542,
+      "poi_gunluk_hizmet": 249.7864844914268,
+      "poi_sosyal_kulturel": 106.48227092093919
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 136.02533420150476
+  },
+  "Polonezköy Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 53.002301605518674,
+      "poi_saglik": 95.713925027212,
+      "poi_egitim": 72.97752696469999,
+      "yuksek_kapasite": 169.63230637093338,
+      "poi_otobus_duragi": 26.424836424261617,
+      "poi_yesil_alan": 40.98055567722366,
+      "poi_gunluk_hizmet": 114.31281288528645,
+      "poi_sosyal_kulturel": 74.83541151538269
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 95.713925027212
+  },
+  "Cumhuriyetköy Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 109.77703806197302,
+      "poi_saglik": 79.47597696719237,
+      "poi_egitim": 28.11298391732652,
+      "yuksek_kapasite": 224.33826403692112,
+      "poi_otobus_duragi": 20.470875890453964,
+      "poi_yesil_alan": 16.134290556891383,
+      "poi_gunluk_hizmet": 135.75076437968602,
+      "poi_sosyal_kulturel": 24.731953594603695
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 18.116496438184136,
+      "poi_yesil_alan": 35.46283777243446,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 1.07218562158522
+    },
+    "composite": 5.8258209712977544,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 109.77703806197302
+  },
+  "Öğümce Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 123.78595304576004,
+      "poi_saglik": 101.47999800582451,
+      "poi_egitim": 38.667869467458175,
+      "yuksek_kapasite": 259.1208654266528,
+      "poi_otobus_duragi": 32.425709301095665,
+      "poi_yesil_alan": 40.630548700050596,
+      "poi_gunluk_hizmet": 177.3994801328446,
+      "poi_sosyal_kulturel": 52.67117938706997
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 123.78595304576004
+  },
+  "Göllü Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 97.30005697239274,
+      "poi_saglik": 120.17954505717348,
+      "poi_egitim": 64.6213424597454,
+      "yuksek_kapasite": 355.0959603862863,
+      "poi_otobus_duragi": 48.08662129444765,
+      "poi_yesil_alan": 48.516321182346914,
+      "poi_gunluk_hizmet": 254.56687431974544,
+      "poi_sosyal_kulturel": 120.25537088556595
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 120.17954505717348
+  },
+  "Paşamandıra Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 90.10031463043337,
+      "poi_saglik": 145.8465703933651,
+      "poi_egitim": 39.708190513255694,
+      "yuksek_kapasite": 287.1256951400141,
+      "poi_otobus_duragi": 19.164877412125122,
+      "poi_yesil_alan": 34.87369807855966,
+      "poi_gunluk_hizmet": 200.06498553621768,
+      "poi_sosyal_kulturel": 103.55949475326919
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 23.34049035149951,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 1.4004294210899706,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 145.8465703933651
+  },
+  "Riva Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 51.06566527922224,
+      "poi_saglik": 179.96147318033945,
+      "poi_egitim": 57.6036869223772,
+      "yuksek_kapasite": 368.1602006853271,
+      "poi_otobus_duragi": 26.58051271708492,
+      "poi_yesil_alan": 46.290117071744326,
+      "poi_gunluk_hizmet": 223.29336533862045,
+      "poi_sosyal_kulturel": 179.52186240820433
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 179.96147318033945
+  },
+  "Alibahadır Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 55.6539706562532,
+      "poi_saglik": 171.23056564554687,
+      "poi_egitim": 33.16670672908776,
+      "yuksek_kapasite": 307.93246607882395,
+      "poi_otobus_duragi": 16.34148972411325,
+      "poi_yesil_alan": 49.28086326616099,
+      "poi_gunluk_hizmet": 167.22420857550344,
+      "poi_sosyal_kulturel": 151.93706165036727
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 34.634041103547005,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 2.0780424662128203,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 171.23056564554687
+  },
+  "Görele Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 30.42420906566788,
+      "poi_saglik": 55.68259880204334,
+      "poi_egitim": 41.28927303651641,
+      "yuksek_kapasite": 144.58581313565023,
+      "poi_otobus_duragi": 4.356815425506021,
+      "poi_yesil_alan": 29.656834802672265,
+      "poi_gunluk_hizmet": 70.37844126170513,
+      "poi_sosyal_kulturel": 40.173450328378635
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 82.57273829797592,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 4.954364297878555,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 55.68259880204334
+  },
+  "Mahmutşevketpaşa Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 96.26768367945466,
+      "poi_saglik": 127.71334654003356,
+      "poi_egitim": 71.74487737135388,
+      "yuksek_kapasite": 240.94400932831118,
+      "poi_otobus_duragi": 19.127965011525642,
+      "poi_yesil_alan": 30.16231205983448,
+      "poi_gunluk_hizmet": 137.04254846242236,
+      "poi_sosyal_kulturel": 88.908490186061
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 23.488139953897434,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 1.409288397233846,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 127.71334654003356
+  },
+  "Anadolufeneri Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 54.849373444107506,
+      "poi_saglik": 136.760660650103,
+      "poi_egitim": 74.46105641484492,
+      "yuksek_kapasite": 296.14379679073227,
+      "poi_otobus_duragi": 13.112718827088726,
+      "poi_yesil_alan": 31.34905820924374,
+      "poi_gunluk_hizmet": 130.94047604418677,
+      "poi_sosyal_kulturel": 125.8057139222253
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 47.5491246916451,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 2.8529474814987057,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 136.760660650103
+  },
+  "Kaynarca Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 24.110916144494645,
+      "poi_saglik": 91.66479909654042,
+      "poi_egitim": 59.59638698987175,
+      "yuksek_kapasite": 253.8198778421287,
+      "poi_otobus_duragi": 6.946210739789895,
+      "poi_yesil_alan": 22.64556499316063,
+      "poi_gunluk_hizmet": 85.7205443378137,
+      "poi_sosyal_kulturel": 80.5857822158522
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 72.21515704084042,
+      "poi_yesil_alan": 9.41774002735748,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 5.557215626006898,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 91.66479909654042
+  },
+  "Poyrazköy Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 65.31155279059533,
+      "poi_saglik": 88.63123990480844,
+      "poi_egitim": 79.20314021426485,
+      "yuksek_kapasite": 274.4401515306765,
+      "poi_otobus_duragi": 18.002075992360943,
+      "poi_yesil_alan": 28.734273735173126,
+      "poi_gunluk_hizmet": 103.36930463314607,
+      "poi_sosyal_kulturel": 80.08790242061163
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 27.991696030556223,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 1.6795017618333734,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 88.63123990480844
+  },
+  "Anadolu Kavağı Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 24.848454844147188,
+      "poi_saglik": 32.53781316309924,
+      "poi_egitim": 33.095210285550884,
+      "yuksek_kapasite": 218.77059916938535,
+      "poi_otobus_duragi": 13.236357620923716,
+      "poi_yesil_alan": 23.106973921087818,
+      "poi_gunluk_hizmet": 49.69294764694284,
+      "poi_sosyal_kulturel": 25.591980678125744
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 47.054569516305136,
+      "poi_yesil_alan": 7.5721043156487315,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 3.807647732012643,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 33.095210285550884
+  },
+  "Tokatköy Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 21.46412767143478,
+      "poi_saglik": 15.879460952666102,
+      "poi_egitim": 16.95745935455135,
+      "yuksek_kapasite": 206.1880829429051,
+      "poi_otobus_duragi": 7.852560561032121,
+      "poi_yesil_alan": 24.248192345030418,
+      "poi_gunluk_hizmet": 35.88606408209815,
+      "poi_sosyal_kulturel": 25.54520839540575
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 20.60269523666949,
+      "poi_egitim": 15.212703227243251,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 68.58975775587152,
+      "poi_yesil_alan": 3.0072306198783316,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 10.192462008078605,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 21.46412767143478
+  },
+  "Akbaba Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 30.80604485532787,
+      "poi_saglik": 34.402913041663005,
+      "poi_egitim": 17.98671994292544,
+      "yuksek_kapasite": 197.43239538543153,
+      "poi_otobus_duragi": 13.243060224005715,
+      "poi_yesil_alan": 16.65347762595145,
+      "poi_gunluk_hizmet": 27.32345547192341,
+      "poi_sosyal_kulturel": 23.05265919945707
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 10.0664002853728,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 47.02775910397714,
+      "poi_yesil_alan": 33.3860894961942,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 7.789363202171717
+    },
+    "composite": 9.405212802102945,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 34.402913041663005
+  },
+  "Merkez Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 17.263097558421236,
+      "poi_saglik": 24.19776412812058,
+      "poi_egitim": 21.874247454357693,
+      "yuksek_kapasite": 173.9071081550979,
+      "poi_otobus_duragi": 9.031127018870881,
+      "poi_yesil_alan": 17.864070748301515,
+      "poi_gunluk_hizmet": 24.659612055167866,
+      "poi_sosyal_kulturel": 17.11574116354026
+    },
+    "scores": {
+      "poi_gida": 13.684512207893818,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 63.87549192451647,
+      "poi_yesil_alan": 28.543717006793944,
+      "poi_gunluk_hizmet": 1.3615517793285403,
+      "poi_sosyal_kulturel": 31.53703534583896
+    },
+    "composite": 13.85894675424219,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 24.19776412812058
+  },
+  "Elmalı Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 37.73426289275567,
+      "poi_saglik": 52.96815321181091,
+      "poi_egitim": 31.706435719701187,
+      "yuksek_kapasite": 188.2903378557987,
+      "poi_otobus_duragi": 5.302939499574415,
+      "poi_yesil_alan": 17.070767014177303,
+      "poi_gunluk_hizmet": 52.81944588759648,
+      "poi_sosyal_kulturel": 39.7859738919472
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 78.78824200170233,
+      "poi_yesil_alan": 31.716931943290795,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 8.850495672729943,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 52.96815321181091
+  },
+  "Zerzavatçı Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 45.32510159172292,
+      "poi_saglik": 69.45325273752853,
+      "poi_egitim": 44.65316321634513,
+      "yuksek_kapasite": 187.51239298520093,
+      "poi_otobus_duragi": 4.77369934404078,
+      "poi_yesil_alan": 15.42312812131461,
+      "poi_gunluk_hizmet": 77.19175408728924,
+      "poi_sosyal_kulturel": 47.23932007341216
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 80.90520262383689,
+      "poi_yesil_alan": 38.30748751474155,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 9.834285534346616,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 69.45325273752853
+  },
+  "Örnekköy Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 53.04545136429934,
+      "poi_saglik": 74.18982525148861,
+      "poi_egitim": 51.68482342515546,
+      "yuksek_kapasite": 199.1663967427711,
+      "poi_otobus_duragi": 3.892475828962271,
+      "poi_yesil_alan": 17.491527981524435,
+      "poi_gunluk_hizmet": 74.3815325351162,
+      "poi_sosyal_kulturel": 57.42580998723336
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 84.43009668415091,
+      "poi_yesil_alan": 30.03388807390226,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 8.970211250656348,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 74.18982525148861
+  },
+  "Dereseki Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 48.24893088156511,
+      "poi_saglik": 72.42810969047711,
+      "poi_egitim": 43.8275142266399,
+      "yuksek_kapasite": 224.8150590310489,
+      "poi_otobus_duragi": 6.243985350630126,
+      "poi_yesil_alan": 24.43392637809227,
+      "poi_gunluk_hizmet": 66.73616825519431,
+      "poi_sosyal_kulturel": 61.290201671366724
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 75.0240585974795,
+      "poi_yesil_alan": 2.2642944876309246,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 4.795801799240789,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 72.42810969047711
+  },
+  "Ortaçeşme Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 6.396715435903086,
+      "poi_saglik": 6.447184561325767,
+      "poi_egitim": 9.358873009003693,
+      "yuksek_kapasite": 177.2811498194963,
+      "poi_otobus_duragi": 2.6149371092429545,
+      "poi_yesil_alan": 3.9827442315715897,
+      "poi_gunluk_hizmet": 7.795541479704516,
+      "poi_sosyal_kulturel": 4.952600301439687
+    },
+    "scores": {
+      "poi_gida": 68.01642282048456,
+      "poi_saglik": 67.76407719337116,
+      "poi_egitim": 53.20563495498154,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 89.54025156302818,
+      "poi_yesil_alan": 84.06902307371365,
+      "poi_gunluk_hizmet": 68.81783408118194,
+      "poi_sosyal_kulturel": 80.18959879424126
+    },
+    "composite": 60.72225419937415,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.358873009003693
+  },
+  "Çamlıbahçe Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 4.436550100891944,
+      "poi_saglik": 6.096829768822484,
+      "poi_egitim": 6.103461951645301,
+      "yuksek_kapasite": 179.52547068046954,
+      "poi_otobus_duragi": 3.8311606603089454,
+      "poi_yesil_alan": 6.685902416389993,
+      "poi_gunluk_hizmet": 11.670742937762682,
+      "poi_sosyal_kulturel": 8.110112090665472
+    },
+    "scores": {
+      "poi_gida": 77.81724949554028,
+      "poi_saglik": 69.51585115588757,
+      "poi_egitim": 69.4826902417735,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 84.67535735876422,
+      "poi_yesil_alan": 73.25639033444003,
+      "poi_gunluk_hizmet": 53.31702824894927,
+      "poi_sosyal_kulturel": 67.55955163733812
+    },
+    "composite": 60.92955764261866,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.103461951645301
+  },
+  "Yalıköy Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 7.955919435888316,
+      "poi_saglik": 10.456637438723513,
+      "poi_egitim": 10.898457208643071,
+      "yuksek_kapasite": 172.71257901982855,
+      "poi_otobus_duragi": 5.58079732809353,
+      "poi_yesil_alan": 6.54069173560036,
+      "poi_gunluk_hizmet": 11.64461833063634,
+      "poi_sosyal_kulturel": 9.788634914181213
+    },
+    "scores": {
+      "poi_gida": 60.22040282055842,
+      "poi_saglik": 47.716812806382435,
+      "poi_egitim": 45.50771395678465,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 77.67681068762589,
+      "poi_yesil_alan": 73.83723305759857,
+      "poi_gunluk_hizmet": 53.42152667745464,
+      "poi_sosyal_kulturel": 60.84546034327515
+    },
+    "composite": 49.576682141042475,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 10.898457208643071
+  },
+  "Gümüşsuyu Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 5.250134845218123,
+      "poi_saglik": 15.64143122335255,
+      "poi_egitim": 8.81165358049163,
+      "yuksek_kapasite": 157.1793929724799,
+      "poi_otobus_duragi": 6.111425816839251,
+      "poi_yesil_alan": 17.1787041723918,
+      "poi_gunluk_hizmet": 21.36310371803411,
+      "poi_sosyal_kulturel": 10.953227336803662
+    },
+    "scores": {
+      "poi_gida": 73.74932577390938,
+      "poi_saglik": 21.792843883237257,
+      "poi_egitim": 55.94173209754185,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 75.554296732643,
+      "poi_yesil_alan": 31.285183310432796,
+      "poi_gunluk_hizmet": 14.54758512786356,
+      "poi_sosyal_kulturel": 56.18709065278536
+    },
+    "composite": 40.5401774800091,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 15.64143122335255
+  },
+  "İncirköy Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 3.4031401684186817,
+      "poi_saglik": 6.345715389649178,
+      "poi_egitim": 9.546983986523585,
+      "yuksek_kapasite": 137.3569186686955,
+      "poi_otobus_duragi": 3.526993270847484,
+      "poi_yesil_alan": 8.49119141429922,
+      "poi_gunluk_hizmet": 16.65519263582169,
+      "poi_sosyal_kulturel": 7.003805375595707
+    },
+    "scores": {
+      "poi_gida": 82.98429915790659,
+      "poi_saglik": 68.27142305175411,
+      "poi_egitim": 52.26508006738207,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 85.89202691661006,
+      "poi_yesil_alan": 66.03523434280312,
+      "poi_gunluk_hizmet": 33.37922945671323,
+      "poi_sosyal_kulturel": 71.98477849761717
+    },
+    "composite": 58.065727378609324,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.546983986523585
+  },
+  "Acarlar Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 23.050852631548544,
+      "poi_saglik": 40.41941335478974,
+      "poi_egitim": 26.42677554261984,
+      "yuksek_kapasite": 143.30851752672245,
+      "poi_otobus_duragi": 13.475837273980057,
+      "poi_yesil_alan": 20.20027461201385,
+      "poi_gunluk_hizmet": 45.60142372161245,
+      "poi_sosyal_kulturel": 26.82756081606617
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 46.09665090407977,
+      "poi_yesil_alan": 19.1989015519446,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 5.261656255997584,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 40.41941335478974
+  },
+  "Paşabahçe Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 4.813011143451093,
+      "poi_saglik": 5.916328136458761,
+      "poi_egitim": 8.910215867922393,
+      "yuksek_kapasite": 119.88567074637741,
+      "poi_otobus_duragi": 2.506698741924542,
+      "poi_yesil_alan": 3.788353698744756,
+      "poi_gunluk_hizmet": 14.462802449936538,
+      "poi_sosyal_kulturel": 6.097660886814604
+    },
+    "scores": {
+      "poi_gida": 75.93494428274454,
+      "poi_saglik": 70.41835931770619,
+      "poi_egitim": 55.44892066038803,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 89.97320503230183,
+      "poi_yesil_alan": 84.84658520502097,
+      "poi_gunluk_hizmet": 42.14879020025385,
+      "poi_sosyal_kulturel": 75.60935645274158
+    },
+    "composite": 61.160964996864095,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.910215867922393
+  },
+  "Soğuksu Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 11.25563111586818,
+      "poi_saglik": 14.589266767400211,
+      "poi_egitim": 17.929743052420047,
+      "yuksek_kapasite": 135.5616230064935,
+      "poi_otobus_duragi": 1.7530266287387304,
+      "poi_yesil_alan": 18.602091170960534,
+      "poi_gunluk_hizmet": 27.944452250348334,
+      "poi_sosyal_kulturel": 17.14037662720844
+    },
+    "scores": {
+      "poi_gida": 43.721844420659096,
+      "poi_saglik": 27.053666162998947,
+      "poi_egitim": 10.351284737899768,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 92.98789348504508,
+      "poi_yesil_alan": 25.59163531615787,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 31.43849349116624
+    },
+    "composite": 26.764064340128595,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 17.929743052420047
+  },
+  "Göztepe Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 9.532039038458713,
+      "poi_saglik": 15.018880325450231,
+      "poi_egitim": 12.250162323584746,
+      "yuksek_kapasite": 61.189183372346214,
+      "poi_otobus_duragi": 5.891613503762066,
+      "poi_yesil_alan": 13.242636234829298,
+      "poi_gunluk_hizmet": 26.213537171661333,
+      "poi_sosyal_kulturel": 15.518182098711344
+    },
+    "scores": {
+      "poi_gida": 52.339804807706436,
+      "poi_saglik": 24.905598372748837,
+      "poi_egitim": 38.74918838207627,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 76.43354598495173,
+      "poi_yesil_alan": 47.029455060682814,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 37.92727160515462
+    },
+    "composite": 34.19268157175629,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 15.018880325450231
+  },
+  "Yeni Mahalle Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 7.159916565098169,
+      "poi_saglik": 18.402768780859784,
+      "poi_egitim": 14.923526529080206,
+      "yuksek_kapasite": 45.45081695319312,
+      "poi_otobus_duragi": 2.790386340729867,
+      "poi_yesil_alan": 14.848515379018934,
+      "poi_gunluk_hizmet": 38.6435325898648,
+      "poi_sosyal_kulturel": 16.031876516140702
+    },
+    "scores": {
+      "poi_gida": 64.20041717450916,
+      "poi_saglik": 7.98615609570108,
+      "poi_egitim": 25.382367354598966,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 88.83845463708053,
+      "poi_yesil_alan": 40.60593848392426,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 35.87249393543719
+    },
+    "composite": 31.207069498123158,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 18.402768780859784
+  },
+  "Baklacı Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 36.41451058793597,
+      "poi_saglik": 44.876245008894564,
+      "poi_egitim": 29.46022359826326,
+      "yuksek_kapasite": 60.614433068762956,
+      "poi_otobus_duragi": 12.60261804433503,
+      "poi_yesil_alan": 28.98930884930975,
+      "poi_gunluk_hizmet": 54.448065107330784,
+      "poi_sosyal_kulturel": 32.899135117515975
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 49.58952782265988,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 2.9753716693595926,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 44.876245008894564
+  },
+  "Fatih Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 31.58731099939559,
+      "poi_saglik": 16.33735717928413,
+      "poi_egitim": 23.56258832585936,
+      "yuksek_kapasite": 96.86726363097486,
+      "poi_otobus_duragi": 9.513068346434862,
+      "poi_yesil_alan": 34.040958189196395,
+      "poi_gunluk_hizmet": 30.29242669125888,
+      "poi_sosyal_kulturel": 21.173504940171902
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 18.313214103579355,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 61.94772661426056,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 15.305980239312388
+    },
+    "composite": 8.849959764217404,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 31.58731099939559
+  },
+  "Rüzgarlıbahçe Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 15.933639889422437,
+      "poi_saglik": 13.023794695229821,
+      "poi_egitim": 15.53483706992778,
+      "yuksek_kapasite": 114.79302797631885,
+      "poi_otobus_duragi": 10.17831397957869,
+      "poi_yesil_alan": 15.20447361180364,
+      "poi_gunluk_hizmet": 14.863187549157294,
+      "poi_sosyal_kulturel": 12.26713228532277
+    },
+    "scores": {
+      "poi_gida": 20.331800552887813,
+      "poi_saglik": 34.8810265238509,
+      "poi_egitim": 22.325814650361096,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 59.28674408168524,
+      "poi_yesil_alan": 39.18210555278544,
+      "poi_gunluk_hizmet": 40.547249803370825,
+      "poi_sosyal_kulturel": 50.93147085870893
+    },
+    "composite": 29.630682138336745,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 15.933639889422437
+  },
+  "Anadolu Hisarı Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 9.580505974280799,
+      "poi_saglik": 8.575131535826626,
+      "poi_egitim": 6.862269751039104,
+      "yuksek_kapasite": 74.87290338368241,
+      "poi_otobus_duragi": 4.264142836191231,
+      "poi_yesil_alan": 6.678045932060279,
+      "poi_gunluk_hizmet": 24.57431563374297,
+      "poi_sosyal_kulturel": 8.10189659975064
+    },
+    "scores": {
+      "poi_gida": 52.097470128596,
+      "poi_saglik": 57.12434232086687,
+      "poi_egitim": 65.68865124480448,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 82.94342865523507,
+      "poi_yesil_alan": 73.28781627175889,
+      "poi_gunluk_hizmet": 1.7027374650281257,
+      "poi_sosyal_kulturel": 67.59241360099743
+    },
+    "composite": 50.899699242741754,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.580505974280799
+  },
+  "Kanlıca Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 19.698694503459635,
+      "poi_saglik": 19.282438183834042,
+      "poi_egitim": 6.858248895447113,
+      "yuksek_kapasite": 103.30949905893009,
+      "poi_otobus_duragi": 5.128218321956346,
+      "poi_yesil_alan": 9.040161742877016,
+      "poi_gunluk_hizmet": 19.636020365444747,
+      "poi_sosyal_kulturel": 7.375068043742236
+    },
+    "scores": {
+      "poi_gida": 1.506527482701825,
+      "poi_saglik": 3.5878090808297847,
+      "poi_egitim": 65.70875552276443,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 79.48712671217461,
+      "poi_yesil_alan": 63.83935302849193,
+      "poi_gunluk_hizmet": 21.45591853822101,
+      "poi_sosyal_kulturel": 70.49972782503106
+    },
+    "composite": 32.06022556174427,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 19.698694503459635
+  },
+  "Çubuklu Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 7.452571458681603,
+      "poi_saglik": 6.8823839446943715,
+      "poi_egitim": 5.88302326127424,
+      "yuksek_kapasite": 103.82229878196421,
+      "poi_otobus_duragi": 2.5526219891875046,
+      "poi_yesil_alan": 11.901340731989881,
+      "poi_gunluk_hizmet": 7.5544395806251865,
+      "poi_sosyal_kulturel": 7.405211033819559
+    },
+    "scores": {
+      "poi_gida": 62.73714270659199,
+      "poi_saglik": 65.58808027652813,
+      "poi_egitim": 70.5848836936288,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 89.78951204324999,
+      "poi_yesil_alan": 52.394637072040474,
+      "poi_gunluk_hizmet": 69.78224167749924,
+      "poi_sosyal_kulturel": 70.37915586472177
+    },
+    "composite": 56.4078593467352,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.452571458681603
+  },
+  "Çiğdem Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 7.046078563721063,
+      "poi_saglik": 11.921087760895276,
+      "poi_egitim": 8.002311820480525,
+      "yuksek_kapasite": 122.9816170118001,
+      "poi_otobus_duragi": 2.4583868461509413,
+      "poi_yesil_alan": 9.672750310195338,
+      "poi_gunluk_hizmet": 18.142385968738857,
+      "poi_sosyal_kulturel": 10.18965942436654
+    },
+    "scores": {
+      "poi_gida": 64.76960718139469,
+      "poi_saglik": 40.39456119552363,
+      "poi_egitim": 59.98844089759737,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 90.16645261539622,
+      "poi_yesil_alan": 61.308998759218646,
+      "poi_gunluk_hizmet": 27.430456125044568,
+      "poi_sosyal_kulturel": 59.24136230253383
+    },
+    "composite": 48.58869090271144,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 11.921087760895276
+  },
+  "Kavacık Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 6.286930342608864,
+      "poi_saglik": 9.211443912221728,
+      "poi_egitim": 6.198193567561942,
+      "yuksek_kapasite": 85.36883353368285,
+      "poi_otobus_duragi": 2.6426856043447637,
+      "poi_yesil_alan": 8.119328348560703,
+      "poi_gunluk_hizmet": 12.494886354939394,
+      "poi_sosyal_kulturel": 8.296074328549562
+    },
+    "scores": {
+      "poi_gida": 68.56534828695568,
+      "poi_saglik": 53.94278043889136,
+      "poi_egitim": 69.00903216219028,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 89.42925758262095,
+      "poi_yesil_alan": 67.52268660575719,
+      "poi_gunluk_hizmet": 50.02045458024242,
+      "poi_sosyal_kulturel": 66.81570268580175
+    },
+    "composite": 55.68524911675122,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.211443912221728
+  },
+  "Yavuz Selim Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 50.4042698500725,
+      "poi_saglik": 58.64679680256686,
+      "poi_egitim": 42.15560596006162,
+      "yuksek_kapasite": 95.79719095633014,
+      "poi_otobus_duragi": 13.423521918662692,
+      "poi_yesil_alan": 46.94582730461172,
+      "poi_gunluk_hizmet": 62.10819266937748,
+      "poi_sosyal_kulturel": 56.24242232439712
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 46.30591232534923,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 2.778354739520954,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 58.64679680256686
+  },
+  "Çengeldere Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 29.641352383436967,
+      "poi_saglik": 36.635235511789695,
+      "poi_egitim": 34.523152725307725,
+      "yuksek_kapasite": 125.98853459877876,
+      "poi_otobus_duragi": 5.275200610306391,
+      "poi_yesil_alan": 39.04082258634758,
+      "poi_gunluk_hizmet": 68.02134730962747,
+      "poi_sosyal_kulturel": 50.855433634308135
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 78.89919755877443,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 4.733951853526466,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 36.635235511789695
+  },
+  "Çavuşbaşı Çiftlik Mahallesi": {
+    "ilce_adi": "Beykoz",
+    "avg_times": {
+      "poi_gida": 55.166831369696254,
+      "poi_saglik": 61.03141656958822,
+      "poi_egitim": 53.36073019514557,
+      "yuksek_kapasite": 94.02469197047641,
+      "poi_otobus_duragi": 6.633654139894185,
+      "poi_yesil_alan": 18.686729493516243,
+      "poi_gunluk_hizmet": 78.54429822093488,
+      "poi_sosyal_kulturel": 69.46219911562025
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 73.46538344042327,
+      "poi_yesil_alan": 25.253082025935026,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 7.6908236697969485,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 61.03141656958822
+  }
+}

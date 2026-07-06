@@ -1,0 +1,434 @@
+{
+  "Yıldıztabya Mahallesi": {
+    "ilce_adi": "Gaziosmanpaşa",
+    "avg_times": {
+      "poi_gida": 8.271190562219576,
+      "poi_saglik": 5.967291775648363,
+      "poi_egitim": 6.06378944130719,
+      "yuksek_kapasite": 19.16825618142981,
+      "poi_otobus_duragi": 3.065835044573421,
+      "poi_yesil_alan": 4.35986192316709,
+      "poi_gunluk_hizmet": 18.886381229539914,
+      "poi_sosyal_kulturel": 10.403318714411988
+    },
+    "scores": {
+      "poi_gida": 58.644047188902114,
+      "poi_saglik": 70.16354112175819,
+      "poi_egitim": 69.68105279346405,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 87.73665982170633,
+      "poi_yesil_alan": 82.56055230733163,
+      "poi_gunluk_hizmet": 24.454475081840343,
+      "poi_sosyal_kulturel": 58.38672514235205
+    },
+    "composite": 56.47010491949894,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.271190562219576
+  },
+  "Pazariçi Mahallesi": {
+    "ilce_adi": "Gaziosmanpaşa",
+    "avg_times": {
+      "poi_gida": 10.460156741462269,
+      "poi_saglik": 1.7448291270399086,
+      "poi_egitim": 6.827874594850093,
+      "yuksek_kapasite": 12.576803160106213,
+      "poi_otobus_duragi": 2.408246128062985,
+      "poi_yesil_alan": 5.748085649136245,
+      "poi_gunluk_hizmet": 16.57590669961721,
+      "poi_sosyal_kulturel": 7.512082278649686
+    },
+    "scores": {
+      "poi_gida": 47.699216292688654,
+      "poi_saglik": 91.27585436480045,
+      "poi_egitim": 65.86062702574952,
+      "yuksek_kapasite": 16.154645599291918,
+      "poi_otobus_duragi": 90.36701548774806,
+      "poi_yesil_alan": 77.00765740345503,
+      "poi_gunluk_hizmet": 33.69637320153116,
+      "poi_sosyal_kulturel": 69.95167088540126
+    },
+    "composite": 61.51262662962801,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 10.460156741462269
+  },
+  "Karlıtepe Mahallesi": {
+    "ilce_adi": "Gaziosmanpaşa",
+    "avg_times": {
+      "poi_gida": 5.009513543170132,
+      "poi_saglik": 3.3314334349368364,
+      "poi_egitim": 6.177457974986446,
+      "yuksek_kapasite": 17.69713020067539,
+      "poi_otobus_duragi": 3.011254648526414,
+      "poi_yesil_alan": 2.049013767763304,
+      "poi_gunluk_hizmet": 11.946435794663236,
+      "poi_sosyal_kulturel": 4.141845358945342
+    },
+    "scores": {
+      "poi_gida": 74.95243228414934,
+      "poi_saglik": 83.34283282531581,
+      "poi_egitim": 69.11271012506776,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 87.95498140589434,
+      "poi_yesil_alan": 91.80394492894679,
+      "poi_gunluk_hizmet": 52.214256821347064,
+      "poi_sosyal_kulturel": 83.43261856421863
+    },
+    "composite": 67.31223882985287,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.177457974986446
+  },
+  "Yenidoğan Mahallesi": {
+    "ilce_adi": "Gaziosmanpaşa",
+    "avg_times": {
+      "poi_gida": 5.988005923451725,
+      "poi_saglik": 5.910042041337803,
+      "poi_egitim": 3.584312835524972,
+      "yuksek_kapasite": 20.61965276098354,
+      "poi_otobus_duragi": 6.302134877134688,
+      "poi_yesil_alan": 7.782127977957516,
+      "poi_gunluk_hizmet": 9.913214127709335,
+      "poi_sosyal_kulturel": 7.587791423007531
+    },
+    "scores": {
+      "poi_gida": 70.05997038274138,
+      "poi_saglik": 70.44978979331098,
+      "poi_egitim": 82.07843582237514,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 74.79146049146125,
+      "poi_yesil_alan": 68.87148808816994,
+      "poi_gunluk_hizmet": 60.34714348916266,
+      "poi_sosyal_kulturel": 69.64883430796988
+    },
+    "composite": 60.77795186096248,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.302134877134688
+  },
+  "Sarıgöl Mahallesi": {
+    "ilce_adi": "Gaziosmanpaşa",
+    "avg_times": {
+      "poi_gida": 3.498984200344296,
+      "poi_saglik": 3.5276498747888767,
+      "poi_egitim": 5.854292966567423,
+      "yuksek_kapasite": 15.255621252025442,
+      "poi_otobus_duragi": 3.5758965042109288,
+      "poi_yesil_alan": 5.101285900608783,
+      "poi_gunluk_hizmet": 6.422770982461749,
+      "poi_sosyal_kulturel": 4.510865018542953
+    },
+    "scores": {
+      "poi_gida": 82.50507899827852,
+      "poi_saglik": 82.36175062605562,
+      "poi_egitim": 70.72853516716289,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 85.69641398315628,
+      "poi_yesil_alan": 79.59485639756487,
+      "poi_gunluk_hizmet": 74.308916070153,
+      "poi_sosyal_kulturel": 81.95653992582818
+    },
+    "composite": 67.91008566939117,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.854292966567423
+  },
+  "Merkez Mahallesi": {
+    "ilce_adi": "Gaziosmanpaşa",
+    "avg_times": {
+      "poi_gida": 2.499346074882739,
+      "poi_saglik": 2.1592718345231843,
+      "poi_egitim": 4.860967762379967,
+      "yuksek_kapasite": 6.529915244852556,
+      "poi_otobus_duragi": 2.314046835062719,
+      "poi_yesil_alan": 2.1854035447291906,
+      "poi_gunluk_hizmet": 3.835447828790327,
+      "poi_sosyal_kulturel": 3.3129701303668155
+    },
+    "scores": {
+      "poi_gida": 87.5032696255863,
+      "poi_saglik": 89.20364082738408,
+      "poi_egitim": 75.69516118810017,
+      "yuksek_kapasite": 56.46723170098296,
+      "poi_otobus_duragi": 90.74381265974912,
+      "poi_yesil_alan": 91.25838582108324,
+      "poi_gunluk_hizmet": 84.65820868483868,
+      "poi_sosyal_kulturel": 86.74811947853274
+    },
+    "composite": 82.06860327912676,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.860967762379967
+  },
+  "Bağlarbaşı Mahallesi": {
+    "ilce_adi": "Gaziosmanpaşa",
+    "avg_times": {
+      "poi_gida": 5.640509447412554,
+      "poi_saglik": 4.6814989046212085,
+      "poi_egitim": 5.01226628148548,
+      "yuksek_kapasite": 17.11526740062914,
+      "poi_otobus_duragi": 5.452139854637378,
+      "poi_yesil_alan": 4.45617544578337,
+      "poi_gunluk_hizmet": 8.700065093489563,
+      "poi_sosyal_kulturel": 5.855458461487907
+    },
+    "scores": {
+      "poi_gida": 71.79745276293723,
+      "poi_saglik": 76.59250547689396,
+      "poi_egitim": 74.9386685925726,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 78.1914405814505,
+      "poi_yesil_alan": 82.17529821686652,
+      "poi_gunluk_hizmet": 65.19973962604175,
+      "poi_sosyal_kulturel": 76.57816615404838
+    },
+    "composite": 64.27586152307163,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.640509447412554
+  },
+  "Karadeniz Mahallesi": {
+    "ilce_adi": "Gaziosmanpaşa",
+    "avg_times": {
+      "poi_gida": 4.2236633484693495,
+      "poi_saglik": 3.8635536868614446,
+      "poi_egitim": 4.414365845248378,
+      "yuksek_kapasite": 7.36673834318393,
+      "poi_otobus_duragi": 2.3261745217749823,
+      "poi_yesil_alan": 2.970529444984732,
+      "poi_gunluk_hizmet": 7.770192371603263,
+      "poi_sosyal_kulturel": 5.648574135618104
+    },
+    "scores": {
+      "poi_gida": 78.88168325765325,
+      "poi_saglik": 80.68223156569277,
+      "poi_egitim": 77.92817077375811,
+      "yuksek_kapasite": 50.88841104544046,
+      "poi_otobus_duragi": 90.69530191290008,
+      "poi_yesil_alan": 88.11788222006108,
+      "poi_gunluk_hizmet": 68.91923051358695,
+      "poi_sosyal_kulturel": 77.40570345752758
+    },
+    "composite": 76.11711726957151,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.414365845248378
+  },
+  "Barbaros Hayrettin Paşa Mahallesi": {
+    "ilce_adi": "Gaziosmanpaşa",
+    "avg_times": {
+      "poi_gida": 3.5992285542541236,
+      "poi_saglik": 4.8819056777417575,
+      "poi_egitim": 4.215832823324473,
+      "yuksek_kapasite": 9.488979109144045,
+      "poi_otobus_duragi": 4.558967069823504,
+      "poi_yesil_alan": 4.088846593802302,
+      "poi_gunluk_hizmet": 7.423937046110829,
+      "poi_sosyal_kulturel": 7.108111842276401
+    },
+    "scores": {
+      "poi_gida": 82.00385722872939,
+      "poi_saglik": 75.5904716112912,
+      "poi_egitim": 78.92083588337763,
+      "yuksek_kapasite": 36.74013927237303,
+      "poi_otobus_duragi": 81.76413172070598,
+      "poi_yesil_alan": 83.6446136247908,
+      "poi_gunluk_hizmet": 70.30425181555668,
+      "poi_sosyal_kulturel": 71.5675526308944
+    },
+    "composite": 72.02067532784908,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.8819056777417575
+  },
+  "Yeni Mahalle Mahallesi": {
+    "ilce_adi": "Gaziosmanpaşa",
+    "avg_times": {
+      "poi_gida": 4.946826187604511,
+      "poi_saglik": 4.659909538838044,
+      "poi_egitim": 3.951017548528003,
+      "yuksek_kapasite": 10.222737946985598,
+      "poi_otobus_duragi": 1.715827471899181,
+      "poi_yesil_alan": 2.8897479607922407,
+      "poi_gunluk_hizmet": 5.267190482336582,
+      "poi_sosyal_kulturel": 9.490220066969005
+    },
+    "scores": {
+      "poi_gida": 75.26586906197744,
+      "poi_saglik": 76.70045230580978,
+      "poi_egitim": 80.24491225735999,
+      "yuksek_kapasite": 31.848413686762676,
+      "poi_otobus_duragi": 93.13669011240327,
+      "poi_yesil_alan": 88.44100815683103,
+      "poi_gunluk_hizmet": 78.93123807065368,
+      "poi_sosyal_kulturel": 62.03911973212397
+    },
+    "composite": 71.03982723119269,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.946826187604511
+  },
+  "Hürriyet Mahallesi": {
+    "ilce_adi": "Gaziosmanpaşa",
+    "avg_times": {
+      "poi_gida": 3.408534633495027,
+      "poi_saglik": 3.5720247625015786,
+      "poi_egitim": 3.905549462928409,
+      "yuksek_kapasite": 5.9821896832192385,
+      "poi_otobus_duragi": 2.933465654912565,
+      "poi_yesil_alan": 4.0930832700123645,
+      "poi_gunluk_hizmet": 5.709882106152446,
+      "poi_sosyal_kulturel": 6.171684948006316
+    },
+    "scores": {
+      "poi_gida": 82.95732683252486,
+      "poi_saglik": 82.1398761874921,
+      "poi_egitim": 80.47225268535796,
+      "yuksek_kapasite": 60.118735445205076,
+      "poi_otobus_duragi": 88.26613738034975,
+      "poi_yesil_alan": 83.62766691995054,
+      "poi_gunluk_hizmet": 77.1604715753902,
+      "poi_sosyal_kulturel": 75.31326020797474
+    },
+    "composite": 78.25987945562139,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.905549462928409
+  },
+  "Şemsipaşa Mahallesi": {
+    "ilce_adi": "Gaziosmanpaşa",
+    "avg_times": {
+      "poi_gida": 1.4349354283168347,
+      "poi_saglik": 2.0721034424021147,
+      "poi_egitim": 5.352829729066624,
+      "yuksek_kapasite": 8.719734662115325,
+      "poi_otobus_duragi": 1.0811629167522985,
+      "poi_yesil_alan": 4.579095429353402,
+      "poi_gunluk_hizmet": 7.633371937471078,
+      "poi_sosyal_kulturel": 1.8283936077805518
+    },
+    "scores": {
+      "poi_gida": 92.82532285841583,
+      "poi_saglik": 89.63948278798942,
+      "poi_egitim": 73.23585135466688,
+      "yuksek_kapasite": 41.868435585897835,
+      "poi_otobus_duragi": 95.67534833299081,
+      "poi_yesil_alan": 81.6836182825864,
+      "poi_gunluk_hizmet": 69.46651225011568,
+      "poi_sosyal_kulturel": 92.6864255688778
+    },
+    "composite": 79.59967898783111,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.352829729066624
+  },
+  "Karayolları Mahallesi": {
+    "ilce_adi": "Gaziosmanpaşa",
+    "avg_times": {
+      "poi_gida": 5.604322556989962,
+      "poi_saglik": 6.582175598379678,
+      "poi_egitim": 4.919577698529615,
+      "yuksek_kapasite": 8.162354377348088,
+      "poi_otobus_duragi": 1.708758016720426,
+      "poi_yesil_alan": 4.18416766385823,
+      "poi_gunluk_hizmet": 7.6681906961649435,
+      "poi_sosyal_kulturel": 15.15979358268881
+    },
+    "scores": {
+      "poi_gida": 71.97838721505019,
+      "poi_saglik": 67.08912200810161,
+      "poi_egitim": 75.40211150735192,
+      "yuksek_kapasite": 45.584304151012745,
+      "poi_otobus_duragi": 93.16496793311829,
+      "poi_yesil_alan": 83.26332934456708,
+      "poi_gunluk_hizmet": 69.32723721534022,
+      "poi_sosyal_kulturel": 39.36082566924476
+    },
+    "composite": 66.27586361063219,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.582175598379678
+  },
+  "Mevlana Mahallesi": {
+    "ilce_adi": "Gaziosmanpaşa",
+    "avg_times": {
+      "poi_gida": 5.677120593569704,
+      "poi_saglik": 4.540793574085786,
+      "poi_egitim": 3.018355931795639,
+      "yuksek_kapasite": 8.034329792889114,
+      "poi_otobus_duragi": 3.6146433428867093,
+      "poi_yesil_alan": 2.8038203709964606,
+      "poi_gunluk_hizmet": 8.491003453501389,
+      "poi_sosyal_kulturel": 8.842286361319879
+    },
+    "scores": {
+      "poi_gida": 71.61439703215147,
+      "poi_saglik": 77.29603212957107,
+      "poi_egitim": 84.90822034102182,
+      "yuksek_kapasite": 46.43780138073924,
+      "poi_otobus_duragi": 85.54142662845317,
+      "poi_yesil_alan": 88.78471851601417,
+      "poi_gunluk_hizmet": 66.03598618599445,
+      "poi_sosyal_kulturel": 64.63085455472049
+    },
+    "composite": 72.53961696120899,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.677120593569704
+  },
+  "Fevzi Çakmak Mahallesi": {
+    "ilce_adi": "Gaziosmanpaşa",
+    "avg_times": {
+      "poi_gida": 4.257666124670924,
+      "poi_saglik": 0.993141172100115,
+      "poi_egitim": 5.2004270722569785,
+      "yuksek_kapasite": 15.624775586972724,
+      "poi_otobus_duragi": 1.8414694971950563,
+      "poi_yesil_alan": 1.5356365920032522,
+      "poi_gunluk_hizmet": 4.09469036009534,
+      "poi_sosyal_kulturel": 5.746352368467136
+    },
+    "scores": {
+      "poi_gida": 78.71166937664537,
+      "poi_saglik": 95.03429413949942,
+      "poi_egitim": 73.9978646387151,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 92.63412201121977,
+      "poi_yesil_alan": 93.85745363198698,
+      "poi_gunluk_hizmet": 83.62123855961863,
+      "poi_sosyal_kulturel": 77.01459052613146
+    },
+    "composite": 72.07632491988723,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.2004270722569785
+  },
+  "Kazım Karabekir Mahallesi": {
+    "ilce_adi": "Gaziosmanpaşa",
+    "avg_times": {
+      "poi_gida": 4.178110028257843,
+      "poi_saglik": 3.834109789181437,
+      "poi_egitim": 3.877201382070251,
+      "yuksek_kapasite": 14.601512211977687,
+      "poi_otobus_duragi": 2.4448219669512525,
+      "poi_yesil_alan": 2.5157566860442726,
+      "poi_gunluk_hizmet": 7.405611310791989,
+      "poi_sosyal_kulturel": 9.222714102162493
+    },
+    "scores": {
+      "poi_gida": 79.10944985871078,
+      "poi_saglik": 80.82945105409281,
+      "poi_egitim": 80.61399308964874,
+      "yuksek_kapasite": 2.656585253482091,
+      "poi_otobus_duragi": 90.22071213219499,
+      "poi_yesil_alan": 89.9369732558229,
+      "poi_gunluk_hizmet": 70.37755475683205,
+      "poi_sosyal_kulturel": 63.109143591350026
+    },
+    "composite": 67.86433327397359,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.178110028257843
+  }
+}

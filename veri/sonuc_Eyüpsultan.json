@@ -1,0 +1,785 @@
+{
+  "Emniyettepe Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 13.338236291596687,
+      "poi_saglik": 6.727839001509335,
+      "poi_egitim": 6.879672528867103,
+      "yuksek_kapasite": 10.140631555643507,
+      "poi_otobus_duragi": 2.8789952369925955,
+      "poi_yesil_alan": 3.5550240438959384,
+      "poi_gunluk_hizmet": 7.896083767360753,
+      "poi_sosyal_kulturel": 6.728707330488714
+    },
+    "scores": {
+      "poi_gida": 33.308818542016574,
+      "poi_saglik": 66.36080499245332,
+      "poi_egitim": 65.6016373556645,
+      "yuksek_kapasite": 32.39578962904328,
+      "poi_otobus_duragi": 88.48401905202962,
+      "poi_yesil_alan": 85.77990382441625,
+      "poi_gunluk_hizmet": 68.415664930557,
+      "poi_sosyal_kulturel": 73.08517067804515
+    },
+    "composite": 59.979545904986615,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 13.338236291596687
+  },
+  "Güzeltepe Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 8.253466055613957,
+      "poi_saglik": 6.203134208827303,
+      "poi_egitim": 5.936868316021243,
+      "yuksek_kapasite": 9.748625950140047,
+      "poi_otobus_duragi": 3.376784665308829,
+      "poi_yesil_alan": 3.4770180235457593,
+      "poi_gunluk_hizmet": 11.398551104282106,
+      "poi_sosyal_kulturel": 12.528461267694597
+    },
+    "scores": {
+      "poi_gida": 58.73266972193021,
+      "poi_saglik": 68.98432895586349,
+      "poi_egitim": 70.31565841989378,
+      "yuksek_kapasite": 35.00916033239968,
+      "poi_otobus_duragi": 86.49286133876468,
+      "poi_yesil_alan": 86.09192790581697,
+      "poi_gunluk_hizmet": 54.405795582871576,
+      "poi_sosyal_kulturel": 49.88615492922162
+    },
+    "composite": 62.46962008518127,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.253466055613957
+  },
+  "Alibeyköy Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 6.704859275734277,
+      "poi_saglik": 5.108823346599859,
+      "poi_egitim": 5.600493547644751,
+      "yuksek_kapasite": 4.974323151256459,
+      "poi_otobus_duragi": 2.234550822776113,
+      "poi_yesil_alan": 2.24661740167024,
+      "poi_gunluk_hizmet": 7.415639149975142,
+      "poi_sosyal_kulturel": 6.19161983688408
+    },
+    "scores": {
+      "poi_gida": 66.47570362132862,
+      "poi_saglik": 74.4558832670007,
+      "poi_egitim": 71.99753226177624,
+      "yuksek_kapasite": 66.83784565829028,
+      "poi_otobus_duragi": 91.06179670889554,
+      "poi_yesil_alan": 91.01353039331904,
+      "poi_gunluk_hizmet": 70.33744340009943,
+      "poi_sosyal_kulturel": 75.23352065246368
+    },
+    "composite": 74.59340308463955,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.704859275734277
+  },
+  "Defterdar Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 5.91968080093992,
+      "poi_saglik": 7.985107636588874,
+      "poi_egitim": 6.6681630017227,
+      "yuksek_kapasite": 8.305666806854349,
+      "poi_otobus_duragi": 6.2983941299467325,
+      "poi_yesil_alan": 5.749646588953361,
+      "poi_gunluk_hizmet": 13.29987393059896,
+      "poi_sosyal_kulturel": 5.965075284645019
+    },
+    "scores": {
+      "poi_gida": 70.4015959953004,
+      "poi_saglik": 60.07446181705562,
+      "poi_egitim": 66.6591849913865,
+      "yuksek_kapasite": 44.62888795430434,
+      "poi_otobus_duragi": 74.80642348021307,
+      "poi_yesil_alan": 77.00141364418656,
+      "poi_gunluk_hizmet": 46.80050427760416,
+      "poi_sosyal_kulturel": 76.13969886141993
+    },
+    "composite": 64.82107590805761,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.985107636588874
+  },
+  "Nişancı Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 4.097269340347906,
+      "poi_saglik": 3.826497299685512,
+      "poi_egitim": 4.980970669214684,
+      "yuksek_kapasite": 4.810443511829514,
+      "poi_otobus_duragi": 3.71596352683763,
+      "poi_yesil_alan": 2.6434295062696562,
+      "poi_gunluk_hizmet": 5.527438181787865,
+      "poi_sosyal_kulturel": 4.442715181995312
+    },
+    "scores": {
+      "poi_gida": 79.51365329826046,
+      "poi_saglik": 80.86751350157245,
+      "poi_egitim": 75.09514665392658,
+      "yuksek_kapasite": 67.93037658780324,
+      "poi_otobus_duragi": 85.13614589264948,
+      "poi_yesil_alan": 89.42628197492138,
+      "poi_gunluk_hizmet": 77.89024727284854,
+      "poi_sosyal_kulturel": 82.22913927201876
+    },
+    "composite": 79.31613006373429,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.980970669214684
+  },
+  "Merkez Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 6.805084470313969,
+      "poi_saglik": 5.233504372841557,
+      "poi_egitim": 5.810557063241335,
+      "yuksek_kapasite": 7.605221961305911,
+      "poi_otobus_duragi": 6.050474687363579,
+      "poi_yesil_alan": 5.262026538947241,
+      "poi_gunluk_hizmet": 11.362606446620065,
+      "poi_sosyal_kulturel": 5.767719865924008
+    },
+    "scores": {
+      "poi_gida": 65.97457764843016,
+      "poi_saglik": 73.83247813579221,
+      "poi_egitim": 70.94721468379332,
+      "yuksek_kapasite": 49.2985202579606,
+      "poi_otobus_duragi": 75.79810125054568,
+      "poi_yesil_alan": 78.95189384421104,
+      "poi_gunluk_hizmet": 54.54957421351973,
+      "poi_sosyal_kulturel": 76.92912053630397
+    },
+    "composite": 68.55379143855988,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.805084470313969
+  },
+  "Silahtarağa Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 8.444633441473169,
+      "poi_saglik": 1.3697633563290434,
+      "poi_egitim": 3.4895220056805916,
+      "yuksek_kapasite": 5.685774964210635,
+      "poi_otobus_duragi": 3.6917400855944673,
+      "poi_yesil_alan": 1.0401902687943487,
+      "poi_gunluk_hizmet": 14.350162310046187,
+      "poi_sosyal_kulturel": 9.139440682945214
+    },
+    "scores": {
+      "poi_gida": 57.77683279263416,
+      "poi_saglik": 93.15118321835479,
+      "poi_egitim": 82.55238997159704,
+      "yuksek_kapasite": 62.0948335719291,
+      "poi_otobus_duragi": 85.23303965762213,
+      "poi_yesil_alan": 95.8392389248226,
+      "poi_gunluk_hizmet": 42.599350759815245,
+      "poi_sosyal_kulturel": 63.44223726821914
+    },
+    "composite": 74.52919806393632,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.444633441473169
+  },
+  "İslambey Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 3.3466959572616926,
+      "poi_saglik": 1.9871931782346894,
+      "poi_egitim": 3.3790090446222347,
+      "yuksek_kapasite": 8.127715547769467,
+      "poi_otobus_duragi": 1.1945333794097255,
+      "poi_yesil_alan": 2.419606465174179,
+      "poi_gunluk_hizmet": 4.094083926016034,
+      "poi_sosyal_kulturel": 2.7183022140698987
+    },
+    "scores": {
+      "poi_gida": 83.26652021369154,
+      "poi_saglik": 90.06403410882655,
+      "poi_egitim": 83.10495477688883,
+      "yuksek_kapasite": 45.815229681536884,
+      "poi_otobus_duragi": 95.2218664823611,
+      "poi_yesil_alan": 90.32157413930328,
+      "poi_gunluk_hizmet": 83.62366429593587,
+      "poi_sosyal_kulturel": 89.12679114372041
+    },
+    "composite": 81.20694313037367,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.3790090446222347
+  },
+  "Düğmeciler Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 4.567941889666109,
+      "poi_saglik": 2.0763955237539253,
+      "poi_egitim": 4.34466212002248,
+      "yuksek_kapasite": 4.790833255893908,
+      "poi_otobus_duragi": 1.2277422752143634,
+      "poi_yesil_alan": 3.316969593461618,
+      "poi_gunluk_hizmet": 4.119457194626404,
+      "poi_sosyal_kulturel": 4.23392520589687
+    },
+    "scores": {
+      "poi_gida": 77.16029055166945,
+      "poi_saglik": 89.61802238123038,
+      "poi_egitim": 78.2766893998876,
+      "yuksek_kapasite": 68.06111162737395,
+      "poi_otobus_duragi": 95.08903089914254,
+      "poi_yesil_alan": 86.73212162615353,
+      "poi_gunluk_hizmet": 83.52217122149439,
+      "poi_sosyal_kulturel": 83.06429917641252
+    },
+    "composite": 81.52957482160618,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.567941889666109
+  },
+  "Rami Cuma Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 2.1417158400463827,
+      "poi_saglik": 1.0083625633623652,
+      "poi_egitim": 1.0950585149131136,
+      "yuksek_kapasite": 10.0610404816941,
+      "poi_otobus_duragi": 2.228887872550312,
+      "poi_yesil_alan": 2.915245021372911,
+      "poi_gunluk_hizmet": 1.056224283318231,
+      "poi_sosyal_kulturel": 5.9489940795928105
+    },
+    "scores": {
+      "poi_gida": 89.29142079976809,
+      "poi_saglik": 94.95818718318817,
+      "poi_egitim": 94.52470742543443,
+      "yuksek_kapasite": 32.926396788706,
+      "poi_otobus_duragi": 91.08444850979876,
+      "poi_yesil_alan": 88.33901991450836,
+      "poi_gunluk_hizmet": 95.77510286672708,
+      "poi_sosyal_kulturel": 76.20402368162875
+    },
+    "composite": 81.27447840515032,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 2.228887872550312
+  },
+  "Topçular Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 6.693448302343719,
+      "poi_saglik": 7.037597824342433,
+      "poi_egitim": 7.378684964224966,
+      "yuksek_kapasite": 5.971900988226498,
+      "poi_otobus_duragi": 2.278245614866545,
+      "poi_yesil_alan": 6.162440655938705,
+      "poi_gunluk_hizmet": 6.67192332826903,
+      "poi_sosyal_kulturel": 8.21895893631931
+    },
+    "scores": {
+      "poi_gida": 66.5327584882814,
+      "poi_saglik": 64.81201087828782,
+      "poi_egitim": 63.10657517887517,
+      "yuksek_kapasite": 60.187326745156675,
+      "poi_otobus_duragi": 90.88701754053382,
+      "poi_yesil_alan": 75.35023737624518,
+      "poi_gunluk_hizmet": 73.31230668692388,
+      "poi_sosyal_kulturel": 67.12416425472276
+    },
+    "composite": 67.84327922726656,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.378684964224966
+  },
+  "Rami Yeni Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 0.5636899846303823,
+      "poi_saglik": 2.659410365023037,
+      "poi_egitim": 1.8553811342348288,
+      "yuksek_kapasite": 8.274910874572843,
+      "poi_otobus_duragi": 3.145209215042099,
+      "poi_yesil_alan": 2.177756416425404,
+      "poi_gunluk_hizmet": 3.766166366726443,
+      "poi_sosyal_kulturel": 3.500113361622259
+    },
+    "scores": {
+      "poi_gida": 97.18155007684808,
+      "poi_saglik": 86.70294817488482,
+      "poi_egitim": 90.72309432882587,
+      "yuksek_kapasite": 44.833927502847715,
+      "poi_otobus_duragi": 87.4191631398316,
+      "poi_yesil_alan": 91.28897433429839,
+      "poi_gunluk_hizmet": 84.93533453309423,
+      "poi_sosyal_kulturel": 85.99954655351097
+    },
+    "composite": 83.29772983841116,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.145209215042099
+  },
+  "Sakarya Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 1.9405829426449215,
+      "poi_saglik": 2.8504273363523094,
+      "poi_egitim": 2.951482777233906,
+      "yuksek_kapasite": 9.081502445583553,
+      "poi_otobus_duragi": 2.394564426043522,
+      "poi_yesil_alan": 6.9263721470606665,
+      "poi_gunluk_hizmet": 11.16789048117933,
+      "poi_sosyal_kulturel": 5.95716885407836
+    },
+    "scores": {
+      "poi_gida": 90.29708528677538,
+      "poi_saglik": 85.74786331823844,
+      "poi_egitim": 85.24258611383047,
+      "yuksek_kapasite": 39.456650362776315,
+      "poi_otobus_duragi": 90.42174229582591,
+      "poi_yesil_alan": 72.29451141175733,
+      "poi_gunluk_hizmet": 55.32843807528268,
+      "poi_sosyal_kulturel": 76.17132458368656
+    },
+    "composite": 75.41869637320143,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 2.951482777233906
+  },
+  "Esentepe Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 1.8929123652565178,
+      "poi_saglik": 2.426861175916566,
+      "poi_egitim": 3.5364749685279504,
+      "yuksek_kapasite": 8.813381679834842,
+      "poi_otobus_duragi": 2.244822737486398,
+      "poi_yesil_alan": 5.704206706916716,
+      "poi_gunluk_hizmet": 10.18541289606176,
+      "poi_sosyal_kulturel": 6.308833577144137
+    },
+    "scores": {
+      "poi_gida": 90.53543817371741,
+      "poi_saglik": 87.86569412041717,
+      "poi_egitim": 82.31762515736025,
+      "yuksek_kapasite": 41.24412213443438,
+      "poi_otobus_duragi": 91.0207090500544,
+      "poi_yesil_alan": 77.18317317233313,
+      "poi_gunluk_hizmet": 59.25834841575297,
+      "poi_sosyal_kulturel": 74.76466569142346
+    },
+    "composite": 76.42984576273125,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.5364749685279504
+  },
+  "Karadolap Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 3.6916742839902725,
+      "poi_saglik": 5.900523891237212,
+      "poi_egitim": 4.0161384060816925,
+      "yuksek_kapasite": 11.081712470446169,
+      "poi_otobus_duragi": 3.578570435750474,
+      "poi_yesil_alan": 3.9094536158739372,
+      "poi_gunluk_hizmet": 8.921502143043934,
+      "poi_sosyal_kulturel": 6.025766631855154
+    },
+    "scores": {
+      "poi_gida": 81.54162858004864,
+      "poi_saglik": 70.49738054381393,
+      "poi_egitim": 79.91930796959153,
+      "yuksek_kapasite": 26.121916863692206,
+      "poi_otobus_duragi": 85.6857182569981,
+      "poi_yesil_alan": 84.36218553650426,
+      "poi_gunluk_hizmet": 64.31399142782426,
+      "poi_sosyal_kulturel": 75.89693347257939
+    },
+    "composite": 70.10637801116216,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.900523891237212
+  },
+  "Yeşilpınar Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 5.195196924496277,
+      "poi_saglik": 6.391149576872984,
+      "poi_egitim": 7.4043271191775375,
+      "yuksek_kapasite": 13.218854463336307,
+      "poi_otobus_duragi": 3.3155263550998026,
+      "poi_yesil_alan": 5.303075164052751,
+      "poi_gunluk_hizmet": 11.177662465648412,
+      "poi_sosyal_kulturel": 7.942613637981541
+    },
+    "scores": {
+      "poi_gida": 74.02401537751861,
+      "poi_saglik": 68.04425211563509,
+      "poi_egitim": 62.978364404112305,
+      "yuksek_kapasite": 11.87430357775796,
+      "poi_otobus_duragi": 86.73789457960079,
+      "poi_yesil_alan": 78.787699343789,
+      "poi_gunluk_hizmet": 55.289350137406345,
+      "poi_sosyal_kulturel": 68.22954544807384
+    },
+    "composite": 61.93930860807376,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.4043271191775375
+  },
+  "Çırçır Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 4.591477524948256,
+      "poi_saglik": 6.721076902129146,
+      "poi_egitim": 4.151244648652711,
+      "yuksek_kapasite": 8.152712047702193,
+      "poi_otobus_duragi": 3.2857722908460594,
+      "poi_yesil_alan": 2.0017672120962455,
+      "poi_gunluk_hizmet": 9.937035992419938,
+      "poi_sosyal_kulturel": 5.464505950244644
+    },
+    "scores": {
+      "poi_gida": 77.04261237525873,
+      "poi_saglik": 66.39461548935427,
+      "poi_egitim": 79.24377675673644,
+      "yuksek_kapasite": 45.648586348652046,
+      "poi_otobus_duragi": 86.85691083661577,
+      "poi_yesil_alan": 91.99293115161502,
+      "poi_gunluk_hizmet": 60.25185603032025,
+      "poi_sosyal_kulturel": 78.14197619902143
+    },
+    "composite": 72.52780559160936,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.721076902129146
+  },
+  "Akşemsettin Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 4.370884141821739,
+      "poi_saglik": 4.954195567771634,
+      "poi_egitim": 4.926421636538484,
+      "yuksek_kapasite": 8.555175941387997,
+      "poi_otobus_duragi": 2.3167755958446685,
+      "poi_yesil_alan": 2.899942711136723,
+      "poi_gunluk_hizmet": 7.822386308190192,
+      "poi_sosyal_kulturel": 6.792151265320918
+    },
+    "scores": {
+      "poi_gida": 78.1455792908913,
+      "poi_saglik": 75.22902216114183,
+      "poi_egitim": 75.36789181730758,
+      "yuksek_kapasite": 42.96549372408002,
+      "poi_otobus_duragi": 90.73289761662132,
+      "poi_yesil_alan": 88.40022915545312,
+      "poi_gunluk_hizmet": 68.71045476723923,
+      "poi_sosyal_kulturel": 72.83139493871633
+    },
+    "composite": 72.96137203444205,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.954195567771634
+  },
+  "Mimar Sinan Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 43.70000472227257,
+      "poi_saglik": 37.55384202609467,
+      "poi_egitim": 40.38773928542648,
+      "yuksek_kapasite": 49.3396580483592,
+      "poi_otobus_duragi": 10.354090780457788,
+      "poi_yesil_alan": 37.49678595860635,
+      "poi_gunluk_hizmet": 45.7150455709686,
+      "poi_sosyal_kulturel": 42.8605903897831
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 58.58363687816885,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 3.5150182126901313,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 43.70000472227257
+  },
+  "Mithatpaşa Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 60.16612538520777,
+      "poi_saglik": 64.8858651261214,
+      "poi_egitim": 56.8453179309148,
+      "yuksek_kapasite": 71.17927180643933,
+      "poi_otobus_duragi": 25.632715815415466,
+      "poi_yesil_alan": 51.05241644433221,
+      "poi_gunluk_hizmet": 72.88470846856956,
+      "poi_sosyal_kulturel": 58.951140885120346
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 64.8858651261214
+  },
+  "Göktürk Merkez Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 39.99318047695836,
+      "poi_saglik": 38.26380715652525,
+      "poi_egitim": 36.48171815298792,
+      "yuksek_kapasite": 49.146404933551295,
+      "poi_otobus_duragi": 22.926014658053813,
+      "poi_yesil_alan": 39.337322146668015,
+      "poi_gunluk_hizmet": 79.41370626793578,
+      "poi_sosyal_kulturel": 46.011953300276886
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 8.295941367784753,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.49775648206708517,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 39.99318047695836
+  },
+  "Pirinççi Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 28.461699713159582,
+      "poi_saglik": 53.043292246888406,
+      "poi_egitim": 37.284129882103194,
+      "yuksek_kapasite": 71.08190979573189,
+      "poi_otobus_duragi": 26.040955319035227,
+      "poi_yesil_alan": 51.94401013287974,
+      "poi_gunluk_hizmet": 71.2598319407504,
+      "poi_sosyal_kulturel": 44.5171707094364
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 53.043292246888406
+  },
+  "Işıklar Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 75.28480000773007,
+      "poi_saglik": 96.66541664483465,
+      "poi_egitim": 79.86616365432346,
+      "yuksek_kapasite": 56.246535822012156,
+      "poi_otobus_duragi": 17.312434205139997,
+      "poi_yesil_alan": 88.59302816356025,
+      "poi_gunluk_hizmet": 115.07844461668527,
+      "poi_sosyal_kulturel": 82.91749182505701
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 30.750263179440008,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 1.8450157907664004,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 96.66541664483465
+  },
+  "İhsaniye Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 84.61915383517591,
+      "poi_saglik": 80.5804383303125,
+      "poi_egitim": 81.19940966004967,
+      "yuksek_kapasite": 25.276119682628156,
+      "poi_otobus_duragi": 11.623867963281233,
+      "poi_yesil_alan": 80.04147783870975,
+      "poi_gunluk_hizmet": 79.52811066736619,
+      "poi_sosyal_kulturel": 94.07557003984451
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 53.504528146875074,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 3.2102716888125045,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 84.61915383517591
+  },
+  "Odayeri Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 93.46119359333093,
+      "poi_saglik": 86.53322216993536,
+      "poi_egitim": 66.90703748694487,
+      "yuksek_kapasite": 83.29357384748725,
+      "poi_otobus_duragi": 29.159317126525284,
+      "poi_yesil_alan": 51.27712680311265,
+      "poi_gunluk_hizmet": 135.45265337334916,
+      "poi_sosyal_kulturel": 96.24921850364652
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 93.46119359333093
+  },
+  "Çiftalan Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 89.13174088489238,
+      "poi_saglik": 138.33690798773992,
+      "poi_egitim": 66.84944258384648,
+      "yuksek_kapasite": 125.60794398653313,
+      "poi_otobus_duragi": 23.213038320479445,
+      "poi_yesil_alan": 99.02530782073882,
+      "poi_gunluk_hizmet": 133.76332723541705,
+      "poi_sosyal_kulturel": 89.91511290538098
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 7.147846718082218,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.4288708030849331,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 138.33690798773992
+  },
+  "Ağaçlı Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 149.27606807745818,
+      "poi_saglik": 149.50168389628422,
+      "poi_egitim": 35.198767824707055,
+      "yuksek_kapasite": 87.57805073387635,
+      "poi_otobus_duragi": 17.273721349155235,
+      "poi_yesil_alan": 106.94207803549368,
+      "poi_gunluk_hizmet": 163.24320422223525,
+      "poi_sosyal_kulturel": 151.7103330719235
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 30.905114603379058,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 1.8543068762027435,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 149.50168389628422
+  },
+  "Akpınar Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 117.46693174325479,
+      "poi_saglik": 141.90779717808337,
+      "poi_egitim": 101.60895880101243,
+      "yuksek_kapasite": 65.19031602677815,
+      "poi_otobus_duragi": 31.24250918078618,
+      "poi_yesil_alan": 135.43698940044143,
+      "poi_gunluk_hizmet": 140.85546951513706,
+      "poi_sosyal_kulturel": 153.07282850635912
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 141.90779717808337
+  },
+  "5. Levent Mahallesi": {
+    "ilce_adi": "Eyüpsultan",
+    "avg_times": {
+      "poi_gida": 23.407464537565673,
+      "poi_saglik": 25.72990005082822,
+      "poi_egitim": 20.42739996887243,
+      "yuksek_kapasite": 28.03376220684271,
+      "poi_otobus_duragi": 10.225695087991411,
+      "poi_yesil_alan": 11.062323028252086,
+      "poi_gunluk_hizmet": 30.863775693926282,
+      "poi_sosyal_kulturel": 30.870469784217367
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 59.09721964803436,
+      "poi_yesil_alan": 55.750707886991655,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 10.793425204190978,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 25.72990005082822
+  }
+}

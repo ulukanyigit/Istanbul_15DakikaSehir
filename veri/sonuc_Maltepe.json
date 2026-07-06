@@ -1,0 +1,488 @@
+{
+  "Altıntepe Mahallesi": {
+    "ilce_adi": "Maltepe",
+    "avg_times": {
+      "poi_gida": 3.793946257364576,
+      "poi_saglik": 2.910915229664168,
+      "poi_egitim": 4.70230681754557,
+      "yuksek_kapasite": 11.336245173857213,
+      "poi_otobus_duragi": 2.80172960643016,
+      "poi_yesil_alan": 4.0566989829089195,
+      "poi_gunluk_hizmet": 6.0332609553767425,
+      "poi_sosyal_kulturel": 7.02563028921805
+    },
+    "scores": {
+      "poi_gida": 81.03026871317712,
+      "poi_saglik": 85.44542385167915,
+      "poi_egitim": 76.48846591227215,
+      "yuksek_kapasite": 24.425032174285242,
+      "poi_otobus_duragi": 88.79308157427937,
+      "poi_yesil_alan": 83.77320406836432,
+      "poi_gunluk_hizmet": 75.86695617849303,
+      "poi_sosyal_kulturel": 71.8974788431278
+    },
+    "composite": 72.2120267498564,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.70230681754557
+  },
+  "Fındıklı Mahallesi": {
+    "ilce_adi": "Maltepe",
+    "avg_times": {
+      "poi_gida": 1.981695458752375,
+      "poi_saglik": 3.725492857944868,
+      "poi_egitim": 6.152935270645665,
+      "yuksek_kapasite": 22.520975469679634,
+      "poi_otobus_duragi": 2.5288998409212806,
+      "poi_yesil_alan": 4.0538568050208355,
+      "poi_gunluk_hizmet": 10.266924957234442,
+      "poi_sosyal_kulturel": 6.082177161888182
+    },
+    "scores": {
+      "poi_gida": 90.09152270623812,
+      "poi_saglik": 81.37253571027566,
+      "poi_egitim": 69.23532364677168,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 89.88440063631488,
+      "poi_yesil_alan": 83.78457277991666,
+      "poi_gunluk_hizmet": 58.93230017106224,
+      "poi_sosyal_kulturel": 75.67129135244728
+    },
+    "composite": 68.17635105946763,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.152935270645665
+  },
+  "Küçükyalı Merkez Mahallesi": {
+    "ilce_adi": "Maltepe",
+    "avg_times": {
+      "poi_gida": 3.2451853878879864,
+      "poi_saglik": 3.492927532170848,
+      "poi_egitim": 4.055945156333224,
+      "yuksek_kapasite": 7.528038722074075,
+      "poi_otobus_duragi": 1.9296856195865058,
+      "poi_yesil_alan": 4.846670137367749,
+      "poi_gunluk_hizmet": 3.265974823676505,
+      "poi_sosyal_kulturel": 4.629716105233149
+    },
+    "scores": {
+      "poi_gida": 83.77407306056006,
+      "poi_saglik": 82.53536233914576,
+      "poi_egitim": 79.72027421833387,
+      "yuksek_kapasite": 49.81307518617284,
+      "poi_otobus_duragi": 92.28125752165398,
+      "poi_yesil_alan": 80.613319450529,
+      "poi_gunluk_hizmet": 86.93610070529398,
+      "poi_sosyal_kulturel": 81.48113557906741
+    },
+    "composite": 77.91244358287717,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.055945156333224
+  },
+  "Aydınevler Mahallesi": {
+    "ilce_adi": "Maltepe",
+    "avg_times": {
+      "poi_gida": 6.672761039847096,
+      "poi_saglik": 15.198282582433086,
+      "poi_egitim": 6.928140022552944,
+      "yuksek_kapasite": 13.632815677107276,
+      "poi_otobus_duragi": 2.7156964333786675,
+      "poi_yesil_alan": 8.34201007873418,
+      "poi_gunluk_hizmet": 4.321836257539249,
+      "poi_sosyal_kulturel": 8.13070910867526
+    },
+    "scores": {
+      "poi_gida": 66.63619480076453,
+      "poi_saglik": 24.008587087834577,
+      "poi_egitim": 65.35929988723528,
+      "yuksek_kapasite": 9.114562152618156,
+      "poi_otobus_duragi": 89.13721426648533,
+      "poi_yesil_alan": 66.63195968506328,
+      "poi_gunluk_hizmet": 82.712654969843,
+      "poi_sosyal_kulturel": 67.47716356529895
+    },
+    "composite": 52.42323403955652,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 15.198282582433086
+  },
+  "Başıbüyük Mahallesi": {
+    "ilce_adi": "Maltepe",
+    "avg_times": {
+      "poi_gida": 14.952444179540676,
+      "poi_saglik": 15.059670639548417,
+      "poi_egitim": 19.1350458308447,
+      "yuksek_kapasite": 38.61617733020756,
+      "poi_otobus_duragi": 6.8959609014568635,
+      "poi_yesil_alan": 18.373587536495755,
+      "poi_gunluk_hizmet": 22.373493551106932,
+      "poi_sosyal_kulturel": 23.43189015591844
+    },
+    "scores": {
+      "poi_gida": 25.23777910229662,
+      "poi_saglik": 24.701646802257915,
+      "poi_egitim": 4.324770845776504,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 72.41615639417255,
+      "poi_yesil_alan": 26.505649854016976,
+      "poi_gunluk_hizmet": 10.50602579557227,
+      "poi_sosyal_kulturel": 6.272439376326244
+    },
+    "composite": 18.620014752381085,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 19.1350458308447
+  },
+  "Büyükbakkalköy Mahallesi": {
+    "ilce_adi": "Maltepe",
+    "avg_times": {
+      "poi_gida": 22.108488273156798,
+      "poi_saglik": 18.522795747213546,
+      "poi_egitim": 19.954448597375887,
+      "yuksek_kapasite": 47.50583047903282,
+      "poi_otobus_duragi": 10.969404491572238,
+      "poi_yesil_alan": 19.095180067924414,
+      "poi_gunluk_hizmet": 25.87023476776347,
+      "poi_sosyal_kulturel": 19.68867534955475
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 7.386021263932263,
+      "poi_egitim": 0.2277570131205664,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 56.12238203371105,
+      "poi_yesil_alan": 23.619279728302345,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 21.245298601781005
+    },
+    "composite": 10.34637735812917,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 22.108488273156798
+  },
+  "Çınar Mahallesi": {
+    "ilce_adi": "Maltepe",
+    "avg_times": {
+      "poi_gida": 6.151298447593034,
+      "poi_saglik": 6.861493590913465,
+      "poi_egitim": 11.195158077258874,
+      "yuksek_kapasite": 10.222564634191096,
+      "poi_otobus_duragi": 4.367599379585654,
+      "poi_yesil_alan": 3.2005021599465127,
+      "poi_gunluk_hizmet": 8.777550442369215,
+      "poi_sosyal_kulturel": 5.293860736736302
+    },
+    "scores": {
+      "poi_gida": 69.24350776203482,
+      "poi_saglik": 65.69253204543267,
+      "poi_egitim": 44.02420961370564,
+      "yuksek_kapasite": 31.849569105392696,
+      "poi_otobus_duragi": 82.52960248165738,
+      "poi_yesil_alan": 87.19799136021396,
+      "poi_gunluk_hizmet": 64.88979823052314,
+      "poi_sosyal_kulturel": 78.82455705305479
+    },
+    "composite": 63.78002156455477,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 11.195158077258874
+  },
+  "İdealtepe Mahallesi": {
+    "ilce_adi": "Maltepe",
+    "avg_times": {
+      "poi_gida": 5.218838424455182,
+      "poi_saglik": 5.434328867514884,
+      "poi_egitim": 8.12198100593582,
+      "yuksek_kapasite": 10.327080086076235,
+      "poi_otobus_duragi": 5.041227495804151,
+      "poi_yesil_alan": 3.7977899934722954,
+      "poi_gunluk_hizmet": 11.143315655999867,
+      "poi_sosyal_kulturel": 3.1988063946516045
+    },
+    "scores": {
+      "poi_gida": 73.9058078777241,
+      "poi_saglik": 72.82835566242558,
+      "poi_egitim": 59.390094970320895,
+      "yuksek_kapasite": 31.152799426158438,
+      "poi_otobus_duragi": 79.8350900167834,
+      "poi_yesil_alan": 84.80884002611081,
+      "poi_gunluk_hizmet": 55.426737376000524,
+      "poi_sosyal_kulturel": 87.20477442139358
+    },
+    "composite": 67.85694610106108,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.12198100593582
+  },
+  "Yalı Mahallesi": {
+    "ilce_adi": "Maltepe",
+    "avg_times": {
+      "poi_gida": 9.065878016183582,
+      "poi_saglik": 12.101278072278213,
+      "poi_egitim": 11.56865606167069,
+      "yuksek_kapasite": 14.67540123408706,
+      "poi_otobus_duragi": 7.282257281292331,
+      "poi_yesil_alan": 6.127007362583031,
+      "poi_gunluk_hizmet": 12.279327416593492,
+      "poi_sosyal_kulturel": 7.981745782587818
+    },
+    "scores": {
+      "poi_gida": 54.67060991908209,
+      "poi_saglik": 39.49360963860894,
+      "poi_egitim": 42.15671969164655,
+      "yuksek_kapasite": 2.163991772752938,
+      "poi_otobus_duragi": 70.87097087483068,
+      "poi_yesil_alan": 75.49197054966787,
+      "poi_gunluk_hizmet": 50.88269033362602,
+      "poi_sosyal_kulturel": 68.07301686964873
+    },
+    "composite": 47.53364281119719,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 12.101278072278213
+  },
+  "Feyzullah Mahallesi": {
+    "ilce_adi": "Maltepe",
+    "avg_times": {
+      "poi_gida": 1.9686356451116376,
+      "poi_saglik": 3.291399668046953,
+      "poi_egitim": 5.231104786239494,
+      "yuksek_kapasite": 6.955779864998206,
+      "poi_otobus_duragi": 4.266571252263595,
+      "poi_yesil_alan": 4.172061111258784,
+      "poi_gunluk_hizmet": 3.3214108176174744,
+      "poi_sosyal_kulturel": 1.5653526074934454
+    },
+    "scores": {
+      "poi_gida": 90.15682177444181,
+      "poi_saglik": 83.54300165976524,
+      "poi_egitim": 73.84447606880254,
+      "yuksek_kapasite": 53.62813423334529,
+      "poi_otobus_duragi": 82.93371499094562,
+      "poi_yesil_alan": 83.31175555496486,
+      "poi_gunluk_hizmet": 86.71435672953011,
+      "poi_sosyal_kulturel": 93.73858957002622
+    },
+    "composite": 80.30086994858522,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.231104786239494
+  },
+  "Altayçeşme Mahallesi": {
+    "ilce_adi": "Maltepe",
+    "avg_times": {
+      "poi_gida": 2.6258517713853107,
+      "poi_saglik": 3.63982138519911,
+      "poi_egitim": 6.016148008010151,
+      "yuksek_kapasite": 11.046545080876456,
+      "poi_otobus_duragi": 3.61949572262692,
+      "poi_yesil_alan": 3.9558369686247303,
+      "poi_gunluk_hizmet": 2.7694936431780026,
+      "poi_sosyal_kulturel": 3.889502893071438
+    },
+    "scores": {
+      "poi_gida": 86.87074114307345,
+      "poi_saglik": 81.80089307400445,
+      "poi_egitim": 69.91925995994924,
+      "yuksek_kapasite": 26.356366127490293,
+      "poi_otobus_duragi": 85.52201710949232,
+      "poi_yesil_alan": 84.17665212550108,
+      "poi_gunluk_hizmet": 88.92202542728799,
+      "poi_sosyal_kulturel": 84.44198842771425
+    },
+    "composite": 74.05727855856576,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.016148008010151
+  },
+  "Girne Mahallesi": {
+    "ilce_adi": "Maltepe",
+    "avg_times": {
+      "poi_gida": 2.4553386363581313,
+      "poi_saglik": 1.6430917251820514,
+      "poi_egitim": 3.7221768615246043,
+      "yuksek_kapasite": 11.948751852751455,
+      "poi_otobus_duragi": 1.6700102387011526,
+      "poi_yesil_alan": 3.642331174420099,
+      "poi_gunluk_hizmet": 4.673168532866205,
+      "poi_sosyal_kulturel": 6.432205513713346
+    },
+    "scores": {
+      "poi_gida": 87.72330681820935,
+      "poi_saglik": 91.78454137408974,
+      "poi_egitim": 81.38911569237698,
+      "yuksek_kapasite": 20.341654314990297,
+      "poi_otobus_duragi": 93.31995904519539,
+      "poi_yesil_alan": 85.4306753023196,
+      "poi_gunluk_hizmet": 81.30732586853517,
+      "poi_sosyal_kulturel": 74.27117794514662
+    },
+    "composite": 75.626338840729,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.7221768615246043
+  },
+  "Zümrütevler Mahallesi": {
+    "ilce_adi": "Maltepe",
+    "avg_times": {
+      "poi_gida": 3.1513476664207842,
+      "poi_saglik": 5.8158675870370855,
+      "poi_egitim": 3.793865748167814,
+      "yuksek_kapasite": 17.007212344176136,
+      "poi_otobus_duragi": 1.711932759703382,
+      "poi_yesil_alan": 4.092288639840299,
+      "poi_gunluk_hizmet": 6.124845482721715,
+      "poi_sosyal_kulturel": 9.974084704615843
+    },
+    "scores": {
+      "poi_gida": 84.24326166789609,
+      "poi_saglik": 70.92066206481458,
+      "poi_egitim": 81.03067125916093,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 93.15226896118646,
+      "poi_yesil_alan": 83.63084544063881,
+      "poi_gunluk_hizmet": 75.50061806911314,
+      "poi_sosyal_kulturel": 60.10366118153663
+    },
+    "composite": 65.91210982577313,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.8158675870370855
+  },
+  "Bağlarbaşı Mahallesi": {
+    "ilce_adi": "Maltepe",
+    "avg_times": {
+      "poi_gida": 1.669161837272889,
+      "poi_saglik": 2.5128147867775716,
+      "poi_egitim": 4.175385604779474,
+      "yuksek_kapasite": 8.275163572137462,
+      "poi_otobus_duragi": 4.229303773883358,
+      "poi_yesil_alan": 4.5248279960108695,
+      "poi_gunluk_hizmet": 4.083982478041963,
+      "poi_sosyal_kulturel": 2.272658121610983
+    },
+    "scores": {
+      "poi_gida": 91.65419081363555,
+      "poi_saglik": 87.43592606611215,
+      "poi_egitim": 79.12307197610264,
+      "yuksek_kapasite": 44.832242852416925,
+      "poi_otobus_duragi": 83.08278490446656,
+      "poi_yesil_alan": 81.90068801595652,
+      "poi_gunluk_hizmet": 83.66407008783214,
+      "poi_sosyal_kulturel": 90.90936751355608
+    },
+    "composite": 79.97144096547115,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.229303773883358
+  },
+  "Gülensu Mahallesi": {
+    "ilce_adi": "Maltepe",
+    "avg_times": {
+      "poi_gida": 8.14612233133641,
+      "poi_saglik": 5.474333697978634,
+      "poi_egitim": 5.278077022188581,
+      "yuksek_kapasite": 23.592710641231925,
+      "poi_otobus_duragi": 3.694387219882184,
+      "poi_yesil_alan": 6.072690221371749,
+      "poi_gunluk_hizmet": 15.131206156060106,
+      "poi_sosyal_kulturel": 17.403837937607964
+    },
+    "scores": {
+      "poi_gida": 59.26938834331794,
+      "poi_saglik": 72.62833151010683,
+      "poi_egitim": 73.6096148890571,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 85.22245112047126,
+      "poi_yesil_alan": 75.70923911451301,
+      "poi_gunluk_hizmet": 39.47517537575958,
+      "poi_sosyal_kulturel": 30.384648249568148
+    },
+    "composite": 53.886304220045005,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.14612233133641
+  },
+  "Cevizli Mahallesi": {
+    "ilce_adi": "Maltepe",
+    "avg_times": {
+      "poi_gida": 5.549662630292282,
+      "poi_saglik": 4.41366306462035,
+      "poi_egitim": 4.932473015609934,
+      "yuksek_kapasite": 9.425628021589537,
+      "poi_otobus_duragi": 3.7597606533488888,
+      "poi_yesil_alan": 5.187375221754196,
+      "poi_gunluk_hizmet": 9.452931888079052,
+      "poi_sosyal_kulturel": 9.675186446088897
+    },
+    "scores": {
+      "poi_gida": 72.25168684853858,
+      "poi_saglik": 77.93168467689824,
+      "poi_egitim": 75.33763492195034,
+      "yuksek_kapasite": 37.16247985606975,
+      "poi_otobus_duragi": 84.96095738660443,
+      "poi_yesil_alan": 79.25049911298322,
+      "poi_gunluk_hizmet": 62.18827244768379,
+      "poi_sosyal_kulturel": 61.29925421564442
+    },
+    "composite": 68.26681784898824,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.549662630292282
+  },
+  "Esenkent Mahallesi": {
+    "ilce_adi": "Maltepe",
+    "avg_times": {
+      "poi_gida": 12.076613388937993,
+      "poi_saglik": 8.960810326604745,
+      "poi_egitim": 10.646956758067086,
+      "yuksek_kapasite": 15.652258517466686,
+      "poi_otobus_duragi": 6.3678229743837385,
+      "poi_yesil_alan": 9.183634409350951,
+      "poi_gunluk_hizmet": 27.037254957500025,
+      "poi_sosyal_kulturel": 18.95262808231788
+    },
+    "scores": {
+      "poi_gida": 39.616933055310035,
+      "poi_saglik": 55.195948366976275,
+      "poi_egitim": 46.76521620966457,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 74.52870810246505,
+      "poi_yesil_alan": 63.2654623625962,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 24.189487670728482
+    },
+    "composite": 38.74476787704076,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 12.076613388937993
+  },
+  "Gülsuyu Mahallesi": {
+    "ilce_adi": "Maltepe",
+    "avg_times": {
+      "poi_gida": 5.71410779833862,
+      "poi_saglik": 7.225985553714863,
+      "poi_egitim": 6.3444044037588965,
+      "yuksek_kapasite": 11.370569636331737,
+      "poi_otobus_duragi": 2.465581985858142,
+      "poi_yesil_alan": 7.866261649483955,
+      "poi_gunluk_hizmet": 14.70034104156944,
+      "poi_sosyal_kulturel": 8.425633733994916
+    },
+    "scores": {
+      "poi_gida": 71.42946100830689,
+      "poi_saglik": 63.87007223142569,
+      "poi_egitim": 68.27797798120552,
+      "yuksek_kapasite": 24.19620242445508,
+      "poi_otobus_duragi": 90.13767205656742,
+      "poi_yesil_alan": 68.53495340206418,
+      "poi_gunluk_hizmet": 41.19863583372224,
+      "poi_sosyal_kulturel": 66.29746506402034
+    },
+    "composite": 61.192915349407784,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.225985553714863
+  }
+}

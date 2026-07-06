@@ -1,0 +1,272 @@
+{
+  "Firuzköy Mahallesi": {
+    "ilce_adi": "Avcılar",
+    "avg_times": {
+      "poi_gida": 35.71828105556269,
+      "poi_saglik": 24.073076216148888,
+      "poi_egitim": 20.81902063022485,
+      "yuksek_kapasite": 53.06264241556093,
+      "poi_otobus_duragi": 20.19125968571107,
+      "poi_yesil_alan": 20.919585302287473,
+      "poi_gunluk_hizmet": 34.95413282714095,
+      "poi_sosyal_kulturel": 30.184858018164842
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 19.234961257155714,
+      "poi_yesil_alan": 16.321658790850112,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 3.2759133182398577,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 35.71828105556269
+  },
+  "Ambarlı Mahallesi": {
+    "ilce_adi": "Avcılar",
+    "avg_times": {
+      "poi_gida": 4.475936852985817,
+      "poi_saglik": 5.223612101084378,
+      "poi_egitim": 5.852645879119044,
+      "yuksek_kapasite": 20.948584834514296,
+      "poi_otobus_duragi": 4.635575377031222,
+      "poi_yesil_alan": 5.864656476487469,
+      "poi_gunluk_hizmet": 4.565995890968507,
+      "poi_sosyal_kulturel": 6.399360781899129
+    },
+    "scores": {
+      "poi_gida": 77.6203157350709,
+      "poi_saglik": 73.8819394945781,
+      "poi_egitim": 70.73677060440477,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 81.45769849187512,
+      "poi_yesil_alan": 76.54137409405013,
+      "poi_gunluk_hizmet": 81.73601643612596,
+      "poi_sosyal_kulturel": 74.4025568724035
+    },
+    "composite": 64.31913430814318,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.852645879119044
+  },
+  "Tahtakale Mahallesi": {
+    "ilce_adi": "Avcılar",
+    "avg_times": {
+      "poi_gida": 18.871275336968463,
+      "poi_saglik": 17.83016054162629,
+      "poi_egitim": 12.979009967866663,
+      "yuksek_kapasite": 60.64349515151679,
+      "poi_otobus_duragi": 7.18291559405282,
+      "poi_yesil_alan": 17.48554405737502,
+      "poi_gunluk_hizmet": 35.73541305441502,
+      "poi_sosyal_kulturel": 25.90469585489227
+    },
+    "scores": {
+      "poi_gida": 5.6436233151576864,
+      "poi_saglik": 10.84919729186854,
+      "poi_egitim": 35.10495016066668,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 71.26833762378872,
+      "poi_yesil_alan": 30.057823770499926,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 15.715968577743704,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 18.871275336968463
+  },
+  "Denizköşkler Mahallesi": {
+    "ilce_adi": "Avcılar",
+    "avg_times": {
+      "poi_gida": 6.41827642853937,
+      "poi_saglik": 5.524111691553014,
+      "poi_egitim": 7.313582823815443,
+      "yuksek_kapasite": 15.844050916627197,
+      "poi_otobus_duragi": 6.800317327537875,
+      "poi_yesil_alan": 3.6018767221050814,
+      "poi_gunluk_hizmet": 8.282635492722594,
+      "poi_sosyal_kulturel": 8.146142868576794
+    },
+    "scores": {
+      "poi_gida": 67.90861785730316,
+      "poi_saglik": 72.37944154223493,
+      "poi_egitim": 63.432085880922784,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 72.7987306898485,
+      "poi_yesil_alan": 85.59249311157967,
+      "poi_gunluk_hizmet": 66.86945802910962,
+      "poi_sosyal_kulturel": 67.41542852569282
+    },
+    "composite": 60.4262941268717,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.313582823815443
+  },
+  "Gümüşpala Mahallesi": {
+    "ilce_adi": "Avcılar",
+    "avg_times": {
+      "poi_gida": 6.000632829982361,
+      "poi_saglik": 6.512975340060776,
+      "poi_egitim": 5.380154088107669,
+      "yuksek_kapasite": 17.804557395890253,
+      "poi_otobus_duragi": 5.33716001716434,
+      "poi_yesil_alan": 4.827758155545994,
+      "poi_gunluk_hizmet": 6.7633871803126295,
+      "poi_sosyal_kulturel": 12.580551948525697
+    },
+    "scores": {
+      "poi_gida": 69.9968358500882,
+      "poi_saglik": 67.43512329969612,
+      "poi_egitim": 73.09922955946165,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 78.65135993134264,
+      "poi_yesil_alan": 80.68896737781603,
+      "poi_gunluk_hizmet": 72.94645127874948,
+      "poi_sosyal_kulturel": 49.677792205897205
+    },
+    "composite": 59.05795747333297,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.512975340060776
+  },
+  "Yeşilkent Mahallesi": {
+    "ilce_adi": "Avcılar",
+    "avg_times": {
+      "poi_gida": 21.90964678415268,
+      "poi_saglik": 12.086397686002377,
+      "poi_egitim": 13.474399077250824,
+      "yuksek_kapasite": 64.70815783142409,
+      "poi_otobus_duragi": 7.806176816873352,
+      "poi_yesil_alan": 12.536523100740988,
+      "poi_gunluk_hizmet": 35.62964763410941,
+      "poi_sosyal_kulturel": 22.70522677143625
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 39.568011569988116,
+      "poi_egitim": 32.62800461374587,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 68.7752927325066,
+      "poi_yesil_alan": 49.85390759703605,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 9.179092914254994
+    },
+    "composite": 23.072899383660506,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 21.90964678415268
+  },
+  "Üniversite Mahallesi": {
+    "ilce_adi": "Avcılar",
+    "avg_times": {
+      "poi_gida": 9.250693734037528,
+      "poi_saglik": 10.415244711743416,
+      "poi_egitim": 8.402391143513603,
+      "yuksek_kapasite": 10.935079469341028,
+      "poi_otobus_duragi": 5.5391603470536745,
+      "poi_yesil_alan": 10.13760477440546,
+      "poi_gunluk_hizmet": 11.682209083373191,
+      "poi_sosyal_kulturel": 15.157287074875091
+    },
+    "scores": {
+      "poi_gida": 53.74653132981236,
+      "poi_saglik": 47.92377644128292,
+      "poi_egitim": 57.988044282431986,
+      "yuksek_kapasite": 27.09947020439315,
+      "poi_otobus_duragi": 77.8433586117853,
+      "poi_yesil_alan": 59.44958090237815,
+      "poi_gunluk_hizmet": 53.271163666507235,
+      "poi_sosyal_kulturel": 39.37085170049963
+    },
+    "composite": 49.69112910757388,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 10.415244711743416
+  },
+  "Mustafa Kemal Paşa Mahallesi": {
+    "ilce_adi": "Avcılar",
+    "avg_times": {
+      "poi_gida": 1.4171557195346338,
+      "poi_saglik": 3.366828101015716,
+      "poi_egitim": 3.452945719091359,
+      "yuksek_kapasite": 9.988742329746827,
+      "poi_otobus_duragi": 2.1596758460490175,
+      "poi_yesil_alan": 2.8388884736538906,
+      "poi_gunluk_hizmet": 2.7210915168417054,
+      "poi_sosyal_kulturel": 4.265265906339649
+    },
+    "scores": {
+      "poi_gida": 92.91422140232683,
+      "poi_saglik": 83.1658594949214,
+      "poi_egitim": 82.7352714045432,
+      "yuksek_kapasite": 33.40838446835448,
+      "poi_otobus_duragi": 91.36129661580394,
+      "poi_yesil_alan": 88.64444610538443,
+      "poi_gunluk_hizmet": 89.11563393263317,
+      "poi_sosyal_kulturel": 82.9389363746414
+    },
+    "composite": 78.8751673665853,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.452945719091359
+  },
+  "Merkez Mahallesi": {
+    "ilce_adi": "Avcılar",
+    "avg_times": {
+      "poi_gida": 3.6821650415263547,
+      "poi_saglik": 3.566820857069463,
+      "poi_egitim": 5.488931273842937,
+      "yuksek_kapasite": 9.313969125284794,
+      "poi_otobus_duragi": 3.5835085892221215,
+      "poi_yesil_alan": 4.36201363803645,
+      "poi_gunluk_hizmet": 4.171742475450857,
+      "poi_sosyal_kulturel": 4.570526226484046
+    },
+    "scores": {
+      "poi_gida": 81.58917479236823,
+      "poi_saglik": 82.16589571465269,
+      "poi_egitim": 72.55534363078532,
+      "yuksek_kapasite": 37.90687249810137,
+      "poi_otobus_duragi": 85.6659656431115,
+      "poi_yesil_alan": 82.55194544785421,
+      "poi_gunluk_hizmet": 83.31303009819658,
+      "poi_sosyal_kulturel": 81.71789509406382
+    },
+    "composite": 74.43764800098629,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.488931273842937
+  },
+  "Cihangir Mahallesi": {
+    "ilce_adi": "Avcılar",
+    "avg_times": {
+      "poi_gida": 11.604181114827126,
+      "poi_saglik": 13.933462855227129,
+      "poi_egitim": 10.998631417052922,
+      "yuksek_kapasite": 15.234034228984157,
+      "poi_otobus_duragi": 8.323878712683879,
+      "poi_yesil_alan": 11.533060048412038,
+      "poi_gunluk_hizmet": 12.07410002669482,
+      "poi_sosyal_kulturel": 12.197721034666626
+    },
+    "scores": {
+      "poi_gida": 41.979094425864375,
+      "poi_saglik": 30.332685723864362,
+      "poi_egitim": 45.00684291473539,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 66.70448514926449,
+      "poi_yesil_alan": 53.867759806351856,
+      "poi_gunluk_hizmet": 51.70359989322072,
+      "poi_sosyal_kulturel": 51.2091158613335
+    },
+    "composite": 38.60236178766944,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 13.933462855227129
+  }
+}

@@ -1,0 +1,623 @@
+{
+  "Vişnezade Mahallesi": {
+    "ilce_adi": "Beşiktaş",
+    "avg_times": {
+      "poi_gida": 7.306665288932573,
+      "poi_saglik": 7.468312124958668,
+      "poi_egitim": 7.98354186556593,
+      "yuksek_kapasite": 15.725904896875816,
+      "poi_otobus_duragi": 2.7257762355097563,
+      "poi_yesil_alan": 4.297649030623496,
+      "poi_gunluk_hizmet": 7.5207372986904595,
+      "poi_sosyal_kulturel": 4.464499901047493
+    },
+    "scores": {
+      "poi_gida": 63.46667355533714,
+      "poi_saglik": 62.658439375206655,
+      "poi_egitim": 60.082290672170345,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 89.09689505796098,
+      "poi_yesil_alan": 82.80940387750601,
+      "poi_gunluk_hizmet": 69.91705080523816,
+      "poi_sosyal_kulturel": 82.14200039581003
+    },
+    "composite": 59.97714691019258,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.98354186556593
+  },
+  "Muradiye Mahallesi": {
+    "ilce_adi": "Beşiktaş",
+    "avg_times": {
+      "poi_gida": 4.370739305177915,
+      "poi_saglik": 1.8124355055134704,
+      "poi_egitim": 7.060719350976415,
+      "yuksek_kapasite": 17.475596917578493,
+      "poi_otobus_duragi": 2.96842013642932,
+      "poi_yesil_alan": 2.82895745267246,
+      "poi_gunluk_hizmet": 6.714756084379621,
+      "poi_sosyal_kulturel": 3.3269710712434106
+    },
+    "scores": {
+      "poi_gida": 78.14630347411043,
+      "poi_saglik": 90.93782247243266,
+      "poi_egitim": 64.69640324511793,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 88.12631945428272,
+      "poi_yesil_alan": 88.68417018931017,
+      "poi_gunluk_hizmet": 73.14097566248152,
+      "poi_sosyal_kulturel": 86.69211571502635
+    },
+    "composite": 69.7222990530376,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.060719350976415
+  },
+  "Türkali Mahallesi": {
+    "ilce_adi": "Beşiktaş",
+    "avg_times": {
+      "poi_gida": 1.3250308760362395,
+      "poi_saglik": 0.2744474723291045,
+      "poi_egitim": 6.2942736261486605,
+      "yuksek_kapasite": 15.300419262691692,
+      "poi_otobus_duragi": 2.7830012088096177,
+      "poi_yesil_alan": 2.465385957450996,
+      "poi_gunluk_hizmet": 3.3615259767878767,
+      "poi_sosyal_kulturel": 0.0810333587393511
+    },
+    "scores": {
+      "poi_gida": 93.3748456198188,
+      "poi_saglik": 98.62776263835448,
+      "poi_egitim": 68.5286318692567,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 88.86799516476152,
+      "poi_yesil_alan": 90.13845617019601,
+      "poi_gunluk_hizmet": 86.55389609284849,
+      "poi_sosyal_kulturel": 99.6758665650426
+    },
+    "composite": 76.80806943393327,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.2942736261486605
+  },
+  "Sinanpaşa Mahallesi": {
+    "ilce_adi": "Beşiktaş",
+    "avg_times": {
+      "poi_gida": 1.1654316401322569,
+      "poi_saglik": 1.078834069624851,
+      "poi_egitim": 8.731276945705414,
+      "yuksek_kapasite": 19.297186105741016,
+      "poi_otobus_duragi": 1.5179959065676103,
+      "poi_yesil_alan": 6.515036949439901,
+      "poi_gunluk_hizmet": 1.4251584956472592,
+      "poi_sosyal_kulturel": 1.558519730462259
+    },
+    "scores": {
+      "poi_gida": 94.17284179933871,
+      "poi_saglik": 94.60582965187574,
+      "poi_egitim": 56.343615271472935,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 93.92801637372956,
+      "poi_yesil_alan": 73.9398522022404,
+      "poi_gunluk_hizmet": 94.29936601741097,
+      "poi_sosyal_kulturel": 93.76592107815097
+    },
+    "composite": 72.51957144547377,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.731276945705414
+  },
+  "Cihannüma Mahallesi": {
+    "ilce_adi": "Beşiktaş",
+    "avg_times": {
+      "poi_gida": 3.792139645621025,
+      "poi_saglik": 2.596237939746287,
+      "poi_egitim": 5.081171699239974,
+      "yuksek_kapasite": 12.089625724737171,
+      "poi_otobus_duragi": 0.7239737062139502,
+      "poi_yesil_alan": 2.658541842414043,
+      "poi_gunluk_hizmet": 3.9230674317153116,
+      "poi_sosyal_kulturel": 2.3428490479769857
+    },
+    "scores": {
+      "poi_gida": 81.03930177189488,
+      "poi_saglik": 87.01881030126857,
+      "poi_egitim": 74.59414150380013,
+      "yuksek_kapasite": 19.402495168418852,
+      "poi_otobus_duragi": 97.1041051751442,
+      "poi_yesil_alan": 89.36583263034383,
+      "poi_gunluk_hizmet": 84.30773027313876,
+      "poi_sosyal_kulturel": 90.62860380809205
+    },
+    "composite": 75.3926963670076,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.081171699239974
+  },
+  "Abbasağa Mahallesi": {
+    "ilce_adi": "Beşiktaş",
+    "avg_times": {
+      "poi_gida": 5.698251522850571,
+      "poi_saglik": 1.158154334447293,
+      "poi_egitim": 2.9670384911780445,
+      "yuksek_kapasite": 11.04821461959087,
+      "poi_otobus_duragi": 4.7020209574829614,
+      "poi_yesil_alan": 2.2173302081894386,
+      "poi_gunluk_hizmet": 7.776317991169012,
+      "poi_sosyal_kulturel": 2.667187790838677
+    },
+    "scores": {
+      "poi_gida": 71.50874238574715,
+      "poi_saglik": 94.20922832776354,
+      "poi_egitim": 85.16480754410978,
+      "yuksek_kapasite": 26.34523586939419,
+      "poi_otobus_duragi": 81.19191617006815,
+      "poi_yesil_alan": 91.13067916724225,
+      "poi_gunluk_hizmet": 68.89472803532395,
+      "poi_sosyal_kulturel": 89.3312488366453
+    },
+    "composite": 75.73543461368455,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.698251522850571
+  },
+  "Gayrettepe Mahallesi": {
+    "ilce_adi": "Beşiktaş",
+    "avg_times": {
+      "poi_gida": 1.5015549479603867,
+      "poi_saglik": 2.0194171128160527,
+      "poi_egitim": 6.318628142444613,
+      "yuksek_kapasite": 6.931975317818324,
+      "poi_otobus_duragi": 3.1584412010231206,
+      "poi_yesil_alan": 2.5719332335760754,
+      "poi_gunluk_hizmet": 3.8533036437586765,
+      "poi_sosyal_kulturel": 3.8533036437586774
+    },
+    "scores": {
+      "poi_gida": 92.49222526019807,
+      "poi_saglik": 89.90291443591974,
+      "poi_egitim": 68.40685928777694,
+      "yuksek_kapasite": 53.786831214544506,
+      "poi_otobus_duragi": 87.36623519590752,
+      "poi_yesil_alan": 89.7122670656957,
+      "poi_gunluk_hizmet": 84.5867854249653,
+      "poi_sosyal_kulturel": 84.5867854249653
+    },
+    "composite": 81.07636388743288,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.318628142444613
+  },
+  "Balmumcu Mahallesi": {
+    "ilce_adi": "Beşiktaş",
+    "avg_times": {
+      "poi_gida": 7.986609947835284,
+      "poi_saglik": 6.906494801492717,
+      "poi_egitim": 10.392336936998246,
+      "yuksek_kapasite": 9.259029850922182,
+      "poi_otobus_duragi": 4.1917082435940785,
+      "poi_yesil_alan": 8.458562983829943,
+      "poi_gunluk_hizmet": 8.994845467912297,
+      "poi_sosyal_kulturel": 7.264556670468923
+    },
+    "scores": {
+      "poi_gida": 60.06695026082358,
+      "poi_saglik": 65.46752599253641,
+      "poi_egitim": 48.038315315008774,
+      "yuksek_kapasite": 38.27313432718545,
+      "poi_otobus_duragi": 83.23316702562369,
+      "poi_yesil_alan": 66.16574806468023,
+      "poi_gunluk_hizmet": 64.0206181283508,
+      "poi_sosyal_kulturel": 70.9417733181243
+    },
+    "composite": 59.89173784017206,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 10.392336936998246
+  },
+  "Dikilitaş Mahallesi": {
+    "ilce_adi": "Beşiktaş",
+    "avg_times": {
+      "poi_gida": 5.676501243369116,
+      "poi_saglik": 3.945016720628573,
+      "poi_egitim": 4.626814771780781,
+      "yuksek_kapasite": 10.587915143694673,
+      "poi_otobus_duragi": 2.5703653561063122,
+      "poi_yesil_alan": 4.051022221813319,
+      "poi_gunluk_hizmet": 5.033887856111023,
+      "poi_sosyal_kulturel": 4.127750053370517
+    },
+    "scores": {
+      "poi_gida": 71.61749378315442,
+      "poi_saglik": 80.27491639685714,
+      "poi_egitim": 76.8659261410961,
+      "yuksek_kapasite": 29.413899042035517,
+      "poi_otobus_duragi": 89.71853857557474,
+      "poi_yesil_alan": 83.79591111274672,
+      "poi_gunluk_hizmet": 79.8644485755559,
+      "poi_sosyal_kulturel": 83.48899978651794
+    },
+    "composite": 72.03377224940141,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.676501243369116
+  },
+  "Yıldız Mahallesi": {
+    "ilce_adi": "Beşiktaş",
+    "avg_times": {
+      "poi_gida": 5.162070282898146,
+      "poi_saglik": 5.078063442557896,
+      "poi_egitim": 4.011597743425614,
+      "yuksek_kapasite": 16.854901235552077,
+      "poi_otobus_duragi": 2.944650992159904,
+      "poi_yesil_alan": 5.697574339263184,
+      "poi_gunluk_hizmet": 4.987883640301065,
+      "poi_sosyal_kulturel": 3.2532554442193353
+    },
+    "scores": {
+      "poi_gida": 74.18964858550927,
+      "poi_saglik": 74.60968278721052,
+      "poi_egitim": 79.94201128287193,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 88.22139603136038,
+      "poi_yesil_alan": 77.20970264294726,
+      "poi_gunluk_hizmet": 80.04846543879573,
+      "poi_sosyal_kulturel": 86.98697822312266
+    },
+    "composite": 66.94774687804218,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.162070282898146
+  },
+  "Mecidiye Mahallesi": {
+    "ilce_adi": "Beşiktaş",
+    "avg_times": {
+      "poi_gida": 6.581122484400901,
+      "poi_saglik": 4.92395883718835,
+      "poi_egitim": 7.099047827023395,
+      "yuksek_kapasite": 17.106787510333092,
+      "poi_otobus_duragi": 3.816365133533541,
+      "poi_yesil_alan": 3.821183386442295,
+      "poi_gunluk_hizmet": 4.863289951620111,
+      "poi_sosyal_kulturel": 5.143142792068356
+    },
+    "scores": {
+      "poi_gida": 67.09438757799549,
+      "poi_saglik": 75.38020581405826,
+      "poi_egitim": 64.50476086488302,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 84.73453946586584,
+      "poi_yesil_alan": 84.71526645423081,
+      "poi_gunluk_hizmet": 80.54684019351956,
+      "poi_sosyal_kulturel": 79.42742883172657
+    },
+    "composite": 63.686736199489594,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.099047827023395
+  },
+  "Ortaköy Mahallesi": {
+    "ilce_adi": "Beşiktaş",
+    "avg_times": {
+      "poi_gida": 2.508810304893468,
+      "poi_saglik": 3.8332719215108986,
+      "poi_egitim": 8.372933653143248,
+      "yuksek_kapasite": 29.633940290010194,
+      "poi_otobus_duragi": 3.4019706648519734,
+      "poi_yesil_alan": 4.035907434826929,
+      "poi_gunluk_hizmet": 11.98956905402814,
+      "poi_sosyal_kulturel": 11.434913225840791
+    },
+    "scores": {
+      "poi_gida": 87.45594847553267,
+      "poi_saglik": 80.8336403924455,
+      "poi_egitim": 58.13533173428376,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 86.39211734059211,
+      "poi_yesil_alan": 83.85637026069229,
+      "poi_gunluk_hizmet": 52.04172378388744,
+      "poi_sosyal_kulturel": 54.26034709663683
+    },
+    "composite": 63.04790213680927,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.372933653143248
+  },
+  "Levazım Mahallesi": {
+    "ilce_adi": "Beşiktaş",
+    "avg_times": {
+      "poi_gida": 8.065321776705202,
+      "poi_saglik": 8.431743830857686,
+      "poi_egitim": 12.953833453285995,
+      "yuksek_kapasite": 26.60707443283446,
+      "poi_otobus_duragi": 2.9172283691602385,
+      "poi_yesil_alan": 8.309006951367401,
+      "poi_gunluk_hizmet": 14.714196959568264,
+      "poi_sosyal_kulturel": 9.152734199873926
+    },
+    "scores": {
+      "poi_gida": 59.67339111647399,
+      "poi_saglik": 57.84128084571157,
+      "poi_egitim": 35.230832733570026,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 88.33108652335905,
+      "poi_yesil_alan": 66.7639721945304,
+      "poi_gunluk_hizmet": 41.143212161726936,
+      "poi_sosyal_kulturel": 63.3890632005043
+    },
+    "composite": 49.37567897739486,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 12.953833453285995
+  },
+  "Ulus Mahallesi": {
+    "ilce_adi": "Beşiktaş",
+    "avg_times": {
+      "poi_gida": 4.495388308011398,
+      "poi_saglik": 5.162401866175894,
+      "poi_egitim": 5.515708196076143,
+      "yuksek_kapasite": 27.66150705413034,
+      "poi_otobus_duragi": 4.601300478904652,
+      "poi_yesil_alan": 6.613204260621586,
+      "poi_gunluk_hizmet": 7.8989104179829805,
+      "poi_sosyal_kulturel": 14.822355117110288
+    },
+    "scores": {
+      "poi_gida": 77.523058459943,
+      "poi_saglik": 74.18799066912052,
+      "poi_egitim": 72.42145901961928,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 81.5947980843814,
+      "poi_yesil_alan": 73.54718295751366,
+      "poi_gunluk_hizmet": 68.40435832806808,
+      "poi_sosyal_kulturel": 40.71057953155886
+    },
+    "composite": 59.48508764551207,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.515708196076143
+  },
+  "Nisbetiye Mahallesi": {
+    "ilce_adi": "Beşiktaş",
+    "avg_times": {
+      "poi_gida": 9.473976633509173,
+      "poi_saglik": 8.690637369535988,
+      "poi_egitim": 10.121461292253763,
+      "yuksek_kapasite": 16.519456943026714,
+      "poi_otobus_duragi": 8.291380462880127,
+      "poi_yesil_alan": 9.292393049611409,
+      "poi_gunluk_hizmet": 8.842507528412591,
+      "poi_sosyal_kulturel": 9.046972672933014
+    },
+    "scores": {
+      "poi_gida": 52.630116832454135,
+      "poi_saglik": 56.54681315232006,
+      "poi_egitim": 49.392693538731194,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 66.83447814847949,
+      "poi_yesil_alan": 62.830427801554364,
+      "poi_gunluk_hizmet": 64.62996988634964,
+      "poi_sosyal_kulturel": 63.81210930826795
+    },
+    "composite": 49.139873471714886,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 10.121461292253763
+  },
+  "Kültür Mahallesi": {
+    "ilce_adi": "Beşiktaş",
+    "avg_times": {
+      "poi_gida": 9.55350321749324,
+      "poi_saglik": 3.8274006013073167,
+      "poi_egitim": 7.344739547828962,
+      "yuksek_kapasite": 13.967118654223555,
+      "poi_otobus_duragi": 3.820266897904926,
+      "poi_yesil_alan": 10.15785341443533,
+      "poi_gunluk_hizmet": 8.16231334358004,
+      "poi_sosyal_kulturel": 7.661642129981282
+    },
+    "scores": {
+      "poi_gida": 52.2324839125338,
+      "poi_saglik": 80.86299699346343,
+      "poi_egitim": 63.27630226085519,
+      "yuksek_kapasite": 6.885875638509631,
+      "poi_otobus_duragi": 84.7189324083803,
+      "poi_yesil_alan": 59.36858634225868,
+      "poi_gunluk_hizmet": 67.35074662567983,
+      "poi_sosyal_kulturel": 69.35343148007487
+    },
+    "composite": 57.70698848065654,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.55350321749324
+  },
+  "Arnavutköy Mahallesi": {
+    "ilce_adi": "Beşiktaş",
+    "avg_times": {
+      "poi_gida": 2.668441033187662,
+      "poi_saglik": 1.9031442699335266,
+      "poi_egitim": 8.016689565470069,
+      "yuksek_kapasite": 25.628906063914844,
+      "poi_otobus_duragi": 3.4046997861602293,
+      "poi_yesil_alan": 6.868351130868478,
+      "poi_gunluk_hizmet": 2.211890507434732,
+      "poi_sosyal_kulturel": 1.999816573564028
+    },
+    "scores": {
+      "poi_gida": 86.65779483406169,
+      "poi_saglik": 90.48427865033237,
+      "poi_egitim": 59.91655217264966,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 86.38120085535908,
+      "poi_yesil_alan": 72.5265954765261,
+      "poi_gunluk_hizmet": 91.15243797026108,
+      "poi_sosyal_kulturel": 92.00073370574388
+    },
+    "composite": 69.88376441610765,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.016689565470069
+  },
+  "Kuruçeşme Mahallesi": {
+    "ilce_adi": "Beşiktaş",
+    "avg_times": {
+      "poi_gida": 7.166017967864416,
+      "poi_saglik": 9.875600506853866,
+      "poi_egitim": 12.273464908963732,
+      "yuksek_kapasite": 31.48603653544895,
+      "poi_otobus_duragi": 2.819465029880904,
+      "poi_yesil_alan": 5.784018543741337,
+      "poi_gunluk_hizmet": 7.930278479673357,
+      "poi_sosyal_kulturel": 6.949119986047889
+    },
+    "scores": {
+      "poi_gida": 64.16991016067793,
+      "poi_saglik": 50.62199746573067,
+      "poi_egitim": 38.63267545518134,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 88.72213988047638,
+      "poi_yesil_alan": 76.86392582503466,
+      "poi_gunluk_hizmet": 68.27888608130657,
+      "poi_sosyal_kulturel": 72.20352005580844
+    },
+    "composite": 53.07879664277255,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 12.273464908963732
+  },
+  "Konaklar Mahallesi": {
+    "ilce_adi": "Beşiktaş",
+    "avg_times": {
+      "poi_gida": 10.280862524076275,
+      "poi_saglik": 10.595568906554513,
+      "poi_egitim": 11.345427406038093,
+      "yuksek_kapasite": 17.696468694875616,
+      "poi_otobus_duragi": 5.038019445049627,
+      "poi_yesil_alan": 8.110681058369808,
+      "poi_gunluk_hizmet": 9.653712401259595,
+      "poi_sosyal_kulturel": 12.811089071708428
+    },
+    "scores": {
+      "poi_gida": 48.595687379618624,
+      "poi_saglik": 47.022155467227435,
+      "poi_egitim": 43.27286296980953,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 79.84792221980149,
+      "poi_yesil_alan": 67.55727576652077,
+      "poi_gunluk_hizmet": 61.38515039496162,
+      "poi_sosyal_kulturel": 48.755643713166286
+    },
+    "composite": 45.32993984667136,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 11.345427406038093
+  },
+  "Levent Mahallesi": {
+    "ilce_adi": "Beşiktaş",
+    "avg_times": {
+      "poi_gida": 9.198416671596728,
+      "poi_saglik": 3.978757445498464,
+      "poi_egitim": 3.969868461380417,
+      "yuksek_kapasite": 11.277050159095516,
+      "poi_otobus_duragi": 2.3118424493904457,
+      "poi_yesil_alan": 5.794245983044948,
+      "poi_gunluk_hizmet": 7.011395161676464,
+      "poi_sosyal_kulturel": 4.96400068432078
+    },
+    "scores": {
+      "poi_gida": 54.00791664201636,
+      "poi_saglik": 80.10621277250767,
+      "poi_egitim": 80.15065769309791,
+      "yuksek_kapasite": 24.819665606029893,
+      "poi_otobus_duragi": 90.75263020243823,
+      "poi_yesil_alan": 76.8230160678202,
+      "poi_gunluk_hizmet": 71.95441935329414,
+      "poi_sosyal_kulturel": 80.14399726271688
+    },
+    "composite": 66.9302291757752,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.198416671596728
+  },
+  "Akat Mahallesi": {
+    "ilce_adi": "Beşiktaş",
+    "avg_times": {
+      "poi_gida": 8.94044279029473,
+      "poi_saglik": 6.4277521978711105,
+      "poi_egitim": 8.770520425292268,
+      "yuksek_kapasite": 12.365327277577114,
+      "poi_otobus_duragi": 3.625501636031398,
+      "poi_yesil_alan": 6.531667943798234,
+      "poi_gunluk_hizmet": 9.315792018598142,
+      "poi_sosyal_kulturel": 8.238130230520083
+    },
+    "scores": {
+      "poi_gida": 55.297786048526355,
+      "poi_saglik": 67.86123901064445,
+      "poi_egitim": 56.147397873538665,
+      "yuksek_kapasite": 17.56448481615257,
+      "poi_otobus_duragi": 85.49799345587441,
+      "poi_yesil_alan": 73.87332822480707,
+      "poi_gunluk_hizmet": 62.73683192560744,
+      "poi_sosyal_kulturel": 67.04747907791968
+    },
+    "composite": 58.018410318841774,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.94044279029473
+  },
+  "Bebek Mahallesi": {
+    "ilce_adi": "Beşiktaş",
+    "avg_times": {
+      "poi_gida": 8.51495932439921,
+      "poi_saglik": 4.7858062063949145,
+      "poi_egitim": 11.754441126503293,
+      "yuksek_kapasite": 11.969282427083886,
+      "poi_otobus_duragi": 4.328200419550299,
+      "poi_yesil_alan": 4.711417113865364,
+      "poi_gunluk_hizmet": 3.783172824739869,
+      "poi_sosyal_kulturel": 3.677881218564835
+    },
+    "scores": {
+      "poi_gida": 57.42520337800394,
+      "poi_saglik": 76.07096896802543,
+      "poi_egitim": 41.22779436748354,
+      "yuksek_kapasite": 20.204783819440763,
+      "poi_otobus_duragi": 82.6871983217988,
+      "poi_yesil_alan": 81.15433154453855,
+      "poi_gunluk_hizmet": 84.86730870104053,
+      "poi_sosyal_kulturel": 85.28847512574066
+    },
+    "composite": 62.408919313213104,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 11.754441126503293
+  },
+  "Etiler Mahallesi": {
+    "ilce_adi": "Beşiktaş",
+    "avg_times": {
+      "poi_gida": 5.872741746489425,
+      "poi_saglik": 4.444468776892493,
+      "poi_egitim": 12.531892077600988,
+      "yuksek_kapasite": 8.296881515615206,
+      "poi_otobus_duragi": 2.7254371874043613,
+      "poi_yesil_alan": 8.422634419808205,
+      "poi_gunluk_hizmet": 8.12411448053878,
+      "poi_sosyal_kulturel": 4.298597890888748
+    },
+    "scores": {
+      "poi_gida": 70.63629126755288,
+      "poi_saglik": 77.77765611553752,
+      "poi_egitim": 37.34053961199506,
+      "yuksek_kapasite": 44.68745656256529,
+      "poi_otobus_duragi": 89.09825125038256,
+      "poi_yesil_alan": 66.30946232076718,
+      "poi_gunluk_hizmet": 67.50354207784488,
+      "poi_sosyal_kulturel": 82.80560843644501
+    },
+    "composite": 65.54987445588876,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 12.531892077600988
+  }
+}

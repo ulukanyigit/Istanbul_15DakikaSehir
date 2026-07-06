@@ -1,0 +1,1055 @@
+{
+  "Muratbey Merkez Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 29.825806274231052,
+      "poi_saglik": 87.46001928656308,
+      "poi_egitim": 65.68460547085154,
+      "yuksek_kapasite": 141.45714719014083,
+      "poi_otobus_duragi": 41.37086960590353,
+      "poi_yesil_alan": 62.377913723879885,
+      "poi_gunluk_hizmet": 41.55927277738372,
+      "poi_sosyal_kulturel": 35.51354312499395
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 87.46001928656308
+  },
+  "Bahşayiş Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 21.694026464748376,
+      "poi_saglik": 98.90288828962123,
+      "poi_egitim": 61.00947880810943,
+      "yuksek_kapasite": 138.3160637397626,
+      "poi_otobus_duragi": 57.62950659848261,
+      "poi_yesil_alan": 30.761633697851725,
+      "poi_gunluk_hizmet": 115.42835487695045,
+      "poi_sosyal_kulturel": 92.81526329922718
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 98.90288828962123
+  },
+  "Nakkaş Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 66.9288428846534,
+      "poi_saglik": 88.97006762714805,
+      "poi_egitim": 40.527660454270304,
+      "yuksek_kapasite": 114.39443058730838,
+      "poi_otobus_duragi": 56.56167582829869,
+      "poi_yesil_alan": 84.08087741582628,
+      "poi_gunluk_hizmet": 171.17048329992957,
+      "poi_sosyal_kulturel": 154.92629670306627
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 88.97006762714805
+  },
+  "Ferhatpaşa Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 39.69542702929966,
+      "poi_saglik": 70.09751808556656,
+      "poi_egitim": 58.466408253534496,
+      "yuksek_kapasite": 80.01817900378839,
+      "poi_otobus_duragi": 32.90165196424181,
+      "poi_yesil_alan": 45.012959981813914,
+      "poi_gunluk_hizmet": 76.7426768425991,
+      "poi_sosyal_kulturel": 87.13240927472819
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 70.09751808556656
+  },
+  "Kaleiçi Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 40.65855662409605,
+      "poi_saglik": 47.891529678007366,
+      "poi_egitim": 34.99135705458417,
+      "yuksek_kapasite": 47.533755445984625,
+      "poi_otobus_duragi": 24.1881718922645,
+      "poi_yesil_alan": 45.05190913426235,
+      "poi_gunluk_hizmet": 51.863414901837224,
+      "poi_sosyal_kulturel": 87.99811968814531
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 3.2473124309420065,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.1948387458565204,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 47.891529678007366
+  },
+  "İzzettin Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 35.934065467479535,
+      "poi_saglik": 103.81129216931846,
+      "poi_egitim": 69.10285393309643,
+      "yuksek_kapasite": 55.264821316930046,
+      "poi_otobus_duragi": 28.16982947412587,
+      "poi_yesil_alan": 103.247260399802,
+      "poi_gunluk_hizmet": 113.75356196316697,
+      "poi_sosyal_kulturel": 106.49570541437858
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 103.81129216931846
+  },
+  "Çakıl Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 51.53189217103286,
+      "poi_saglik": 38.945331317033464,
+      "poi_egitim": 38.738446237970464,
+      "yuksek_kapasite": 113.73306997681065,
+      "poi_otobus_duragi": 55.11136789581709,
+      "poi_yesil_alan": 63.88565228678863,
+      "poi_gunluk_hizmet": 37.247543514789946,
+      "poi_sosyal_kulturel": 41.16892442635474
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 55.11136789581709
+  },
+  "Ovayenice Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 87.93306767382263,
+      "poi_saglik": 56.31457862737156,
+      "poi_egitim": 65.05671261103441,
+      "yuksek_kapasite": 141.5852896793974,
+      "poi_otobus_duragi": 60.27868457327971,
+      "poi_yesil_alan": 90.80145603070186,
+      "poi_gunluk_hizmet": 86.91428538684903,
+      "poi_sosyal_kulturel": 39.41826920418587
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 87.93306767382263
+  },
+  "Elbasan Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 104.68246395194417,
+      "poi_saglik": 85.69995653647085,
+      "poi_egitim": 69.91903858365175,
+      "yuksek_kapasite": 109.15106757600681,
+      "poi_otobus_duragi": 67.32628964752777,
+      "poi_yesil_alan": 107.5431133696216,
+      "poi_gunluk_hizmet": 113.23026324403433,
+      "poi_sosyal_kulturel": 82.95209156532461
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 104.68246395194417
+  },
+  "İnceğiz Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 79.41496964732087,
+      "poi_saglik": 96.9322342060043,
+      "poi_egitim": 39.081971133044156,
+      "yuksek_kapasite": 56.73683853507127,
+      "poi_otobus_duragi": 23.572237467253924,
+      "poi_yesil_alan": 103.68321590240154,
+      "poi_gunluk_hizmet": 98.06024028242369,
+      "poi_sosyal_kulturel": 90.21713901240797
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 5.711050130984308,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.34266300785905845,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 96.9322342060043
+  },
+  "Gökçeali Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 70.74377797866512,
+      "poi_saglik": 100.9876167528924,
+      "poi_egitim": 21.897868074946807,
+      "yuksek_kapasite": 58.68269839215934,
+      "poi_otobus_duragi": 19.65785431481347,
+      "poi_yesil_alan": 87.77604470414845,
+      "poi_gunluk_hizmet": 101.1868688786728,
+      "poi_sosyal_kulturel": 33.18254230496418
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 21.368582740746124,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 1.2821149644447674,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 100.9876167528924
+  },
+  "Kabakça Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 52.40235803718398,
+      "poi_saglik": 51.48436711695408,
+      "poi_egitim": 49.875718796691025,
+      "yuksek_kapasite": 42.927347708194624,
+      "poi_otobus_duragi": 20.00934736224467,
+      "poi_yesil_alan": 168.8203966016903,
+      "poi_gunluk_hizmet": 52.71117673113602,
+      "poi_sosyal_kulturel": 102.4647829433326
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 19.96261055102131,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 1.1977566330612786,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 52.40235803718398
+  },
+  "Akalan Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 55.10089522066711,
+      "poi_saglik": 112.79827895165343,
+      "poi_egitim": 83.94748391383874,
+      "yuksek_kapasite": 97.52382787815115,
+      "poi_otobus_duragi": 32.764983134545616,
+      "poi_yesil_alan": 161.4673853820552,
+      "poi_gunluk_hizmet": 114.4506848436492,
+      "poi_sosyal_kulturel": 110.67105501514631
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 112.79827895165343
+  },
+  "Subaşı Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 56.75311680631133,
+      "poi_saglik": 159.27393658435315,
+      "poi_egitim": 64.2445269647099,
+      "yuksek_kapasite": 124.6460072168421,
+      "poi_otobus_duragi": 27.67577999066417,
+      "poi_yesil_alan": 166.82773041465296,
+      "poi_gunluk_hizmet": 160.4327822092605,
+      "poi_sosyal_kulturel": 75.34897200941354
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 159.27393658435315
+  },
+  "Oklalı Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 30.283106751668196,
+      "poi_saglik": 161.91649125682918,
+      "poi_egitim": 47.12379118457647,
+      "yuksek_kapasite": 111.76058434734792,
+      "poi_otobus_duragi": 19.78280728819498,
+      "poi_yesil_alan": 148.70491920808524,
+      "poi_gunluk_hizmet": 162.11574338260957,
+      "poi_sosyal_kulturel": 50.86501835365323
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 20.868770847220077,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 1.2521262508332045,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 161.91649125682918
+  },
+  "Kestanelik Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 27.865515416163074,
+      "poi_saglik": 174.50881782539298,
+      "poi_egitim": 70.16775393000385,
+      "yuksek_kapasite": 122.34869808320197,
+      "poi_otobus_duragi": 19.084038369185294,
+      "poi_yesil_alan": 168.73087705516852,
+      "poi_gunluk_hizmet": 181.15169812477484,
+      "poi_sosyal_kulturel": 74.3216419033647
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 23.663846523258826,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 1.4198307913955295,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 174.50881782539298
+  },
+  "Örcünlü Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 36.97880749545852,
+      "poi_saglik": 147.0554151610237,
+      "poi_egitim": 80.42559783405638,
+      "yuksek_kapasite": 170.9798437503201,
+      "poi_otobus_duragi": 34.68544881566406,
+      "poi_yesil_alan": 135.24349890347568,
+      "poi_gunluk_hizmet": 233.75030423059607,
+      "poi_sosyal_kulturel": 200.99388284135253
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 147.0554151610237
+  },
+  "Kızılcaali Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 65.94961903380656,
+      "poi_saglik": 143.15793006861844,
+      "poi_egitim": 121.28853688255049,
+      "yuksek_kapasite": 216.49387259960858,
+      "poi_otobus_duragi": 58.726700981956114,
+      "poi_yesil_alan": 137.22413926194426,
+      "poi_gunluk_hizmet": 278.4422066056446,
+      "poi_sosyal_kulturel": 200.98771538636046
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 143.15793006861844
+  },
+  "Çanakça Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 40.96009104724011,
+      "poi_saglik": 208.95198421017793,
+      "poi_egitim": 93.83995249276744,
+      "yuksek_kapasite": 167.86456431079142,
+      "poi_otobus_duragi": 25.03298325900521,
+      "poi_yesil_alan": 205.92371387669994,
+      "poi_gunluk_hizmet": 226.7847760879292,
+      "poi_sosyal_kulturel": 98.24143694869876
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 208.95198421017793
+  },
+  "İhsaniye Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 68.92409755290836,
+      "poi_saglik": 72.87248572893573,
+      "poi_egitim": 73.68684681636073,
+      "yuksek_kapasite": 121.62700478800842,
+      "poi_otobus_duragi": 55.16464677360333,
+      "poi_yesil_alan": 218.13030322341663,
+      "poi_gunluk_hizmet": 71.67630732399508,
+      "poi_sosyal_kulturel": 114.97529025304472
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 73.68684681636073
+  },
+  "Dağyenice Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 26.546669534700698,
+      "poi_saglik": 205.3874299072194,
+      "poi_egitim": 123.98424537436689,
+      "yuksek_kapasite": 189.8731519996844,
+      "poi_otobus_duragi": 16.21528773185742,
+      "poi_yesil_alan": 228.26979456544186,
+      "poi_gunluk_hizmet": 214.1812061563672,
+      "poi_sosyal_kulturel": 128.38572983029823
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 35.13884907257032,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 2.1083309443542193,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 205.3874299072194
+  },
+  "Yazlık Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 71.32685242255027,
+      "poi_saglik": 203.61103300312863,
+      "poi_egitim": 156.1286501553352,
+      "yuksek_kapasite": 230.89494422499692,
+      "poi_otobus_duragi": 26.8977916446835,
+      "poi_yesil_alan": 202.7503168717478,
+      "poi_gunluk_hizmet": 267.44151091715116,
+      "poi_sosyal_kulturel": 160.53013461126653
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 203.61103300312863
+  },
+  "Kalfa Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 35.66061980056788,
+      "poi_saglik": 145.93807322124078,
+      "poi_egitim": 130.8517423676441,
+      "yuksek_kapasite": 170.24299848156298,
+      "poi_otobus_duragi": 28.083008506987746,
+      "poi_yesil_alan": 228.0251654257484,
+      "poi_gunluk_hizmet": 145.77089562132414,
+      "poi_sosyal_kulturel": 160.3682940090556
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 145.93807322124078
+  },
+  "Örencik Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 32.586454033204305,
+      "poi_saglik": 191.78676103961683,
+      "poi_egitim": 226.42687260785397,
+      "yuksek_kapasite": 275.4533182277813,
+      "poi_otobus_duragi": 25.9824528048325,
+      "poi_yesil_alan": 321.45242784128607,
+      "poi_gunluk_hizmet": 261.1699595728818,
+      "poi_sosyal_kulturel": 178.85148400624212
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 226.42687260785397
+  },
+  "Celepköy Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 78.86714613300741,
+      "poi_saglik": 173.46682893719515,
+      "poi_egitim": 272.21721876517444,
+      "yuksek_kapasite": 321.24366438510174,
+      "poi_otobus_duragi": 35.3803162652762,
+      "poi_yesil_alan": 365.860929271638,
+      "poi_gunluk_hizmet": 304.0120407073395,
+      "poi_sosyal_kulturel": 160.53155190382043
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 272.21721876517444
+  },
+  "Başak Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 56.24761829746006,
+      "poi_saglik": 152.4344789390608,
+      "poi_egitim": 208.76321979813517,
+      "yuksek_kapasite": 253.08063338731782,
+      "poi_otobus_duragi": 30.39316885426784,
+      "poi_yesil_alan": 304.75026755650293,
+      "poi_gunluk_hizmet": 226.22499145912306,
+      "poi_sosyal_kulturel": 137.2252631637276
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 208.76321979813517
+  },
+  "Gümüşpınar Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 107.4389180683133,
+      "poi_saglik": 146.01343159293808,
+      "poi_egitim": 146.9898854440418,
+      "yuksek_kapasite": 193.89963302995704,
+      "poi_otobus_duragi": 38.7713174226762,
+      "poi_yesil_alan": 177.38787860674802,
+      "poi_gunluk_hizmet": 146.80220125160022,
+      "poi_sosyal_kulturel": 42.793900827240115
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 146.9898854440418
+  },
+  "Hisarbeyli Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 73.76291537743252,
+      "poi_saglik": 132.77686687889064,
+      "poi_egitim": 263.74931855903486,
+      "yuksek_kapasite": 313.10982711965613,
+      "poi_otobus_duragi": 18.51009870357987,
+      "poi_yesil_alan": 343.77819283030766,
+      "poi_gunluk_hizmet": 278.96834425192253,
+      "poi_sosyal_kulturel": 119.84158984551595
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 25.959605185680513,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 1.5575763111408307,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 263.74931855903486
+  },
+  "Belgrat Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 64.0189377380442,
+      "poi_saglik": 71.9531330691199,
+      "poi_egitim": 195.80367680737345,
+      "yuksek_kapasite": 289.1423545220303,
+      "poi_otobus_duragi": 42.51994798033446,
+      "poi_yesil_alan": 240.83466104212332,
+      "poi_gunluk_hizmet": 194.25007458548816,
+      "poi_sosyal_kulturel": 121.30081552793456
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 195.80367680737345
+  },
+  "Çiftlikköy": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 83.86007338052455,
+      "poi_saglik": 110.06481283038876,
+      "poi_egitim": 189.66919099864222,
+      "yuksek_kapasite": 245.18284288402344,
+      "poi_otobus_duragi": 18.429581201108245,
+      "poi_yesil_alan": 295.20905050796165,
+      "poi_gunluk_hizmet": 189.3232989692186,
+      "poi_sosyal_kulturel": 152.8999180566767
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 26.281675195567022,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 1.5769005117340213,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 189.66919099864222
+  },
+  "Ormanlı Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 75.95893351473909,
+      "poi_saglik": 75.80715664571574,
+      "poi_egitim": 228.39235122749557,
+      "yuksek_kapasite": 355.3859436308289,
+      "poi_otobus_duragi": 32.10528641832492,
+      "poi_yesil_alan": 294.63227168741724,
+      "poi_gunluk_hizmet": 227.2590202544819,
+      "poi_sosyal_kulturel": 89.77240105311411
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 228.39235122749557
+  },
+  "Karamandere Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 42.96321083252802,
+      "poi_saglik": 129.2125537871286,
+      "poi_egitim": 177.4131317032919,
+      "yuksek_kapasite": 250.4543825078728,
+      "poi_otobus_duragi": 43.18432293085321,
+      "poi_yesil_alan": 132.07213798853275,
+      "poi_gunluk_hizmet": 182.03395359999053,
+      "poi_sosyal_kulturel": 43.00768855421857
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 177.4131317032919
+  },
+  "Aydınlar Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 46.04597715430772,
+      "poi_saglik": 110.84159179069668,
+      "poi_egitim": 94.08402914160811,
+      "yuksek_kapasite": 199.5604414184903,
+      "poi_otobus_duragi": 38.08848977112881,
+      "poi_yesil_alan": 47.550935030491246,
+      "poi_gunluk_hizmet": 112.60918121624937,
+      "poi_sosyal_kulturel": 44.065920867084856
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 110.84159179069668
+  },
+  "Yaylacık Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 54.39681629097279,
+      "poi_saglik": 131.16041849274438,
+      "poi_egitim": 83.71662832002487,
+      "yuksek_kapasite": 173.8045499289199,
+      "poi_otobus_duragi": 24.725068836226928,
+      "poi_yesil_alan": 54.40982294185315,
+      "poi_gunluk_hizmet": 132.92800791829708,
+      "poi_sosyal_kulturel": 26.289978316401534
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 1.0997246550922934,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0659834793055376,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 131.16041849274438
+  },
+  "Karacaköy Merkez Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 56.586733852649715,
+      "poi_saglik": 62.70681137426318,
+      "poi_egitim": 145.22507127069343,
+      "yuksek_kapasite": 358.73158089232584,
+      "poi_otobus_duragi": 49.332401395457836,
+      "poi_yesil_alan": 229.29358214598352,
+      "poi_gunluk_hizmet": 144.09174029767982,
+      "poi_sosyal_kulturel": 94.13026832743677
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 145.22507127069343
+  },
+  "Hallaçlı Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 44.006947853067516,
+      "poi_saglik": 134.5512639734377,
+      "poi_egitim": 86.0497897485188,
+      "yuksek_kapasite": 134.71938976359695,
+      "poi_otobus_duragi": 38.93638850630096,
+      "poi_yesil_alan": 45.56669873896748,
+      "poi_gunluk_hizmet": 156.25354079231664,
+      "poi_sosyal_kulturel": 44.47866484960918
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 134.5512639734377
+  },
+  "Fatih Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 110.75967080865762,
+      "poi_saglik": 170.8941121462547,
+      "poi_egitim": 160.5210066758454,
+      "yuksek_kapasite": 398.84018713259263,
+      "poi_otobus_duragi": 157.07472879751273,
+      "poi_yesil_alan": 228.86841470764642,
+      "poi_gunluk_hizmet": 160.6819390035139,
+      "poi_sosyal_kulturel": 156.99162026014292
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 170.8941121462547
+  },
+  "Yalıköy Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 108.21764606863208,
+      "poi_saglik": 149.54098490037705,
+      "poi_egitim": 88.96544858520045,
+      "yuksek_kapasite": 416.82024077729614,
+      "poi_otobus_duragi": 82.05143967476168,
+      "poi_yesil_alan": 237.55308961152338,
+      "poi_gunluk_hizmet": 88.5379826217014,
+      "poi_sosyal_kulturel": 87.93733330762142
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 149.54098490037705
+  },
+  "Atatürk Mahallesi": {
+    "ilce_adi": "Çatalca",
+    "avg_times": {
+      "poi_gida": 71.60789395270541,
+      "poi_saglik": 80.46016777992737,
+      "poi_egitim": 74.49759737939874,
+      "yuksek_kapasite": 227.092045473814,
+      "poi_otobus_duragi": 68.97247294732472,
+      "poi_yesil_alan": 110.46195062948361,
+      "poi_gunluk_hizmet": 84.82315208942205,
+      "poi_sosyal_kulturel": 71.07065657389595
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 80.46016777992737
+  }
+}

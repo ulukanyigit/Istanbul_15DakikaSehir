@@ -1,0 +1,569 @@
+{
+  "Taşdelen Mahallesi": {
+    "ilce_adi": "Çekmeköy",
+    "avg_times": {
+      "poi_gida": 25.81893097921134,
+      "poi_saglik": 23.506116681625663,
+      "poi_egitim": 18.2496620015981,
+      "yuksek_kapasite": 62.423386157774125,
+      "poi_otobus_duragi": 14.565489060127009,
+      "poi_yesil_alan": 15.414037743065563,
+      "poi_gunluk_hizmet": 22.310452258290162,
+      "poi_sosyal_kulturel": 25.05279715586845
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 8.751689992009503,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 41.73804375949196,
+      "poi_yesil_alan": 38.34384902773774,
+      "poi_gunluk_hizmet": 10.758190966839354,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 9.164612246478628,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 25.81893097921134
+  },
+  "Mehmet Akif Mahallesi": {
+    "ilce_adi": "Çekmeköy",
+    "avg_times": {
+      "poi_gida": 3.0701413395981074,
+      "poi_saglik": 4.472936399528381,
+      "poi_egitim": 4.779863302938988,
+      "yuksek_kapasite": 9.86932271809636,
+      "poi_otobus_duragi": 2.3460179389719222,
+      "poi_yesil_alan": 3.562039978087228,
+      "poi_gunluk_hizmet": 5.376617743741976,
+      "poi_sosyal_kulturel": 5.444598785497311
+    },
+    "scores": {
+      "poi_gida": 84.64929330200947,
+      "poi_saglik": 77.6353180023581,
+      "poi_egitim": 76.10068348530505,
+      "yuksek_kapasite": 34.204515212690936,
+      "poi_otobus_duragi": 90.61592824411231,
+      "poi_yesil_alan": 85.75184008765109,
+      "poi_gunluk_hizmet": 78.49352902503209,
+      "poi_sosyal_kulturel": 78.22160485801075
+    },
+    "composite": 74.13096011003374,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.779863302938988
+  },
+  "Çamlık Mahallesi": {
+    "ilce_adi": "Çekmeköy",
+    "avg_times": {
+      "poi_gida": 3.395760797741485,
+      "poi_saglik": 3.7535056180052244,
+      "poi_egitim": 6.015408906391067,
+      "yuksek_kapasite": 10.36500326391692,
+      "poi_otobus_duragi": 3.2783734810237193,
+      "poi_yesil_alan": 5.291791999603588,
+      "poi_gunluk_hizmet": 5.765034473510592,
+      "poi_sosyal_kulturel": 2.9573316295735013
+    },
+    "scores": {
+      "poi_gida": 83.02119601129257,
+      "poi_saglik": 81.23247190997388,
+      "poi_egitim": 69.92295546804466,
+      "yuksek_kapasite": 30.89997824055387,
+      "poi_otobus_duragi": 86.88650607590512,
+      "poi_yesil_alan": 78.83283200158566,
+      "poi_gunluk_hizmet": 76.93986210595763,
+      "poi_sosyal_kulturel": 88.17067348170599
+    },
+    "composite": 73.17957362061989,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.015408906391067
+  },
+  "Hamidiye Mahallesi": {
+    "ilce_adi": "Çekmeköy",
+    "avg_times": {
+      "poi_gida": 4.136803517435534,
+      "poi_saglik": 5.9922875264001245,
+      "poi_egitim": 3.8280714019437396,
+      "yuksek_kapasite": 20.920576126472472,
+      "poi_otobus_duragi": 3.3372511103134426,
+      "poi_yesil_alan": 3.0875116281752275,
+      "poi_gunluk_hizmet": 6.299076727480665,
+      "poi_sosyal_kulturel": 6.442287046922477
+    },
+    "scores": {
+      "poi_gida": 79.31598241282232,
+      "poi_saglik": 70.03856236799938,
+      "poi_egitim": 80.8596429902813,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 86.65099555874622,
+      "poi_yesil_alan": 87.64995348729909,
+      "poi_gunluk_hizmet": 74.80369309007735,
+      "poi_sosyal_kulturel": 74.23085181231009
+    },
+    "composite": 66.63701220813921,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.9922875264001245
+  },
+  "Mimar Sinan Mahallesi": {
+    "ilce_adi": "Çekmeköy",
+    "avg_times": {
+      "poi_gida": 5.861221723323282,
+      "poi_saglik": 5.817478650828977,
+      "poi_egitim": 6.930974152992104,
+      "yuksek_kapasite": 28.75038946059839,
+      "poi_otobus_duragi": 5.496900408001098,
+      "poi_yesil_alan": 4.4967781738057795,
+      "poi_gunluk_hizmet": 5.7506746934996915,
+      "poi_sosyal_kulturel": 7.297340626095371
+    },
+    "scores": {
+      "poi_gida": 70.69389138338359,
+      "poi_saglik": 70.91260674585511,
+      "poi_egitim": 65.34512923503948,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 78.0123983679956,
+      "poi_yesil_alan": 82.01288730477688,
+      "poi_gunluk_hizmet": 76.99730122600124,
+      "poi_sosyal_kulturel": 70.81063749561851
+    },
+    "composite": 61.67359727629311,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.930974152992104
+  },
+  "Merkez Mahallesi": {
+    "ilce_adi": "Çekmeköy",
+    "avg_times": {
+      "poi_gida": 13.569044966035953,
+      "poi_saglik": 22.883840129030222,
+      "poi_egitim": 13.107518257181011,
+      "yuksek_kapasite": 45.875737041706934,
+      "poi_otobus_duragi": 9.643965056867131,
+      "poi_yesil_alan": 14.746254691672833,
+      "poi_gunluk_hizmet": 21.18010698946718,
+      "poi_sosyal_kulturel": 20.79699525241148
+    },
+    "scores": {
+      "poi_gida": 32.15477516982024,
+      "poi_saglik": 0.0,
+      "poi_egitim": 34.46240871409494,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 61.424139772531476,
+      "poi_yesil_alan": 41.01498123330867,
+      "poi_gunluk_hizmet": 15.279572042131273,
+      "poi_sosyal_kulturel": 16.812018990354073
+    },
+    "composite": 22.066789491031052,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 22.883840129030222
+  },
+  "Kirazlıdere Mahallesi": {
+    "ilce_adi": "Çekmeköy",
+    "avg_times": {
+      "poi_gida": 4.651632035433483,
+      "poi_saglik": 11.48627625480853,
+      "poi_egitim": 5.639419636764737,
+      "yuksek_kapasite": 13.886952696772898,
+      "poi_otobus_duragi": 2.296507874132673,
+      "poi_yesil_alan": 5.5868999945696505,
+      "poi_gunluk_hizmet": 6.849662779947035,
+      "poi_sosyal_kulturel": 7.563981449293628
+    },
+    "scores": {
+      "poi_gida": 76.74183982283257,
+      "poi_saglik": 42.56861872595735,
+      "poi_egitim": 71.80290181617632,
+      "yuksek_kapasite": 7.420315354847351,
+      "poi_otobus_duragi": 90.81396850346931,
+      "poi_yesil_alan": 77.6524000217214,
+      "poi_gunluk_hizmet": 72.60134888021186,
+      "poi_sosyal_kulturel": 69.74407420282549
+    },
+    "composite": 59.466313539493804,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 11.48627625480853
+  },
+  "Aydınlar Mahallesi": {
+    "ilce_adi": "Çekmeköy",
+    "avg_times": {
+      "poi_gida": 7.499059794198051,
+      "poi_saglik": 12.770928901137097,
+      "poi_egitim": 6.174214340745887,
+      "yuksek_kapasite": 24.15421416810109,
+      "poi_otobus_duragi": 2.4192894330900887,
+      "poi_yesil_alan": 6.027200218513713,
+      "poi_gunluk_hizmet": 10.406834477107141,
+      "poi_sosyal_kulturel": 11.221082896712922
+    },
+    "scores": {
+      "poi_gida": 62.504701029009745,
+      "poi_saglik": 36.145355494314515,
+      "poi_egitim": 69.12892829627056,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 90.32284226763964,
+      "poi_yesil_alan": 75.89119912594515,
+      "poi_gunluk_hizmet": 58.372662091571435,
+      "poi_sosyal_kulturel": 55.11566841314831
+    },
+    "composite": 51.56151058930116,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 12.770928901137097
+  },
+  "Soğukpınar Mahallesi": {
+    "ilce_adi": "Çekmeköy",
+    "avg_times": {
+      "poi_gida": 5.806474426270009,
+      "poi_saglik": 8.498350366616421,
+      "poi_egitim": 6.59195468214646,
+      "yuksek_kapasite": 35.50916883544534,
+      "poi_otobus_duragi": 1.948561280661313,
+      "poi_yesil_alan": 7.084269247720793,
+      "poi_gunluk_hizmet": 14.442504023516154,
+      "poi_sosyal_kulturel": 14.897814824242074
+    },
+    "scores": {
+      "poi_gida": 70.96762786864996,
+      "poi_saglik": 57.508248166917895,
+      "poi_egitim": 67.0402265892677,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 92.20575487735475,
+      "poi_yesil_alan": 71.66292300911682,
+      "poi_gunluk_hizmet": 42.229983905935384,
+      "poi_sosyal_kulturel": 40.40874070303171
+    },
+    "composite": 53.64996050649406,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.498350366616421
+  },
+  "Cumhuriyet Mahallesi": {
+    "ilce_adi": "Çekmeköy",
+    "avg_times": {
+      "poi_gida": 3.9690102423468203,
+      "poi_saglik": 8.919261314313143,
+      "poi_egitim": 4.617608797032482,
+      "yuksek_kapasite": 25.903385139795972,
+      "poi_otobus_duragi": 3.702485881459085,
+      "poi_yesil_alan": 3.2856393711760905,
+      "poi_gunluk_hizmet": 6.247307427667952,
+      "poi_sosyal_kulturel": 11.657707860326298
+    },
+    "scores": {
+      "poi_gida": 80.1549487882659,
+      "poi_saglik": 55.40369342843429,
+      "poi_egitim": 76.91195601483759,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 85.19005647416365,
+      "poi_yesil_alan": 86.85744251529563,
+      "poi_gunluk_hizmet": 75.01077028932819,
+      "poi_sosyal_kulturel": 53.3691685586948
+    },
+    "composite": 60.95681953788296,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.919261314313143
+  },
+  "Güngören Mahallesi": {
+    "ilce_adi": "Çekmeköy",
+    "avg_times": {
+      "poi_gida": 16.723348401103365,
+      "poi_saglik": 13.18672451279977,
+      "poi_egitim": 14.471179788969158,
+      "yuksek_kapasite": 34.40936402163292,
+      "poi_otobus_duragi": 6.829925371860856,
+      "poi_yesil_alan": 9.435827551944481,
+      "poi_gunluk_hizmet": 13.37646369454451,
+      "poi_sosyal_kulturel": 15.714902775928294
+    },
+    "scores": {
+      "poi_gida": 16.38325799448317,
+      "poi_saglik": 34.06637743600115,
+      "poi_egitim": 27.644101055154213,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 72.68029851255658,
+      "poi_yesil_alan": 62.256689792222076,
+      "poi_gunluk_hizmet": 46.49414522182196,
+      "poi_sosyal_kulturel": 37.14038889628682
+    },
+    "composite": 31.910409027045006,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 16.723348401103365
+  },
+  "Sultançiftliği Mahallesi": {
+    "ilce_adi": "Çekmeköy",
+    "avg_times": {
+      "poi_gida": 30.708978481215535,
+      "poi_saglik": 30.93965734388655,
+      "poi_egitim": 22.170215280529575,
+      "yuksek_kapasite": 60.463061765793405,
+      "poi_otobus_duragi": 16.122241710130524,
+      "poi_yesil_alan": 20.035140797574904,
+      "poi_gunluk_hizmet": 28.01498998927579,
+      "poi_sosyal_kulturel": 30.2635793760431
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 35.511033159477904,
+      "poi_yesil_alan": 19.85943680970038,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 4.712388774829724,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 30.93965734388655
+  },
+  "Ekşioğlu Mahallesi": {
+    "ilce_adi": "Çekmeköy",
+    "avg_times": {
+      "poi_gida": 12.344082846389163,
+      "poi_saglik": 12.042622424440008,
+      "poi_egitim": 10.647092603130337,
+      "yuksek_kapasite": 58.872613992915944,
+      "poi_otobus_duragi": 3.34150314546294,
+      "poi_yesil_alan": 9.689487514481886,
+      "poi_gunluk_hizmet": 15.22878379271838,
+      "poi_sosyal_kulturel": 18.06278769209937
+    },
+    "scores": {
+      "poi_gida": 38.27958576805418,
+      "poi_saglik": 39.786887877799956,
+      "poi_egitim": 46.76453698434832,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 86.63398741814824,
+      "poi_yesil_alan": 61.242049942072455,
+      "poi_gunluk_hizmet": 39.084864829126474,
+      "poi_sosyal_kulturel": 27.748849231602524
+    },
+    "composite": 38.574965951025966,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 12.344082846389163
+  },
+  "Alemdağ Mahallesi": {
+    "ilce_adi": "Çekmeköy",
+    "avg_times": {
+      "poi_gida": 32.962645088018306,
+      "poi_saglik": 38.78974252680842,
+      "poi_egitim": 36.17806420646679,
+      "yuksek_kapasite": 101.86076729146924,
+      "poi_otobus_duragi": 24.485042272423744,
+      "poi_yesil_alan": 25.774550986030125,
+      "poi_gunluk_hizmet": 40.26692896954483,
+      "poi_sosyal_kulturel": 38.09665248016756
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 2.059830910305027,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.12358985461830163,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 38.78974252680842
+  },
+  "Çatalmeşe Mahallesi": {
+    "ilce_adi": "Çekmeköy",
+    "avg_times": {
+      "poi_gida": 15.716413408296491,
+      "poi_saglik": 21.366631759604402,
+      "poi_egitim": 21.180534975096506,
+      "yuksek_kapasite": 95.2075481933437,
+      "poi_otobus_duragi": 12.997645714633203,
+      "poi_yesil_alan": 17.11616092745019,
+      "poi_gunluk_hizmet": 26.922055363153277,
+      "poi_sosyal_kulturel": 24.73793449583212
+    },
+    "scores": {
+      "poi_gida": 21.41793295851755,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 48.00941714146719,
+      "poi_yesil_alan": 31.535356290199246,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 1.0482620166715195
+    },
+    "composite": 10.961180720747675,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 21.366631759604402
+  },
+  "Reşadiye Mahallesi": {
+    "ilce_adi": "Çekmeköy",
+    "avg_times": {
+      "poi_gida": 47.35880126612897,
+      "poi_saglik": 55.97840950801035,
+      "poi_egitim": 53.925939859605236,
+      "yuksek_kapasite": 125.80777869460296,
+      "poi_otobus_duragi": 19.709129749024083,
+      "poi_yesil_alan": 31.87831653514287,
+      "poi_gunluk_hizmet": 59.88396270471047,
+      "poi_sosyal_kulturel": 52.103109477143065
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 21.163481003903673,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 1.2698088602342203,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 55.97840950801035
+  },
+  "Nişantepe Mahallesi": {
+    "ilce_adi": "Çekmeköy",
+    "avg_times": {
+      "poi_gida": 21.213185118425496,
+      "poi_saglik": 25.30437305113289,
+      "poi_egitim": 22.552791508009918,
+      "yuksek_kapasite": 112.18366139681527,
+      "poi_otobus_duragi": 16.800189393753094,
+      "poi_yesil_alan": 18.97954159353069,
+      "poi_gunluk_hizmet": 43.58497863237906,
+      "poi_sosyal_kulturel": 25.972798385699715
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 32.79924242498763,
+      "poi_yesil_alan": 24.081833625877238,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 5.098592916863299,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 25.30437305113289
+  },
+  "Hüseyinli Mahallesi": {
+    "ilce_adi": "Çekmeköy",
+    "avg_times": {
+      "poi_gida": 72.42195840184145,
+      "poi_saglik": 65.7140425324578,
+      "poi_egitim": 41.87112927333917,
+      "yuksek_kapasite": 207.17261671957266,
+      "poi_otobus_duragi": 24.836120812592114,
+      "poi_yesil_alan": 34.079436338839685,
+      "poi_gunluk_hizmet": 140.82452640889207,
+      "poi_sosyal_kulturel": 53.63736961261858
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.6555167496315462,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.03933100497789277,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 72.42195840184145
+  },
+  "Sırapınar Mahallesi": {
+    "ilce_adi": "Çekmeköy",
+    "avg_times": {
+      "poi_gida": 35.85450169490383,
+      "poi_saglik": 24.263073688680418,
+      "poi_egitim": 57.357714128551585,
+      "yuksek_kapasite": 243.69758019933008,
+      "poi_otobus_duragi": 22.185398034168355,
+      "poi_yesil_alan": 49.536750432596335,
+      "poi_gunluk_hizmet": 177.34948988864957,
+      "poi_sosyal_kulturel": 31.859328933107946
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 11.25840786332658,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.6755044717995948,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 57.357714128551585
+  },
+  "Koçullu Mahallesi": {
+    "ilce_adi": "Çekmeköy",
+    "avg_times": {
+      "poi_gida": 161.3957898000417,
+      "poi_saglik": 46.01578345083432,
+      "poi_egitim": 30.945769702136637,
+      "yuksek_kapasite": 259.23359040011985,
+      "poi_otobus_duragi": 43.49327895554164,
+      "poi_yesil_alan": 125.19492430651586,
+      "poi_gunluk_hizmet": 190.6349076356836,
+      "poi_sosyal_kulturel": 171.89162027150033
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 161.3957898000417
+  },
+  "Ömerli Mahallesi": {
+    "ilce_adi": "Çekmeköy",
+    "avg_times": {
+      "poi_gida": 78.81190896630687,
+      "poi_saglik": 59.68615578189766,
+      "poi_egitim": 66.32054635424247,
+      "yuksek_kapasite": 218.44199560504265,
+      "poi_otobus_duragi": 39.92052552399434,
+      "poi_yesil_alan": 57.00325038448223,
+      "poi_gunluk_hizmet": 150.80785246364462,
+      "poi_sosyal_kulturel": 85.6952968539214
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 78.81190896630687
+  }
+}

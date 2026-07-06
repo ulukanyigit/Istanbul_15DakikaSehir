@@ -1,0 +1,80 @@
+{
+  "Burgazada Mahallesi": {
+    "ilce_adi": "Adalar",
+    "avg_times": {
+      "poi_gida": 10.108903080497408,
+      "poi_saglik": 10.202388220492152,
+      "poi_egitim": 9.010951773295682,
+      "poi_otobus_duragi": 3.7604484110239764,
+      "poi_yesil_alan": 12.566858943596175,
+      "poi_gunluk_hizmet": 9.718422415628579,
+      "poi_sosyal_kulturel": 8.16308895352776
+    },
+    "scores": {
+      "poi_gida": 49.455484597512964,
+      "poi_saglik": 48.98805889753925,
+      "poi_egitim": 54.94524113352159,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 84.9582063559041,
+      "poi_yesil_alan": 49.73256422561529,
+      "poi_gunluk_hizmet": 61.12631033748568,
+      "poi_sosyal_kulturel": 67.34764418588897
+    },
+    "composite": 47.563477726332394,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 10.202388220492152
+  },
+  "Heybeliada Mahallesi": {
+    "ilce_adi": "Adalar",
+    "avg_times": {
+      "poi_gida": 10.088166699942706,
+      "poi_saglik": 13.141695952917411,
+      "poi_egitim": 10.125037767434804,
+      "poi_otobus_duragi": 2.2642602392999893,
+      "poi_yesil_alan": 12.104412551286702,
+      "poi_gunluk_hizmet": 11.164929320167522,
+      "poi_sosyal_kulturel": 5.494647089651752
+    },
+    "scores": {
+      "poi_gida": 49.559166500286466,
+      "poi_saglik": 34.29152023541294,
+      "poi_egitim": 49.374811162825985,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 90.94295904280004,
+      "poi_yesil_alan": 51.58234979485319,
+      "poi_gunluk_hizmet": 55.34028271932991,
+      "poi_sosyal_kulturel": 78.02141164139299
+    },
+    "composite": 45.80371561242584,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 13.141695952917411
+  },
+  "Nizam Mahallesi": {
+    "ilce_adi": "Adalar",
+    "avg_times": {
+      "poi_gida": 12.260121249966238,
+      "poi_saglik": 22.955396290825455,
+      "poi_egitim": 14.047509949425365,
+      "poi_otobus_duragi": 3.8109296326007858,
+      "poi_yesil_alan": 14.108157957696326,
+      "poi_gunluk_hizmet": 25.75643774258385,
+      "poi_sosyal_kulturel": 9.024093894064443
+    },
+    "scores": {
+      "poi_gida": 38.69939375016881,
+      "poi_saglik": 0.0,
+      "poi_egitim": 29.762450252873172,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 84.75628146959686,
+      "poi_yesil_alan": 43.567368169214696,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 63.90362442374222
+    },
+    "composite": 29.252579088926687,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 22.955396290825455
+  }
+}

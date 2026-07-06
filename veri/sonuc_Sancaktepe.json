@@ -1,0 +1,515 @@
+{
+  "Paşaköy Mahallesi": {
+    "ilce_adi": "Sancaktepe",
+    "avg_times": {
+      "poi_gida": 74.23911310936727,
+      "poi_saglik": 80.97350642819856,
+      "poi_egitim": 58.508670952637225,
+      "yuksek_kapasite": 172.07691370944676,
+      "poi_otobus_duragi": 55.25141701468212,
+      "poi_yesil_alan": 43.46624623960184,
+      "poi_gunluk_hizmet": 103.47823094500932,
+      "poi_sosyal_kulturel": 84.73494358082591
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 80.97350642819856
+  },
+  "Fatih Mahallesi": {
+    "ilce_adi": "Sancaktepe",
+    "avg_times": {
+      "poi_gida": 16.347209700247696,
+      "poi_saglik": 13.256314636999912,
+      "poi_egitim": 6.976626286107934,
+      "yuksek_kapasite": 33.21060749951768,
+      "poi_otobus_duragi": 6.169151650010993,
+      "poi_yesil_alan": 6.300294803361823,
+      "poi_gunluk_hizmet": 36.47277320904978,
+      "poi_sosyal_kulturel": 11.390254667161171
+    },
+    "scores": {
+      "poi_gida": 18.26395149876152,
+      "poi_saglik": 33.718426815000434,
+      "poi_egitim": 65.11686856946032,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 75.32339339995603,
+      "poi_yesil_alan": 74.79882078655271,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 54.43898133135532
+    },
+    "composite": 38.597949076518844,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 16.347209700247696
+  },
+  "Akpınar Mahallesi": {
+    "ilce_adi": "Sancaktepe",
+    "avg_times": {
+      "poi_gida": 6.664535192871468,
+      "poi_saglik": 9.154245502892463,
+      "poi_egitim": 6.0656529780215935,
+      "yuksek_kapasite": 17.520071881309864,
+      "poi_otobus_duragi": 2.892653779608325,
+      "poi_yesil_alan": 4.803316115520077,
+      "poi_gunluk_hizmet": 26.1073060623636,
+      "poi_sosyal_kulturel": 10.90394042149817
+    },
+    "scores": {
+      "poi_gida": 66.67732403564266,
+      "poi_saglik": 54.22877248553768,
+      "poi_egitim": 69.67173510989203,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 88.42938488156669,
+      "poi_yesil_alan": 80.7867355379197,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 56.38423831400732
+    },
+    "composite": 53.39457024860287,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.154245502892463
+  },
+  "Emek Mahallesi": {
+    "ilce_adi": "Sancaktepe",
+    "avg_times": {
+      "poi_gida": 11.681412258886308,
+      "poi_saglik": 11.823145291226101,
+      "poi_egitim": 7.568111716689134,
+      "yuksek_kapasite": 21.238840232714274,
+      "poi_otobus_duragi": 4.860159521976703,
+      "poi_yesil_alan": 7.14199652293081,
+      "poi_gunluk_hizmet": 12.899202216563529,
+      "poi_sosyal_kulturel": 11.48206209888545
+    },
+    "scores": {
+      "poi_gida": 41.59293870556846,
+      "poi_saglik": 40.8842735438695,
+      "poi_egitim": 62.15944141655433,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 80.55936191209318,
+      "poi_yesil_alan": 71.43201390827676,
+      "poi_gunluk_hizmet": 48.403191133745885,
+      "poi_sosyal_kulturel": 54.07175160445821
+    },
+    "composite": 45.955118861074745,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 11.823145291226101
+  },
+  "Meclis Mahallesi": {
+    "ilce_adi": "Sancaktepe",
+    "avg_times": {
+      "poi_gida": 3.0220092699681245,
+      "poi_saglik": 5.761073095319117,
+      "poi_egitim": 4.997108464883566,
+      "yuksek_kapasite": 5.633737258315023,
+      "poi_otobus_duragi": 2.35031101644387,
+      "poi_yesil_alan": 3.1761129471647114,
+      "poi_gunluk_hizmet": 2.6336192065297364,
+      "poi_sosyal_kulturel": 3.0192652500998136
+    },
+    "scores": {
+      "poi_gida": 84.88995365015938,
+      "poi_saglik": 71.19463452340442,
+      "poi_egitim": 75.01445767558216,
+      "yuksek_kapasite": 62.44175161123317,
+      "poi_otobus_duragi": 90.59875593422451,
+      "poi_yesil_alan": 87.29554821134116,
+      "poi_gunluk_hizmet": 89.46552317388105,
+      "poi_sosyal_kulturel": 87.92293899960075
+    },
+    "composite": 79.0217435729261,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.761073095319117
+  },
+  "Veysel Karani Mahallesi": {
+    "ilce_adi": "Sancaktepe",
+    "avg_times": {
+      "poi_gida": 12.189446429826932,
+      "poi_saglik": 18.293098520435066,
+      "poi_egitim": 12.12998836437122,
+      "yuksek_kapasite": 18.290868249228776,
+      "poi_otobus_duragi": 9.5265317720121,
+      "poi_yesil_alan": 6.724899470580776,
+      "poi_gunluk_hizmet": 21.014506799122536,
+      "poi_sosyal_kulturel": 8.793767985839041
+    },
+    "scores": {
+      "poi_gida": 39.052767850865344,
+      "poi_saglik": 8.534507397824665,
+      "poi_egitim": 39.3500581781439,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 61.8938729119516,
+      "poi_yesil_alan": 73.1004021176769,
+      "poi_gunluk_hizmet": 15.941972803509852,
+      "poi_sosyal_kulturel": 64.82492805664384
+    },
+    "composite": 35.47399176491075,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 18.293098520435066
+  },
+  "Sarıgazi Mahallesi": {
+    "ilce_adi": "Sancaktepe",
+    "avg_times": {
+      "poi_gida": 5.379644745402337,
+      "poi_saglik": 3.8496753290393038,
+      "poi_egitim": 6.12601869292871,
+      "yuksek_kapasite": 9.716432314597053,
+      "poi_otobus_duragi": 3.2989486712343528,
+      "poi_yesil_alan": 5.633911003358423,
+      "poi_gunluk_hizmet": 6.313750120610128,
+      "poi_sosyal_kulturel": 7.61832418483708
+    },
+    "scores": {
+      "poi_gida": 73.10177627298832,
+      "poi_saglik": 80.75162335480348,
+      "poi_egitim": 69.36990653535645,
+      "yuksek_kapasite": 35.22378456935298,
+      "poi_otobus_duragi": 86.80420531506259,
+      "poi_yesil_alan": 77.46435598656632,
+      "poi_gunluk_hizmet": 74.74499951755948,
+      "poi_sosyal_kulturel": 69.52670326065167
+    },
+    "composite": 69.35434043231535,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.12601869292871
+  },
+  "İnönü Mahallesi": {
+    "ilce_adi": "Sancaktepe",
+    "avg_times": {
+      "poi_gida": 1.3902761892630802,
+      "poi_saglik": 3.3389965139200624,
+      "poi_egitim": 4.638118716534527,
+      "yuksek_kapasite": 7.033207666833104,
+      "poi_otobus_duragi": 2.3240059509636257,
+      "poi_yesil_alan": 3.2232230419166434,
+      "poi_gunluk_hizmet": 4.793783515908857,
+      "poi_sosyal_kulturel": 4.35936334439329
+    },
+    "scores": {
+      "poi_gida": 93.0486190536846,
+      "poi_saglik": 83.30501743039969,
+      "poi_egitim": 76.80940641732737,
+      "yuksek_kapasite": 53.111948887779306,
+      "poi_otobus_duragi": 90.7039761961455,
+      "poi_yesil_alan": 87.10710783233343,
+      "poi_gunluk_hizmet": 80.82486593636457,
+      "poi_sosyal_kulturel": 82.56254662242684
+    },
+    "composite": 80.41058121603615,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.638118716534527
+  },
+  "Kemal Türkler Mahallesi": {
+    "ilce_adi": "Sancaktepe",
+    "avg_times": {
+      "poi_gida": 1.0006036040983346,
+      "poi_saglik": 4.791234744289398,
+      "poi_egitim": 4.171325045136652,
+      "yuksek_kapasite": 8.611455369044643,
+      "poi_otobus_duragi": 4.107778720829536,
+      "poi_yesil_alan": 3.1340340006216993,
+      "poi_gunluk_hizmet": 6.623534566549433,
+      "poi_sosyal_kulturel": 6.461491371009548
+    },
+    "scores": {
+      "poi_gida": 94.99698197950832,
+      "poi_saglik": 76.04382627855301,
+      "poi_egitim": 79.14337477431674,
+      "yuksek_kapasite": 42.590297539702384,
+      "poi_otobus_duragi": 83.56888511668186,
+      "poi_yesil_alan": 87.4638639975132,
+      "poi_gunluk_hizmet": 73.50586173380226,
+      "poi_sosyal_kulturel": 74.15403451596181
+    },
+    "composite": 76.42274149335073,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.791234744289398
+  },
+  "Atatürk Mahallesi": {
+    "ilce_adi": "Sancaktepe",
+    "avg_times": {
+      "poi_gida": 4.0529892601715645,
+      "poi_saglik": 6.706692356592388,
+      "poi_egitim": 5.2989913328571205,
+      "yuksek_kapasite": 16.327713491668973,
+      "poi_otobus_duragi": 2.595162250732416,
+      "poi_yesil_alan": 3.8049097978432753,
+      "poi_gunluk_hizmet": 9.679023276783218,
+      "poi_sosyal_kulturel": 7.644886022124039
+    },
+    "scores": {
+      "poi_gida": 79.73505369914218,
+      "poi_saglik": 66.46653821703806,
+      "poi_egitim": 73.50504333571439,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 89.61935099707034,
+      "poi_yesil_alan": 84.7803608086269,
+      "poi_gunluk_hizmet": 61.28390689286714,
+      "poi_sosyal_kulturel": 69.42045591150384
+    },
+    "composite": 63.66520019752485,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.706692356592388
+  },
+  "Eyüp Sultan Mahallesi": {
+    "ilce_adi": "Sancaktepe",
+    "avg_times": {
+      "poi_gida": 14.951503441802531,
+      "poi_saglik": 12.718955934797881,
+      "poi_egitim": 11.951756837162232,
+      "yuksek_kapasite": 23.23715311930589,
+      "poi_otobus_duragi": 8.292988319521445,
+      "poi_yesil_alan": 13.659676784425164,
+      "poi_gunluk_hizmet": 22.62327291747966,
+      "poi_sosyal_kulturel": 21.97585132652735
+    },
+    "scores": {
+      "poi_gida": 25.242482790987342,
+      "poi_saglik": 36.40522032601059,
+      "poi_egitim": 40.241215814188834,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 66.82804672191422,
+      "poi_yesil_alan": 45.361292862299344,
+      "poi_gunluk_hizmet": 9.506908330081353,
+      "poi_sosyal_kulturel": 12.096594693890594
+    },
+    "composite": 28.161532272088884,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 14.951503441802531
+  },
+  "Osmangazi Mahallesi": {
+    "ilce_adi": "Sancaktepe",
+    "avg_times": {
+      "poi_gida": 9.488108235884065,
+      "poi_saglik": 6.401080697608205,
+      "poi_egitim": 5.8899890618914945,
+      "yuksek_kapasite": 18.914552982303906,
+      "poi_otobus_duragi": 3.0584755579552145,
+      "poi_yesil_alan": 3.792669900262576,
+      "poi_gunluk_hizmet": 14.332576619639271,
+      "poi_sosyal_kulturel": 13.833989293141457
+    },
+    "scores": {
+      "poi_gida": 52.55945882057967,
+      "poi_saglik": 67.99459651195897,
+      "poi_egitim": 70.55005469054252,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 87.76609776817914,
+      "poi_yesil_alan": 84.82932039894969,
+      "poi_gunluk_hizmet": 42.66969352144292,
+      "poi_sosyal_kulturel": 44.66404282743417
+    },
+    "composite": 54.65818440294594,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.488108235884065
+  },
+  "Yenidoğan Mahallesi": {
+    "ilce_adi": "Sancaktepe",
+    "avg_times": {
+      "poi_gida": 5.825286339969949,
+      "poi_saglik": 6.586714610613811,
+      "poi_egitim": 6.445303022228946,
+      "yuksek_kapasite": 30.376264602619717,
+      "poi_otobus_duragi": 2.7964128441806753,
+      "poi_yesil_alan": 2.261200128351926,
+      "poi_gunluk_hizmet": 21.975824129477434,
+      "poi_sosyal_kulturel": 20.664515177422036
+    },
+    "scores": {
+      "poi_gida": 70.87356830015025,
+      "poi_saglik": 67.06642694693095,
+      "poi_egitim": 67.77348488885528,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 88.8143486232773,
+      "poi_yesil_alan": 90.95519948659229,
+      "poi_gunluk_hizmet": 12.096703482090266,
+      "poi_sosyal_kulturel": 17.34193929031186
+    },
+    "composite": 53.47865691962138,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.586714610613811
+  },
+  "Yunus Emre Mahallesi": {
+    "ilce_adi": "Sancaktepe",
+    "avg_times": {
+      "poi_gida": 5.215462515269148,
+      "poi_saglik": 5.282781061295874,
+      "poi_egitim": 5.236408562487318,
+      "yuksek_kapasite": 44.54893748826216,
+      "poi_otobus_duragi": 2.500607938584447,
+      "poi_yesil_alan": 5.438346818931067,
+      "poi_gunluk_hizmet": 31.859896535711506,
+      "poi_sosyal_kulturel": 30.314766908997832
+    },
+    "scores": {
+      "poi_gida": 73.92268742365427,
+      "poi_saglik": 73.58609469352064,
+      "poi_egitim": 73.81795718756341,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 89.99756824566221,
+      "poi_yesil_alan": 78.24661272427574,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 51.7198289643703,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.282781061295874
+  },
+  "Hilal Mahallesi": {
+    "ilce_adi": "Sancaktepe",
+    "avg_times": {
+      "poi_gida": 18.93548362689919,
+      "poi_saglik": 21.34511081963776,
+      "poi_egitim": 9.120962115829453,
+      "yuksek_kapasite": 80.55012524652825,
+      "poi_otobus_duragi": 5.6903251535937205,
+      "poi_yesil_alan": 9.275605908163111,
+      "poi_gunluk_hizmet": 50.026159545424676,
+      "poi_sosyal_kulturel": 41.44902761795635
+    },
+    "scores": {
+      "poi_gida": 5.3225818655040396,
+      "poi_saglik": 0.0,
+      "poi_egitim": 54.39518942085273,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 77.23869938562513,
+      "poi_yesil_alan": 62.897576367347554,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 20.840446251394273,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 21.34511081963776
+  },
+  "Safa Mahallesi": {
+    "ilce_adi": "Sancaktepe",
+    "avg_times": {
+      "poi_gida": 5.673129461699709,
+      "poi_saglik": 6.215474135499183,
+      "poi_egitim": 5.164253023858568,
+      "yuksek_kapasite": 37.5498839437617,
+      "poi_otobus_duragi": 3.750471943144416,
+      "poi_yesil_alan": 4.584191855801278,
+      "poi_gunluk_hizmet": 33.851846418972215,
+      "poi_sosyal_kulturel": 29.554295840158424
+    },
+    "scores": {
+      "poi_gida": 71.63435269150146,
+      "poi_saglik": 68.92262932250408,
+      "poi_egitim": 74.17873488070717,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 84.99811222742234,
+      "poi_yesil_alan": 81.66323257679488,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 50.6595992656416,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.215474135499183
+  },
+  "Mevlana Mahallesi": {
+    "ilce_adi": "Sancaktepe",
+    "avg_times": {
+      "poi_gida": 10.12394317468974,
+      "poi_saglik": 13.960767059149353,
+      "poi_egitim": 7.603385916340844,
+      "yuksek_kapasite": 48.92820994002225,
+      "poi_otobus_duragi": 2.9734418099043993,
+      "poi_yesil_alan": 8.977698766757264,
+      "poi_gunluk_hizmet": 43.73281944224642,
+      "poi_sosyal_kulturel": 27.586950100183845
+    },
+    "scores": {
+      "poi_gida": 49.3802841265513,
+      "poi_saglik": 30.196164704253235,
+      "poi_egitim": 61.98307041829578,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 88.10623276038241,
+      "poi_yesil_alan": 64.08920493297094,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 35.99953055083243,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 13.960767059149353
+  },
+  "Abdurrahmangazi Mahallesi": {
+    "ilce_adi": "Sancaktepe",
+    "avg_times": {
+      "poi_gida": 7.464617026531321,
+      "poi_saglik": 7.6914615313379135,
+      "poi_egitim": 6.412047720324662,
+      "yuksek_kapasite": 15.653539133975,
+      "poi_otobus_duragi": 4.170939695423196,
+      "poi_yesil_alan": 5.426374958355062,
+      "poi_gunluk_hizmet": 13.773351813618751,
+      "poi_sosyal_kulturel": 11.488622696875346
+    },
+    "scores": {
+      "poi_gida": 62.67691486734339,
+      "poi_saglik": 61.542692343310435,
+      "poi_egitim": 67.93976139837669,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 83.31624121830721,
+      "poi_yesil_alan": 78.29450016657975,
+      "poi_gunluk_hizmet": 44.906592745524996,
+      "poi_sosyal_kulturel": 54.04550921249862
+    },
+    "composite": 55.09974851723654,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.6914615313379135
+  },
+  "Merve Mahallesi": {
+    "ilce_adi": "Sancaktepe",
+    "avg_times": {
+      "poi_gida": 7.582935659562246,
+      "poi_saglik": 6.510056334646391,
+      "poi_egitim": 6.293813983474107,
+      "yuksek_kapasite": 29.63998308253432,
+      "poi_otobus_duragi": 2.9078958582354586,
+      "poi_yesil_alan": 3.455009301049067,
+      "poi_gunluk_hizmet": 26.497145449302792,
+      "poi_sosyal_kulturel": 22.79367721101196
+    },
+    "scores": {
+      "poi_gida": 62.085321702188764,
+      "poi_saglik": 67.44971832676805,
+      "poi_egitim": 68.53093008262947,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 88.36841656705816,
+      "poi_yesil_alan": 86.17996279580373,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 8.825291155952153
+    },
+    "composite": 49.78986321214629,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.582935659562246
+  }
+}

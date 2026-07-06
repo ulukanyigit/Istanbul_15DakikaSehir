@@ -1,0 +1,236 @@
+{
+  "Adalar": {
+    "std": 10.1,
+    "grup": "İlçe İçi Tutarlı",
+    "ortalama": 40.9,
+    "mahalle_sayisi": 3
+  },
+  "Arnavutköy": {
+    "std": 21.5,
+    "grup": "Orta Kutuplaşmış",
+    "ortalama": 17.7,
+    "mahalle_sayisi": 39
+  },
+  "Ataşehir": {
+    "std": 10.3,
+    "grup": "İlçe İçi Tutarlı",
+    "ortalama": 66.2,
+    "mahalle_sayisi": 17
+  },
+  "Avcılar": {
+    "std": 25.7,
+    "grup": "İlçe İçi Kutuplaşmış",
+    "ortalama": 46.7,
+    "mahalle_sayisi": 10
+  },
+  "Bahçelievler": {
+    "std": 12.0,
+    "grup": "İlçe İçi Tutarlı",
+    "ortalama": 65.9,
+    "mahalle_sayisi": 11
+  },
+  "Bakırköy": {
+    "std": 20.6,
+    "grup": "Orta Kutuplaşmış",
+    "ortalama": 63.5,
+    "mahalle_sayisi": 15
+  },
+  "Bayrampaşa": {
+    "std": 8.8,
+    "grup": "İlçe İçi Tutarlı",
+    "ortalama": 74.3,
+    "mahalle_sayisi": 11
+  },
+  "Bağcılar": {
+    "std": 9.1,
+    "grup": "İlçe İçi Tutarlı",
+    "ortalama": 75.7,
+    "mahalle_sayisi": 22
+  },
+  "Başakşehir": {
+    "std": 15.7,
+    "grup": "Orta Kutuplaşmış",
+    "ortalama": 34.1,
+    "mahalle_sayisi": 11
+  },
+  "Beykoz": {
+    "std": 22.2,
+    "grup": "İlçe İçi Kutuplaşmış",
+    "ortalama": 19.6,
+    "mahalle_sayisi": 45
+  },
+  "Beylikdüzü": {
+    "std": 21.7,
+    "grup": "Orta Kutuplaşmış",
+    "ortalama": 43.2,
+    "mahalle_sayisi": 11
+  },
+  "Beyoğlu": {
+    "std": 11.1,
+    "grup": "İlçe İçi Tutarlı",
+    "ortalama": 77.1,
+    "mahalle_sayisi": 45
+  },
+  "Beşiktaş": {
+    "std": 9.5,
+    "grup": "İlçe İçi Tutarlı",
+    "ortalama": 64.1,
+    "mahalle_sayisi": 23
+  },
+  "Büyükçekmece": {
+    "std": 25.1,
+    "grup": "İlçe İçi Kutuplaşmış",
+    "ortalama": 24.8,
+    "mahalle_sayisi": 24
+  },
+  "Esenler": {
+    "std": 13.9,
+    "grup": "Orta Kutuplaşmış",
+    "ortalama": 68.3,
+    "mahalle_sayisi": 17
+  },
+  "Esenyurt": {
+    "std": 14.4,
+    "grup": "Orta Kutuplaşmış",
+    "ortalama": 54.2,
+    "mahalle_sayisi": 43
+  },
+  "Eyüpsultan": {
+    "std": 35.4,
+    "grup": "İlçe İçi Kutuplaşmış",
+    "ortalama": 45.9,
+    "mahalle_sayisi": 29
+  },
+  "Fatih": {
+    "std": 6.7,
+    "grup": "İlçe İçi Tutarlı",
+    "ortalama": 81.4,
+    "mahalle_sayisi": 57
+  },
+  "Gaziosmanpaşa": {
+    "std": 7.1,
+    "grup": "İlçe İçi Tutarlı",
+    "ortalama": 69.8,
+    "mahalle_sayisi": 16
+  },
+  "Güngören": {
+    "std": 6.6,
+    "grup": "İlçe İçi Tutarlı",
+    "ortalama": 74.5,
+    "mahalle_sayisi": 11
+  },
+  "Kadıköy": {
+    "std": 5.7,
+    "grup": "İlçe İçi Tutarlı",
+    "ortalama": 76.9,
+    "mahalle_sayisi": 21
+  },
+  "Kartal": {
+    "std": 18.4,
+    "grup": "Orta Kutuplaşmış",
+    "ortalama": 60.9,
+    "mahalle_sayisi": 20
+  },
+  "Kâğıthane": {
+    "std": 11.6,
+    "grup": "İlçe İçi Tutarlı",
+    "ortalama": 66.5,
+    "mahalle_sayisi": 19
+  },
+  "Küçükçekmece": {
+    "std": 18.4,
+    "grup": "Orta Kutuplaşmış",
+    "ortalama": 61.3,
+    "mahalle_sayisi": 21
+  },
+  "Maltepe": {
+    "std": 20.1,
+    "grup": "Orta Kutuplaşmış",
+    "ortalama": 59.8,
+    "mahalle_sayisi": 18
+  },
+  "Pendik": {
+    "std": 25.7,
+    "grup": "İlçe İçi Kutuplaşmış",
+    "ortalama": 50.1,
+    "mahalle_sayisi": 36
+  },
+  "Sancaktepe": {
+    "std": 20.4,
+    "grup": "Orta Kutuplaşmış",
+    "ortalama": 49.6,
+    "mahalle_sayisi": 19
+  },
+  "Sarıyer": {
+    "std": 20.6,
+    "grup": "Orta Kutuplaşmış",
+    "ortalama": 28.1,
+    "mahalle_sayisi": 38
+  },
+  "Silivri": {
+    "std": 20.0,
+    "grup": "Orta Kutuplaşmış",
+    "ortalama": 7.9,
+    "mahalle_sayisi": 35
+  },
+  "Sultanbeyli": {
+    "std": 11.5,
+    "grup": "İlçe İçi Tutarlı",
+    "ortalama": 57.9,
+    "mahalle_sayisi": 15
+  },
+  "Sultangazi": {
+    "std": 27.4,
+    "grup": "İlçe İçi Kutuplaşmış",
+    "ortalama": 54.2,
+    "mahalle_sayisi": 14
+  },
+  "Tuzla": {
+    "std": 26.0,
+    "grup": "İlçe İçi Kutuplaşmış",
+    "ortalama": 25.4,
+    "mahalle_sayisi": 17
+  },
+  "Zeytinburnu": {
+    "std": 7.0,
+    "grup": "İlçe İçi Tutarlı",
+    "ortalama": 76.6,
+    "mahalle_sayisi": 13
+  },
+  "Çatalca": {
+    "std": 0.6,
+    "grup": "İlçe İçi Tutarlı",
+    "ortalama": 0.3,
+    "mahalle_sayisi": 39
+  },
+  "Çekmeköy": {
+    "std": 28.7,
+    "grup": "İlçe İçi Kutuplaşmış",
+    "ortalama": 29.8,
+    "mahalle_sayisi": 21
+  },
+  "Ümraniye": {
+    "std": 18.4,
+    "grup": "Orta Kutuplaşmış",
+    "ortalama": 59.3,
+    "mahalle_sayisi": 36
+  },
+  "Üsküdar": {
+    "std": 11.8,
+    "grup": "İlçe İçi Tutarlı",
+    "ortalama": 66.3,
+    "mahalle_sayisi": 33
+  },
+  "Şile": {
+    "std": 11.9,
+    "grup": "İlçe İçi Tutarlı",
+    "ortalama": 4.0,
+    "mahalle_sayisi": 62
+  },
+  "Şişli": {
+    "std": 6.7,
+    "grup": "İlçe İçi Tutarlı",
+    "ortalama": 75.4,
+    "mahalle_sayisi": 25
+  }
+}

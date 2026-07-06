@@ -1,0 +1,407 @@
+{
+  "Necip Fazıl Mahallesi": {
+    "ilce_adi": "Sultanbeyli",
+    "avg_times": {
+      "poi_gida": 13.440178247807049,
+      "poi_saglik": 18.193502420977083,
+      "poi_egitim": 11.169864476070604,
+      "yuksek_kapasite": 43.53685540779737,
+      "poi_otobus_duragi": 9.251166133450212,
+      "poi_yesil_alan": 15.642139495439077,
+      "poi_gunluk_hizmet": 21.838642117738008,
+      "poi_sosyal_kulturel": 14.778687350451907
+    },
+    "scores": {
+      "poi_gida": 32.79910876096476,
+      "poi_saglik": 9.032487895114583,
+      "poi_egitim": 44.150677619646984,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 62.99533546619915,
+      "poi_yesil_alan": 37.431442018243686,
+      "poi_gunluk_hizmet": 12.645431529047968,
+      "poi_sosyal_kulturel": 40.88525059819237
+    },
+    "composite": 27.4535847272275,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 18.193502420977083
+  },
+  "Orhangazi Mahallesi": {
+    "ilce_adi": "Sultanbeyli",
+    "avg_times": {
+      "poi_gida": 1.7826566427569617,
+      "poi_saglik": 5.062334707192331,
+      "poi_egitim": 4.193862769684339,
+      "yuksek_kapasite": 34.32530964521755,
+      "poi_otobus_duragi": 1.6012799986698973,
+      "poi_yesil_alan": 6.438389076066395,
+      "poi_gunluk_hizmet": 8.186990212366908,
+      "poi_sosyal_kulturel": 12.20297486155009
+    },
+    "scores": {
+      "poi_gida": 91.08671678621519,
+      "poi_saglik": 74.68832646403834,
+      "poi_egitim": 79.03068615157831,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 93.59488000532042,
+      "poi_yesil_alan": 74.24644369573443,
+      "poi_gunluk_hizmet": 67.25203915053237,
+      "poi_sosyal_kulturel": 51.18810055379964
+    },
+    "composite": 64.8864014894981,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.062334707192331
+  },
+  "Yavuz Selim Mahallesi": {
+    "ilce_adi": "Sultanbeyli",
+    "avg_times": {
+      "poi_gida": 7.171581350232865,
+      "poi_saglik": 11.053756576247855,
+      "poi_egitim": 8.540758325128541,
+      "yuksek_kapasite": 32.58062937714802,
+      "poi_otobus_duragi": 6.06267574680328,
+      "poi_yesil_alan": 9.32637836982796,
+      "poi_gunluk_hizmet": 16.59602217306722,
+      "poi_sosyal_kulturel": 6.2771054915459406
+    },
+    "scores": {
+      "poi_gida": 64.14209324883568,
+      "poi_saglik": 44.731217118760725,
+      "poi_egitim": 57.29620837435729,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 75.74929701278688,
+      "poi_yesil_alan": 62.694486520688166,
+      "poi_gunluk_hizmet": 33.615911307731125,
+      "poi_sosyal_kulturel": 74.89157803381623
+    },
+    "composite": 50.40872895273498,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 11.053756576247855
+  },
+  "Fatih Mahallesi": {
+    "ilce_adi": "Sultanbeyli",
+    "avg_times": {
+      "poi_gida": 9.002978899352586,
+      "poi_saglik": 11.961423233687292,
+      "poi_egitim": 8.734238748676757,
+      "yuksek_kapasite": 25.975241314608702,
+      "poi_otobus_duragi": 6.626350343060143,
+      "poi_yesil_alan": 12.230438098368042,
+      "poi_gunluk_hizmet": 12.083430708355241,
+      "poi_sosyal_kulturel": 7.867528948930017
+    },
+    "scores": {
+      "poi_gida": 54.98510550323707,
+      "poi_saglik": 40.19288383156354,
+      "poi_egitim": 56.32880625661622,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 73.49459862775942,
+      "poi_yesil_alan": 51.07824760652784,
+      "poi_gunluk_hizmet": 51.666277166579036,
+      "poi_sosyal_kulturel": 68.52988420427992
+    },
+    "composite": 46.311530962980946,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 11.961423233687292
+  },
+  "Mehmet Akif Mahallesi": {
+    "ilce_adi": "Sultanbeyli",
+    "avg_times": {
+      "poi_gida": 3.2303551406974775,
+      "poi_saglik": 5.279324484986733,
+      "poi_egitim": 4.91308661683877,
+      "yuksek_kapasite": 14.015413271497902,
+      "poi_otobus_duragi": 4.310970081875839,
+      "poi_yesil_alan": 5.651963051689181,
+      "poi_gunluk_hizmet": 4.8295455012669235,
+      "poi_sosyal_kulturel": 4.996791986093559
+    },
+    "scores": {
+      "poi_gida": 83.84822429651263,
+      "poi_saglik": 73.60337757506633,
+      "poi_egitim": 75.43456691580614,
+      "yuksek_kapasite": 6.563911523347321,
+      "poi_otobus_duragi": 82.75611967249664,
+      "poi_yesil_alan": 77.39214779324327,
+      "poi_gunluk_hizmet": 80.6818179949323,
+      "poi_sosyal_kulturel": 80.01283205562576
+    },
+    "composite": 67.79434590433424,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.279324484986733
+  },
+  "Abdurrahmangazi Mahallesi": {
+    "ilce_adi": "Sultanbeyli",
+    "avg_times": {
+      "poi_gida": 5.239149906689129,
+      "poi_saglik": 7.656510370078988,
+      "poi_egitim": 7.089429595883972,
+      "yuksek_kapasite": 17.371635661893446,
+      "poi_otobus_duragi": 6.982345140897034,
+      "poi_yesil_alan": 11.29853100727442,
+      "poi_gunluk_hizmet": 7.43763154344399,
+      "poi_sosyal_kulturel": 6.3362898157519005
+    },
+    "scores": {
+      "poi_gida": 73.80425046655435,
+      "poi_saglik": 61.71744814960506,
+      "poi_egitim": 64.55285202058015,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 72.07061943641186,
+      "poi_yesil_alan": 54.80587597090232,
+      "poi_gunluk_hizmet": 70.24947382622403,
+      "poi_sosyal_kulturel": 74.6548407369924
+    },
+    "composite": 56.705832135736415,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.656510370078988
+  },
+  "Hasanpaşa Mahallesi": {
+    "ilce_adi": "Sultanbeyli",
+    "avg_times": {
+      "poi_gida": 2.227054074356,
+      "poi_saglik": 5.081139967382077,
+      "poi_egitim": 3.130948608073156,
+      "yuksek_kapasite": 9.628286730434473,
+      "poi_otobus_duragi": 3.0074834043685126,
+      "poi_yesil_alan": 6.834189165945237,
+      "poi_gunluk_hizmet": 6.322693270322389,
+      "poi_sosyal_kulturel": 3.708365334475337
+    },
+    "scores": {
+      "poi_gida": 88.86472962821999,
+      "poi_saglik": 74.59430016308961,
+      "poi_egitim": 84.34525695963421,
+      "yuksek_kapasite": 35.81142179710351,
+      "poi_otobus_duragi": 87.97006638252594,
+      "poi_yesil_alan": 72.66324333621905,
+      "poi_gunluk_hizmet": 74.70922691871044,
+      "poi_sosyal_kulturel": 85.16653866209866
+    },
+    "composite": 74.4390936388011,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.081139967382077
+  },
+  "Akşemsettin Mahallesi": {
+    "ilce_adi": "Sultanbeyli",
+    "avg_times": {
+      "poi_gida": 2.645636431594797,
+      "poi_saglik": 6.045096967047015,
+      "poi_egitim": 5.905152560683036,
+      "yuksek_kapasite": 27.636076952575703,
+      "poi_otobus_duragi": 2.5497243238455476,
+      "poi_yesil_alan": 5.738660791469464,
+      "poi_gunluk_hizmet": 9.059983604027787,
+      "poi_sosyal_kulturel": 5.476130932686901
+    },
+    "scores": {
+      "poi_gida": 86.77181784202601,
+      "poi_saglik": 69.77451516476492,
+      "poi_egitim": 70.47423719658482,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 89.8011027046178,
+      "poi_yesil_alan": 77.04535683412215,
+      "poi_gunluk_hizmet": 63.760065583888846,
+      "poi_sosyal_kulturel": 78.0954762692524
+    },
+    "composite": 65.30341375899607,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.045096967047015
+  },
+  "Mecidiye Mahallesi": {
+    "ilce_adi": "Sultanbeyli",
+    "avg_times": {
+      "poi_gida": 4.117854271439566,
+      "poi_saglik": 9.60009231120969,
+      "poi_egitim": 5.773264139297687,
+      "yuksek_kapasite": 34.760782227950294,
+      "poi_otobus_duragi": 3.2369750252762777,
+      "poi_yesil_alan": 9.835181420707434,
+      "poi_gunluk_hizmet": 9.888592813083617,
+      "poi_sosyal_kulturel": 16.041040142303835
+    },
+    "scores": {
+      "poi_gida": 79.41072864280217,
+      "poi_saglik": 51.99953844395155,
+      "poi_egitim": 71.13367930351157,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 87.05209989889488,
+      "poi_yesil_alan": 60.659274317170265,
+      "poi_gunluk_hizmet": 60.44562874766552,
+      "poi_sosyal_kulturel": 35.83583943078465
+    },
+    "composite": 53.332640209315436,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.60009231120969
+  },
+  "Turgut Reis Mahallesi": {
+    "ilce_adi": "Sultanbeyli",
+    "avg_times": {
+      "poi_gida": 7.380011256415857,
+      "poi_saglik": 8.707924546400024,
+      "poi_egitim": 7.157486241493129,
+      "yuksek_kapasite": 22.758637540297453,
+      "poi_otobus_duragi": 6.928391402698211,
+      "poi_yesil_alan": 9.333437574954294,
+      "poi_gunluk_hizmet": 11.754615689015779,
+      "poi_sosyal_kulturel": 15.250483572968992
+    },
+    "scores": {
+      "poi_gida": 63.099943717920716,
+      "poi_saglik": 56.46037726799988,
+      "poi_egitim": 64.21256879253436,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 72.28643438920716,
+      "poi_yesil_alan": 62.66624970018282,
+      "poi_gunluk_hizmet": 52.981537243936884,
+      "poi_sosyal_kulturel": 38.99806570812403
+    },
+    "composite": 49.6811349920431,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.707924546400024
+  },
+  "Adil Mahallesi": {
+    "ilce_adi": "Sultanbeyli",
+    "avg_times": {
+      "poi_gida": 3.675772925889671,
+      "poi_saglik": 6.969226446184793,
+      "poi_egitim": 4.661967278267086,
+      "yuksek_kapasite": 23.18629631201534,
+      "poi_otobus_duragi": 3.5719876358549065,
+      "poi_yesil_alan": 5.780291633390454,
+      "poi_gunluk_hizmet": 10.834376717436003,
+      "poi_sosyal_kulturel": 6.058401252978938
+    },
+    "scores": {
+      "poi_gida": 81.62113537055164,
+      "poi_saglik": 65.15386776907603,
+      "poi_egitim": 76.69016360866458,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 85.71204945658037,
+      "poi_yesil_alan": 76.87883346643818,
+      "poi_gunluk_hizmet": 56.66249313025599,
+      "poi_sosyal_kulturel": 75.76639498808426
+    },
+    "composite": 63.45128520737407,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.969226446184793
+  },
+  "Battalgazi Mahallesi": {
+    "ilce_adi": "Sultanbeyli",
+    "avg_times": {
+      "poi_gida": 5.375035668649349,
+      "poi_saglik": 7.289487794988299,
+      "poi_egitim": 5.541933014124209,
+      "yuksek_kapasite": 34.82829900351665,
+      "poi_otobus_duragi": 4.363864968432739,
+      "poi_yesil_alan": 8.178785757881625,
+      "poi_gunluk_hizmet": 17.929722346276105,
+      "poi_sosyal_kulturel": 7.355957680694075
+    },
+    "scores": {
+      "poi_gida": 73.12482165675326,
+      "poi_saglik": 63.55256102505851,
+      "poi_egitim": 72.29033492937896,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 82.54454012626904,
+      "poi_yesil_alan": 67.2848569684735,
+      "poi_gunluk_hizmet": 28.281110614895578,
+      "poi_sosyal_kulturel": 70.5761692772237
+    },
+    "composite": 57.5825720810347,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.289487794988299
+  },
+  "Mimar Sinan Mahallesi": {
+    "ilce_adi": "Sultanbeyli",
+    "avg_times": {
+      "poi_gida": 3.2968473894621266,
+      "poi_saglik": 8.171127261288834,
+      "poi_egitim": 4.44378500776635,
+      "yuksek_kapasite": 42.28257928095655,
+      "poi_otobus_duragi": 3.0567823460451686,
+      "poi_yesil_alan": 6.3250842294010505,
+      "poi_gunluk_hizmet": 22.56644129062376,
+      "poi_sosyal_kulturel": 6.5693955749591515
+    },
+    "scores": {
+      "poi_gida": 83.51576305268938,
+      "poi_saglik": 59.144363693555825,
+      "poi_egitim": 77.78107496116824,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 87.77287061581933,
+      "poi_yesil_alan": 74.6996630823958,
+      "poi_gunluk_hizmet": 9.734234837504951,
+      "poi_sosyal_kulturel": 73.72241770016339
+    },
+    "composite": 60.10109286283148,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.171127261288834
+  },
+  "Ahmet Yesevi Mahallesi": {
+    "ilce_adi": "Sultanbeyli",
+    "avg_times": {
+      "poi_gida": 2.795874299037827,
+      "poi_saglik": 4.831437435491989,
+      "poi_egitim": 4.239807839643436,
+      "yuksek_kapasite": 14.493254945308484,
+      "poi_otobus_duragi": 2.852913484221662,
+      "poi_yesil_alan": 5.57816848725338,
+      "poi_gunluk_hizmet": 5.82612249212534,
+      "poi_sosyal_kulturel": 7.118162021995666
+    },
+    "scores": {
+      "poi_gida": 86.02062850481087,
+      "poi_saglik": 75.84281282254005,
+      "poi_egitim": 78.80096080178282,
+      "yuksek_kapasite": 3.3783003646101095,
+      "poi_otobus_duragi": 88.58834606311335,
+      "poi_yesil_alan": 77.68732605098648,
+      "poi_gunluk_hizmet": 76.69551003149864,
+      "poi_sosyal_kulturel": 71.52735191201734
+    },
+    "composite": 67.7190002792785,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.831437435491989
+  },
+  "Hamidiye Mahallesi": {
+    "ilce_adi": "Sultanbeyli",
+    "avg_times": {
+      "poi_gida": 2.1213036744541105,
+      "poi_saglik": 6.129753176262108,
+      "poi_egitim": 4.855052829910423,
+      "yuksek_kapasite": 23.542265483411168,
+      "poi_otobus_duragi": 2.8791585836873215,
+      "poi_yesil_alan": 7.474047757806592,
+      "poi_gunluk_hizmet": 14.415460497859854,
+      "poi_sosyal_kulturel": 6.445965728974197
+    },
+    "scores": {
+      "poi_gida": 89.39348162772944,
+      "poi_saglik": 69.35123411868946,
+      "poi_egitim": 75.72473585044789,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 88.48336566525072,
+      "poi_yesil_alan": 70.10380896877363,
+      "poi_gunluk_hizmet": 42.338158008560576,
+      "poi_sosyal_kulturel": 74.21613708410322
+    },
+    "composite": 63.86360595128966,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.129753176262108
+  }
+}

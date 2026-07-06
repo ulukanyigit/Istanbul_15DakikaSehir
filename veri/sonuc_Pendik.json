@@ -1,0 +1,974 @@
+{
+  "Ramazanoğlu Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 16.54389308152062,
+      "poi_saglik": 16.769712376755734,
+      "poi_egitim": 18.037131284484033,
+      "yuksek_kapasite": 24.681342652790054,
+      "poi_otobus_duragi": 11.44149231158989,
+      "poi_yesil_alan": 16.186925751988785,
+      "poi_gunluk_hizmet": 13.67378170757429,
+      "poi_sosyal_kulturel": 16.32295983283231
+    },
+    "scores": {
+      "poi_gida": 17.28053459239691,
+      "poi_saglik": 16.15143811622133,
+      "poi_egitim": 9.814343577579832,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 54.23403075364044,
+      "poi_yesil_alan": 35.25229699204486,
+      "poi_gunluk_hizmet": 45.304873169702844,
+      "poi_sosyal_kulturel": 34.708160668670764
+    },
+    "composite": 21.560683145546555,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 18.037131284484033
+  },
+  "Çınardere Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 3.2676555094118376,
+      "poi_saglik": 8.566638646212526,
+      "poi_egitim": 3.6178050948464744,
+      "yuksek_kapasite": 17.28695225453488,
+      "poi_otobus_duragi": 3.166658803844212,
+      "poi_yesil_alan": 4.571559905056825,
+      "poi_gunluk_hizmet": 5.2557117518600664,
+      "poi_sosyal_kulturel": 13.463892768720237
+    },
+    "scores": {
+      "poi_gida": 83.66172245294081,
+      "poi_saglik": 57.16680676893737,
+      "poi_egitim": 81.91097452576763,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 87.33336478462314,
+      "poi_yesil_alan": 81.71376037977271,
+      "poi_gunluk_hizmet": 78.97715299255974,
+      "poi_sosyal_kulturel": 46.14442892511905
+    },
+    "composite": 61.346541805377974,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.566638646212526
+  },
+  "Göçbeyli Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 55.46293220976738,
+      "poi_saglik": 153.7723296958356,
+      "poi_egitim": 56.81648315652682,
+      "yuksek_kapasite": 235.08403722508584,
+      "poi_otobus_duragi": 48.52628197614143,
+      "poi_yesil_alan": 133.5619363351703,
+      "poi_gunluk_hizmet": 176.68581782054216,
+      "poi_sosyal_kulturel": 150.39898773526716
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 153.7723296958356
+  },
+  "Ahmet Yesevi Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 3.569280730903342,
+      "poi_saglik": 7.301337261622732,
+      "poi_egitim": 6.856203017520416,
+      "yuksek_kapasite": 35.25241304358566,
+      "poi_otobus_duragi": 2.54305420975317,
+      "poi_yesil_alan": 5.576157756814121,
+      "poi_gunluk_hizmet": 7.539375375390297,
+      "poi_sosyal_kulturel": 7.922923337880381
+    },
+    "scores": {
+      "poi_gida": 82.1535963454833,
+      "poi_saglik": 63.49331369188634,
+      "poi_egitim": 65.71898491239791,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 89.82778316098732,
+      "poi_yesil_alan": 77.69536897274352,
+      "poi_gunluk_hizmet": 69.84249849843881,
+      "poi_sosyal_kulturel": 68.30830664847846
+    },
+    "composite": 61.93909852419352,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.301337261622732
+  },
+  "Fatih Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 7.800766546690571,
+      "poi_saglik": 1.746476084596586,
+      "poi_egitim": 1.795358313056714,
+      "yuksek_kapasite": 24.054835664974373,
+      "poi_otobus_duragi": 1.8968723104457181,
+      "poi_yesil_alan": 4.47980012411852,
+      "poi_gunluk_hizmet": 3.254270951126742,
+      "poi_sosyal_kulturel": 8.423731977907497
+    },
+    "scores": {
+      "poi_gida": 60.99616726654714,
+      "poi_saglik": 91.26761957701707,
+      "poi_egitim": 91.02320843471642,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 92.41251075821712,
+      "poi_yesil_alan": 82.08079950352591,
+      "poi_gunluk_hizmet": 86.98291619549303,
+      "poi_sosyal_kulturel": 66.30507208837001
+    },
+    "composite": 67.76150776968514,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.800766546690571
+  },
+  "Esenyalı Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 9.177083383323806,
+      "poi_saglik": 4.955217389237974,
+      "poi_egitim": 2.198370171559836,
+      "yuksek_kapasite": 14.416458104994902,
+      "poi_otobus_duragi": 2.4632211232537817,
+      "poi_yesil_alan": 3.1278730230067335,
+      "poi_gunluk_hizmet": 10.73166954765856,
+      "poi_sosyal_kulturel": 7.941311016413322
+    },
+    "scores": {
+      "poi_gida": 54.11458308338097,
+      "poi_saglik": 75.22391305381014,
+      "poi_egitim": 89.00814914220082,
+      "yuksek_kapasite": 3.890279300033983,
+      "poi_otobus_duragi": 90.14711550698487,
+      "poi_yesil_alan": 87.48850790797307,
+      "poi_gunluk_hizmet": 57.07332180936575,
+      "poi_sosyal_kulturel": 68.23475593434671
+    },
+    "composite": 63.25970034923109,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.177083383323806
+  },
+  "Orhangazi Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 14.098320701451684,
+      "poi_saglik": 3.8838852024615376,
+      "poi_egitim": 4.80859322664535,
+      "yuksek_kapasite": 20.77248752474582,
+      "poi_otobus_duragi": 2.2825115283189206,
+      "poi_yesil_alan": 4.958623811105655,
+      "poi_gunluk_hizmet": 9.516779633459489,
+      "poi_sosyal_kulturel": 14.72128613266861
+    },
+    "scores": {
+      "poi_gida": 29.508396492741586,
+      "poi_saglik": 80.58057398769232,
+      "poi_egitim": 75.95703386677324,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 90.86995388672432,
+      "poi_yesil_alan": 80.16550475557737,
+      "poi_gunluk_hizmet": 61.93288146616205,
+      "poi_sosyal_kulturel": 41.11485546932556
+    },
+    "composite": 53.59456867021431,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 14.098320701451684
+  },
+  "Güzelyalı Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 7.590091976383701,
+      "poi_saglik": 5.477822273567892,
+      "poi_egitim": 7.470156816885901,
+      "yuksek_kapasite": 8.97421360608457,
+      "poi_otobus_duragi": 3.1222501392159274,
+      "poi_yesil_alan": 7.07731126290684,
+      "poi_gunluk_hizmet": 7.494587345441986,
+      "poi_sosyal_kulturel": 13.52878695683012
+    },
+    "scores": {
+      "poi_gida": 62.049540118081495,
+      "poi_saglik": 72.61088863216054,
+      "poi_egitim": 62.64921591557049,
+      "yuksek_kapasite": 40.171909292769534,
+      "poi_otobus_duragi": 87.5109994431363,
+      "poi_yesil_alan": 71.69075494837264,
+      "poi_gunluk_hizmet": 70.02165061823206,
+      "poi_sosyal_kulturel": 45.88485217267952
+    },
+    "composite": 61.98678453949292,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.590091976383701
+  },
+  "Kaynarca Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 10.008295524578552,
+      "poi_saglik": 9.245896926077096,
+      "poi_egitim": 11.184838294361185,
+      "yuksek_kapasite": 13.636854448441078,
+      "poi_otobus_duragi": 4.05944043645849,
+      "poi_yesil_alan": 7.537047405667817,
+      "poi_gunluk_hizmet": 10.395862571453105,
+      "poi_sosyal_kulturel": 11.508872911188476
+    },
+    "scores": {
+      "poi_gida": 49.958522377107236,
+      "poi_saglik": 53.77051536961452,
+      "poi_egitim": 44.075808528194074,
+      "yuksek_kapasite": 9.087637010392813,
+      "poi_otobus_duragi": 83.76223825416605,
+      "poi_yesil_alan": 69.85181037732873,
+      "poi_gunluk_hizmet": 58.41654971418758,
+      "poi_sosyal_kulturel": 53.96450835524609
+    },
+    "composite": 49.26726558727567,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 11.184838294361185
+  },
+  "Doğu Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 4.473436190742139,
+      "poi_saglik": 6.939921553119957,
+      "poi_egitim": 7.019704387387731,
+      "yuksek_kapasite": 11.29104801610279,
+      "poi_otobus_duragi": 3.988470752787154,
+      "poi_yesil_alan": 7.044197893110686,
+      "poi_gunluk_hizmet": 7.9879804636606675,
+      "poi_sosyal_kulturel": 5.646468966289313
+    },
+    "scores": {
+      "poi_gida": 77.6328190462893,
+      "poi_saglik": 65.30039223440022,
+      "poi_egitim": 64.90147806306135,
+      "yuksek_kapasite": 24.726346559314727,
+      "poi_otobus_duragi": 84.04611698885138,
+      "poi_yesil_alan": 71.82320842755725,
+      "poi_gunluk_hizmet": 68.04807814535734,
+      "poi_sosyal_kulturel": 77.41412413484274
+    },
+    "composite": 64.94600508098182,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.019704387387731
+  },
+  "Batı Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_egitim": 4.515407220968332,
+      "poi_gida": 3.915215180529682,
+      "poi_saglik": 5.636959907422154,
+      "yuksek_kapasite": 11.968623498850729,
+      "poi_otobus_duragi": 5.143081080648481,
+      "poi_yesil_alan": 2.577949969819833,
+      "poi_gunluk_hizmet": 4.7383719940248925,
+      "poi_sosyal_kulturel": 3.690910388670912
+    },
+    "scores": {
+      "poi_gida": 80.4239240973516,
+      "poi_saglik": 71.81520046288922,
+      "poi_egitim": 77.42296389515833,
+      "yuksek_kapasite": 20.20917667432848,
+      "poi_otobus_duragi": 79.42767567740607,
+      "poi_yesil_alan": 89.68820012072068,
+      "poi_gunluk_hizmet": 81.04651202390043,
+      "poi_sosyal_kulturel": 85.23635844531636
+    },
+    "composite": 71.20521939933424,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.636959907422154
+  },
+  "Yeşilbağlar Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 5.32852566197047,
+      "poi_saglik": 5.063117253681538,
+      "poi_egitim": 3.254634787204198,
+      "yuksek_kapasite": 11.931833103255265,
+      "poi_otobus_duragi": 2.887203576887351,
+      "poi_yesil_alan": 1.3293021938443652,
+      "poi_gunluk_hizmet": 4.0722264244917605,
+      "poi_sosyal_kulturel": 4.232874471379058
+    },
+    "scores": {
+      "poi_gida": 73.35737169014764,
+      "poi_saglik": 74.68441373159231,
+      "poi_egitim": 83.726826063979,
+      "yuksek_kapasite": 20.45444597829823,
+      "poi_otobus_duragi": 88.4511856924506,
+      "poi_yesil_alan": 94.68279122462255,
+      "poi_gunluk_hizmet": 83.71109430203296,
+      "poi_sosyal_kulturel": 83.06850211448376
+    },
+    "composite": 72.36978463056286,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.32852566197047
+  },
+  "Sapan Bağları Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 4.308649148012522,
+      "poi_saglik": 5.299732233404004,
+      "poi_egitim": 4.610265527168311,
+      "yuksek_kapasite": 16.2046899860476,
+      "poi_otobus_duragi": 4.5306148779624,
+      "poi_yesil_alan": 4.173324491898296,
+      "poi_gunluk_hizmet": 9.157220576168498,
+      "poi_sosyal_kulturel": 6.664239218630518
+    },
+    "scores": {
+      "poi_gida": 78.45675425993738,
+      "poi_saglik": 73.50133883297998,
+      "poi_egitim": 76.94867236415844,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 81.8775404881504,
+      "poi_yesil_alan": 83.30670203240682,
+      "poi_gunluk_hizmet": 63.37111769532601,
+      "poi_sosyal_kulturel": 73.34304312547792
+    },
+    "composite": 65.06802891739129,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.299732233404004
+  },
+  "Yeni Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 2.2663819416498936,
+      "poi_saglik": 2.3205914409571347,
+      "poi_egitim": 5.05140433688302,
+      "yuksek_kapasite": 7.8003188534121755,
+      "poi_otobus_duragi": 2.7934179525594085,
+      "poi_yesil_alan": 2.0891059097823264,
+      "poi_gunluk_hizmet": 5.163945025426082,
+      "poi_sosyal_kulturel": 3.5231300944796984
+    },
+    "scores": {
+      "poi_gida": 88.66809029175053,
+      "poi_saglik": 88.39704279521433,
+      "poi_egitim": 74.74297831558489,
+      "yuksek_kapasite": 47.997874310585495,
+      "poi_otobus_duragi": 88.82632818976236,
+      "poi_yesil_alan": 91.6435763608707,
+      "poi_gunluk_hizmet": 79.34421989829568,
+      "poi_sosyal_kulturel": 85.90747962208121
+    },
+    "composite": 80.307345451131,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.05140433688302
+  },
+  "Bahçelievler Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 3.48298686065733,
+      "poi_saglik": 5.616466782115421,
+      "poi_egitim": 2.8628228878769746,
+      "yuksek_kapasite": 9.920313686232353,
+      "poi_otobus_duragi": 2.649348101235604,
+      "poi_yesil_alan": 3.2754121106588294,
+      "poi_gunluk_hizmet": 3.6804725515887475,
+      "poi_sosyal_kulturel": 6.5877935007546675
+    },
+    "scores": {
+      "poi_gida": 82.58506569671336,
+      "poi_saglik": 71.9176660894229,
+      "poi_egitim": 85.68588556061513,
+      "yuksek_kapasite": 33.86457542511765,
+      "poi_otobus_duragi": 89.40260759505759,
+      "poi_yesil_alan": 86.89835155736468,
+      "poi_gunluk_hizmet": 85.278109793645,
+      "poi_sosyal_kulturel": 73.64882599698133
+    },
+    "composite": 73.79204992563301,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.616466782115421
+  },
+  "Çamçeşme Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 4.081843363049815,
+      "poi_saglik": 5.809560282272795,
+      "poi_egitim": 5.243408882638101,
+      "yuksek_kapasite": 24.426558136576354,
+      "poi_otobus_duragi": 2.917169504661619,
+      "poi_yesil_alan": 8.75736890192274,
+      "poi_gunluk_hizmet": 11.21935905221819,
+      "poi_sosyal_kulturel": 14.835055691313565
+    },
+    "scores": {
+      "poi_gida": 79.59078318475092,
+      "poi_saglik": 70.95219858863602,
+      "poi_egitim": 73.78295558680949,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 88.33132198135353,
+      "poi_yesil_alan": 64.97052439230903,
+      "poi_gunluk_hizmet": 55.12256379112724,
+      "poi_sosyal_kulturel": 40.65977723474574
+    },
+    "composite": 58.07086989310212,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.809560282272795
+  },
+  "Kavakpınar Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 5.368524979544453,
+      "poi_saglik": 7.39063305764823,
+      "poi_egitim": 6.705647560657048,
+      "yuksek_kapasite": 29.400422169389135,
+      "poi_otobus_duragi": 3.8444495647792047,
+      "poi_yesil_alan": 8.859824267750756,
+      "poi_gunluk_hizmet": 8.793625443131548,
+      "poi_sosyal_kulturel": 9.55161544432553
+    },
+    "scores": {
+      "poi_gida": 73.15737510227774,
+      "poi_saglik": 63.04683471175885,
+      "poi_egitim": 66.47176219671476,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 84.62220174088318,
+      "poi_yesil_alan": 64.56070292899699,
+      "poi_gunluk_hizmet": 64.82549822747382,
+      "poi_sosyal_kulturel": 61.79353822269788
+    },
+    "composite": 57.28480983541954,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.39063305764823
+  },
+  "Esenler Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 3.680346149996274,
+      "poi_saglik": 4.214963764372877,
+      "poi_egitim": 4.7421249017056875,
+      "yuksek_kapasite": 13.093342468212686,
+      "poi_otobus_duragi": 1.901810032437802,
+      "poi_yesil_alan": 2.2832951534601307,
+      "poi_gunluk_hizmet": 6.412532104524719,
+      "poi_sosyal_kulturel": 7.505832579603744
+    },
+    "scores": {
+      "poi_gida": 81.59826925001863,
+      "poi_saglik": 78.92518117813562,
+      "poi_egitim": 76.28937549147156,
+      "yuksek_kapasite": 12.71105021191542,
+      "poi_otobus_duragi": 92.3927598702488,
+      "poi_yesil_alan": 90.86681938615948,
+      "poi_gunluk_hizmet": 74.34987158190111,
+      "poi_sosyal_kulturel": 69.97666968158502
+    },
+    "composite": 70.1894434760473,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.7421249017056875
+  },
+  "Fevzi Çakmak Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 4.688324397649764,
+      "poi_saglik": 3.4616005193828863,
+      "poi_egitim": 5.373875474486268,
+      "yuksek_kapasite": 10.827876286029399,
+      "poi_otobus_duragi": 3.539721595741781,
+      "poi_yesil_alan": 4.338763122410001,
+      "poi_gunluk_hizmet": 8.671506709169241,
+      "poi_sosyal_kulturel": 8.176118292835442
+    },
+    "scores": {
+      "poi_gida": 76.55837801175119,
+      "poi_saglik": 82.69199740308557,
+      "poi_egitim": 73.13062262756867,
+      "yuksek_kapasite": 27.814158093137344,
+      "poi_otobus_duragi": 85.84111361703289,
+      "poi_yesil_alan": 82.64494751036,
+      "poi_gunluk_hizmet": 65.31397316332304,
+      "poi_sosyal_kulturel": 67.29552682865823
+    },
+    "composite": 69.57964410119905,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.373875474486268
+  },
+  "Dumlupınar Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 9.088596648039251,
+      "poi_saglik": 9.596804791178208,
+      "poi_egitim": 8.412021334848358,
+      "yuksek_kapasite": 13.503583817452427,
+      "poi_otobus_duragi": 2.6918341541390647,
+      "poi_yesil_alan": 5.904244740378745,
+      "poi_gunluk_hizmet": 8.61980426727293,
+      "poi_sosyal_kulturel": 11.05267858636238
+    },
+    "scores": {
+      "poi_gida": 54.557016759803744,
+      "poi_saglik": 52.01597604410896,
+      "poi_egitim": 57.939893325758206,
+      "yuksek_kapasite": 9.976107883650487,
+      "poi_otobus_duragi": 89.23266338344375,
+      "poi_yesil_alan": 76.38302103848503,
+      "poi_gunluk_hizmet": 65.52078293090828,
+      "poi_sosyal_kulturel": 55.78928565455048
+    },
+    "composite": 53.46624698270158,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.596804791178208
+  },
+  "Sanayi Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 20.04872584704103,
+      "poi_saglik": 23.34612330332226,
+      "poi_egitim": 32.81181255219557,
+      "yuksek_kapasite": 38.38299949536831,
+      "poi_otobus_duragi": 17.339405406021566,
+      "poi_yesil_alan": 24.783741892519654,
+      "poi_gunluk_hizmet": 20.872495266640176,
+      "poi_sosyal_kulturel": 19.682477632266192
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 30.642378375913736,
+      "poi_yesil_alan": 0.8650324299213863,
+      "poi_gunluk_hizmet": 16.510018933439298,
+      "poi_sosyal_kulturel": 21.270089470935226
+    },
+    "composite": 5.328908601628796,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 32.81181255219557
+  },
+  "Güllü Bağlar Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 5.297363686981245,
+      "poi_saglik": 5.393430744964468,
+      "poi_egitim": 3.842830835693202,
+      "yuksek_kapasite": 11.590901357706475,
+      "poi_otobus_duragi": 1.9460421152160636,
+      "poi_yesil_alan": 4.940614651771547,
+      "poi_gunluk_hizmet": 5.353590212029413,
+      "poi_sosyal_kulturel": 6.577343558883394
+    },
+    "scores": {
+      "poi_gida": 73.51318156509377,
+      "poi_saglik": 73.03284627517766,
+      "poi_egitim": 80.78584582153398,
+      "yuksek_kapasite": 22.72732428195684,
+      "poi_otobus_duragi": 92.21583153913575,
+      "poi_yesil_alan": 80.23754139291381,
+      "poi_gunluk_hizmet": 78.58563915188235,
+      "poi_sosyal_kulturel": 73.69062576446643
+    },
+    "composite": 69.02553093309882,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.393430744964468
+  },
+  "Şeyhli Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 5.868824358038505,
+      "poi_saglik": 5.810965751470897,
+      "poi_egitim": 5.103689957286705,
+      "yuksek_kapasite": 12.334949101575688,
+      "poi_otobus_duragi": 2.7606999987893532,
+      "poi_yesil_alan": 4.58371930519027,
+      "poi_gunluk_hizmet": 4.582271285429676,
+      "poi_sosyal_kulturel": 6.065377320657711
+    },
+    "scores": {
+      "poi_gida": 70.65587820980748,
+      "poi_saglik": 70.94517124264553,
+      "poi_egitim": 74.48155021356648,
+      "yuksek_kapasite": 17.76700598949541,
+      "poi_otobus_duragi": 88.95720000484259,
+      "poi_yesil_alan": 81.66512277923891,
+      "poi_gunluk_hizmet": 81.6709148582813,
+      "poi_sosyal_kulturel": 75.73849071736916
+    },
+    "composite": 66.96190391821948,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.868824358038505
+  },
+  "Orta Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 5.923986797533752,
+      "poi_saglik": 1.7888159983979435,
+      "poi_egitim": 2.210435318736629,
+      "yuksek_kapasite": 9.898637685352263,
+      "poi_otobus_duragi": 4.0499009246019195,
+      "poi_yesil_alan": 2.6152065534952333,
+      "poi_gunluk_hizmet": 6.376042437910991,
+      "poi_sosyal_kulturel": 4.327400750221276
+    },
+    "scores": {
+      "poi_gida": 70.38006601233124,
+      "poi_saglik": 91.05592000801028,
+      "poi_egitim": 88.94782340631686,
+      "yuksek_kapasite": 34.00908209765158,
+      "poi_otobus_duragi": 83.80039630159233,
+      "poi_yesil_alan": 89.53917378601906,
+      "poi_gunluk_hizmet": 74.49583024835604,
+      "poi_sosyal_kulturel": 82.6903969991149
+    },
+    "composite": 76.03881236372,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.923986797533752
+  },
+  "Velibaba Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 6.604356040788449,
+      "poi_saglik": 10.952860138594405,
+      "poi_egitim": 6.436364486468435,
+      "yuksek_kapasite": 28.739052776260294,
+      "poi_otobus_duragi": 3.712387447906942,
+      "poi_yesil_alan": 6.40424975590247,
+      "poi_gunluk_hizmet": 11.12665661504676,
+      "poi_sosyal_kulturel": 11.161558382089057
+    },
+    "scores": {
+      "poi_gida": 66.97821979605776,
+      "poi_saglik": 45.23569930702798,
+      "poi_egitim": 67.81817756765783,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 85.15045020837223,
+      "poi_yesil_alan": 74.38300097639012,
+      "poi_gunluk_hizmet": 55.493373539812964,
+      "poi_sosyal_kulturel": 55.35376647164377
+    },
+    "composite": 53.2108063153719,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 10.952860138594405
+  },
+  "Ertuğrul Gazi Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 17.80265388260464,
+      "poi_saglik": 21.564971577040627,
+      "poi_egitim": 12.536185488856285,
+      "yuksek_kapasite": 35.67791550716732,
+      "poi_otobus_duragi": 7.1828127610076535,
+      "poi_yesil_alan": 12.019966992840871,
+      "poi_gunluk_hizmet": 24.289068511066393,
+      "poi_sosyal_kulturel": 22.635803113421947
+    },
+    "scores": {
+      "poi_gida": 10.98673058697679,
+      "poi_saglik": 0.0,
+      "poi_egitim": 37.31907255571858,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 71.26874895596939,
+      "poi_yesil_alan": 51.92013202863652,
+      "poi_gunluk_hizmet": 2.843725955734433,
+      "poi_sosyal_kulturel": 9.456787546312217
+    },
+    "composite": 19.131833842324337,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 21.564971577040627
+  },
+  "Yayalar Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 4.3385084309920074,
+      "poi_saglik": 8.037126426138588,
+      "poi_egitim": 5.210731906651272,
+      "yuksek_kapasite": 10.86834050778448,
+      "poi_otobus_duragi": 2.625534582811569,
+      "poi_yesil_alan": 6.454895797696659,
+      "poi_gunluk_hizmet": 9.152102429238116,
+      "poi_sosyal_kulturel": 7.38885046044841
+    },
+    "scores": {
+      "poi_gida": 78.30745784503996,
+      "poi_saglik": 59.81436786930706,
+      "poi_egitim": 73.94634046674365,
+      "yuksek_kapasite": 27.54439661477014,
+      "poi_otobus_duragi": 89.49786166875373,
+      "poi_yesil_alan": 74.18041680921337,
+      "poi_gunluk_hizmet": 63.39159028304753,
+      "poi_sosyal_kulturel": 70.44459815820636
+    },
+    "composite": 65.24286955993476,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.037126426138588
+  },
+  "Sülüntepe Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 6.50956425806072,
+      "poi_saglik": 7.424966541277988,
+      "poi_egitim": 6.389879832975932,
+      "yuksek_kapasite": 17.96969762959655,
+      "poi_otobus_duragi": 3.6860360231996494,
+      "poi_yesil_alan": 6.814113224651272,
+      "poi_gunluk_hizmet": 7.662627392542816,
+      "poi_sosyal_kulturel": 10.68178111894139
+    },
+    "scores": {
+      "poi_gida": 67.4521787096964,
+      "poi_saglik": 62.875167293610055,
+      "poi_egitim": 68.05060083512033,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 85.25585590720141,
+      "poi_yesil_alan": 72.74354710139491,
+      "poi_gunluk_hizmet": 69.34949042982875,
+      "poi_sosyal_kulturel": 57.27287552423444
+    },
+    "composite": 57.2177324511738,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.424966541277988
+  },
+  "Çamlık Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 8.985894938350791,
+      "poi_saglik": 14.333928765358039,
+      "poi_egitim": 4.857071380549478,
+      "yuksek_kapasite": 35.051921008591364,
+      "poi_otobus_duragi": 3.106121627428916,
+      "poi_yesil_alan": 13.117408207328522,
+      "poi_gunluk_hizmet": 18.7755873427972,
+      "poi_sosyal_kulturel": 19.074352388705556
+    },
+    "scores": {
+      "poi_gida": 55.07052530824604,
+      "poi_saglik": 28.330356173209804,
+      "poi_egitim": 75.7146430972526,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 87.57551349028434,
+      "poi_yesil_alan": 47.53036717068591,
+      "poi_gunluk_hizmet": 24.897650628811206,
+      "poi_sosyal_kulturel": 23.702590445177773
+    },
+    "composite": 40.37773419577301,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 14.333928765358039
+  },
+  "Yenişehir Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 8.1316413821802,
+      "poi_saglik": 8.698394201004756,
+      "poi_egitim": 9.035123439679005,
+      "yuksek_kapasite": 14.092514952342903,
+      "poi_otobus_duragi": 3.187289387877051,
+      "poi_yesil_alan": 7.807410229935203,
+      "poi_gunluk_hizmet": 6.401752924276881,
+      "poi_sosyal_kulturel": 7.331273449977862
+    },
+    "scores": {
+      "poi_gida": 59.34179308909899,
+      "poi_saglik": 56.50802899497622,
+      "poi_egitim": 54.824382801604976,
+      "yuksek_kapasite": 6.049900317713986,
+      "poi_otobus_duragi": 87.2508424484918,
+      "poi_yesil_alan": 68.7703590802592,
+      "poi_gunluk_hizmet": 74.39298830289248,
+      "poi_sosyal_kulturel": 70.67490620008856
+    },
+    "composite": 55.26345817349774,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.035123439679005
+  },
+  "Kurna Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 52.82035424261249,
+      "poi_saglik": 39.24758271277704,
+      "poi_egitim": 40.81620877494805,
+      "yuksek_kapasite": 89.04682843783611,
+      "poi_otobus_duragi": 19.865998131901197,
+      "poi_yesil_alan": 32.61338238472227,
+      "poi_gunluk_hizmet": 62.45430269021711,
+      "poi_sosyal_kulturel": 60.36469963221066
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 20.536007472395212,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 1.2321604483437127,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 52.82035424261249
+  },
+  "Harmandere Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 9.772406931161715,
+      "poi_saglik": 13.038794641903134,
+      "poi_egitim": 13.633269990710037,
+      "yuksek_kapasite": 21.62837155255351,
+      "poi_otobus_duragi": 4.9892909758193955,
+      "poi_yesil_alan": 10.178383841815094,
+      "poi_gunluk_hizmet": 14.65956355172852,
+      "poi_sosyal_kulturel": 16.19340076183787
+    },
+    "scores": {
+      "poi_gida": 51.13796534419143,
+      "poi_saglik": 34.806026790484324,
+      "poi_egitim": 31.83365004644981,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 80.04283609672241,
+      "poi_yesil_alan": 59.28646463273962,
+      "poi_gunluk_hizmet": 41.36174579308592,
+      "poi_sosyal_kulturel": 35.22639695264851
+    },
+    "composite": 38.41335858231172,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 13.633269990710037
+  },
+  "Kurtköy Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 3.0996491941438915,
+      "poi_saglik": 3.6733245250939444,
+      "poi_egitim": 3.5480138820705505,
+      "yuksek_kapasite": 10.040171421531921,
+      "poi_otobus_duragi": 2.7918958119108797,
+      "poi_yesil_alan": 4.648786989167557,
+      "poi_gunluk_hizmet": 4.0039473810427495,
+      "poi_sosyal_kulturel": 4.666472826033488
+    },
+    "scores": {
+      "poi_gida": 84.50175402928053,
+      "poi_saglik": 81.63337737453028,
+      "poi_egitim": 82.25993058964724,
+      "yuksek_kapasite": 33.06552385645386,
+      "poi_otobus_duragi": 88.83241675235648,
+      "poi_yesil_alan": 81.40485204332977,
+      "poi_gunluk_hizmet": 83.984210475829,
+      "poi_sosyal_kulturel": 81.33410869586605
+    },
+    "composite": 75.4298225458778,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.6733245250939444
+  },
+  "Kurtdoğmuş Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 28.607264608422565,
+      "poi_saglik": 104.61427837616225,
+      "poi_egitim": 81.33607163292436,
+      "yuksek_kapasite": 167.98207560824966,
+      "poi_otobus_duragi": 16.488442046434454,
+      "poi_yesil_alan": 34.172922452597405,
+      "poi_gunluk_hizmet": 132.73684941937668,
+      "poi_sosyal_kulturel": 124.22625631847706
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 34.046231814262185,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 2.042773908855731,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 104.61427837616225
+  },
+  "Emirli Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 59.308072021686016,
+      "poi_saglik": 92.15087774596513,
+      "poi_egitim": 80.51153590105687,
+      "yuksek_kapasite": 159.1644620556518,
+      "poi_otobus_duragi": 26.717976557230113,
+      "poi_yesil_alan": 42.84913057774744,
+      "poi_gunluk_hizmet": 127.98410688740145,
+      "poi_sosyal_kulturel": 120.64446300564475
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 92.15087774596513
+  },
+  "Ballıca Mahallesi": {
+    "ilce_adi": "Pendik",
+    "avg_times": {
+      "poi_gida": 76.07488785054407,
+      "poi_saglik": 135.74857349218937,
+      "poi_egitim": 76.41981665454851,
+      "yuksek_kapasite": 196.8396218491556,
+      "poi_otobus_duragi": 35.371014780225075,
+      "poi_yesil_alan": 70.53901088474318,
+      "poi_gunluk_hizmet": 146.3128782846034,
+      "poi_sosyal_kulturel": 140.47979826455156
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 135.74857349218937
+  }
+}

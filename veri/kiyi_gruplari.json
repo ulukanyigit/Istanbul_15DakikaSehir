@@ -1,0 +1,3858 @@
+{
+  "Şile__Kadıköy Mahallesi": {
+    "mesafe_m": 2865,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şile__Çelebi Mahallesi": {
+    "mesafe_m": 5339,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sancaktepe__Paşaköy Mahallesi": {
+    "mesafe_m": 18288,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Fatih__Ayvansaray Mahallesi": {
+    "mesafe_m": 346,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Balat Mahallesi": {
+    "mesafe_m": 304,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Derviş Ali Mahallesi": {
+    "mesafe_m": 824,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Atikali Mahallesi": {
+    "mesafe_m": 828,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Yavuz Sultan Selim Mahallesi": {
+    "mesafe_m": 288,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Karagümrük Mahallesi": {
+    "mesafe_m": 1481,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Hırka-i Şerif Mahallesi": {
+    "mesafe_m": 1404,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Topkapı Mahallesi": {
+    "mesafe_m": 2021,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Ataşehir__İçerenköy Mahallesi": {
+    "mesafe_m": 2611,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Üsküdar__Cumhuriyet Mahallesi": {
+    "mesafe_m": 4790,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Üsküdar__Ünalan Mahallesi": {
+    "mesafe_m": 3370,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Üsküdar__Bulgurlu Mahallesi": {
+    "mesafe_m": 4027,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Üsküdar__Kısıklı Mahallesi": {
+    "mesafe_m": 3034,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Arnavutköy__Yunus Emre Mahallesi": {
+    "mesafe_m": 13386,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Atatürk Mahallesi": {
+    "mesafe_m": 12291,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Anadolu Mahallesi": {
+    "mesafe_m": 13267,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Hicret Mahallesi": {
+    "mesafe_m": 11544,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Bolluca Mahallesi": {
+    "mesafe_m": 8621,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Mavigöl Mahallesi": {
+    "mesafe_m": 10458,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Silivri__Gümüşyaka Mahallesi": {
+    "mesafe_m": 2150,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Bahçelievler__Bahçelievler Mahallesi": {
+    "mesafe_m": 3100,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Bahçelievler__Siyavuşpaşa Mahallesi": {
+    "mesafe_m": 3058,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Fatih__Şehremini Mahallesi": {
+    "mesafe_m": 1423,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Bakırköy__Basınköy Mahallesi": {
+    "mesafe_m": 547,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Mevlanakapı Mahallesi": {
+    "mesafe_m": 1687,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Fatih__Seyyid Ömer Mahallesi": {
+    "mesafe_m": 989,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Silivrikapı Mahallesi": {
+    "mesafe_m": 884,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Sümbül Efendi Mahallesi": {
+    "mesafe_m": 833,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Koca Mustafapaşa Mahallesi": {
+    "mesafe_m": 212,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Yedikule Mahallesi": {
+    "mesafe_m": 373,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Cerrahpaşa Mahallesi": {
+    "mesafe_m": 189,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Haseki Sultan Mahallesi": {
+    "mesafe_m": 900,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Molla Gürani Mahallesi": {
+    "mesafe_m": 1304,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Akşemsettin Mahallesi": {
+    "mesafe_m": 1443,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Ali Kuşçu Mahallesi": {
+    "mesafe_m": 962,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Cibali Mahallesi": {
+    "mesafe_m": 286,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Zeyrek Mahallesi": {
+    "mesafe_m": 807,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__İskenderpaşa Mahallesi": {
+    "mesafe_m": 1284,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Aksaray Mahallesi": {
+    "mesafe_m": 380,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Katip Kasım Mahallesi": {
+    "mesafe_m": 264,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Mesihpaşa Mahallesi": {
+    "mesafe_m": 677,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Kemalpaşa Mahallesi": {
+    "mesafe_m": 1047,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Kalenderhane Mahallesi": {
+    "mesafe_m": 928,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Molla Hüsrev Mahallesi": {
+    "mesafe_m": 745,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Hacı Kadın Mahallesi": {
+    "mesafe_m": 473,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Hoca Gıyasettin Mahallesi": {
+    "mesafe_m": 403,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Yavuz Sinan Mahallesi": {
+    "mesafe_m": 152,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Demirtaş Mahallesi": {
+    "mesafe_m": 212,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Sarıdemir Mahallesi": {
+    "mesafe_m": 40,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Süleymaniye Mahallesi": {
+    "mesafe_m": 651,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Balabanağa Mahallesi": {
+    "mesafe_m": 922,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Nişanca Mahallesi": {
+    "mesafe_m": 361,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Tahtakale Mahallesi": {
+    "mesafe_m": 322,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Rüstempaşa Mahallesi": {
+    "mesafe_m": 151,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Mercan Mahallesi": {
+    "mesafe_m": 583,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Taya Hatun Mahallesi": {
+    "mesafe_m": 677,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Beyazıt Mahallesi": {
+    "mesafe_m": 923,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Mimar Kemalettin Mahallesi": {
+    "mesafe_m": 689,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Saraç İshak Mahallesi": {
+    "mesafe_m": 482,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Mimar Hayrettin Mahallesi": {
+    "mesafe_m": 536,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Muhsine Hatun Mahallesi": {
+    "mesafe_m": 135,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Şehsuvar Bey Mahallesi": {
+    "mesafe_m": 182,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Emin Sinan Mahallesi": {
+    "mesafe_m": 536,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Molla Fenari Mahallesi": {
+    "mesafe_m": 882,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Hobyar Mahallesi": {
+    "mesafe_m": 291,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Sultan Ahmet Mahallesi": {
+    "mesafe_m": 236,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Küçük Ayasofya Mahallesi": {
+    "mesafe_m": 219,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Binbirdirek Mahallesi": {
+    "mesafe_m": 639,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Alemdar Mahallesi": {
+    "mesafe_m": 787,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Hocapaşa Mahallesi": {
+    "mesafe_m": 201,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Cankurtaran Mahallesi": {
+    "mesafe_m": 375,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Sultanbeyli__Necip Fazıl Mahallesi": {
+    "mesafe_m": 7454,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sultanbeyli__Orhangazi Mahallesi": {
+    "mesafe_m": 8565,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sultanbeyli__Yavuz Selim Mahallesi": {
+    "mesafe_m": 8386,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sultanbeyli__Fatih Mahallesi": {
+    "mesafe_m": 9120,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sultanbeyli__Mehmet Akif Mahallesi": {
+    "mesafe_m": 9632,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sultanbeyli__Abdurrahmangazi Mahallesi": {
+    "mesafe_m": 9629,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sultanbeyli__Hasanpaşa Mahallesi": {
+    "mesafe_m": 10089,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sultanbeyli__Akşemsettin Mahallesi": {
+    "mesafe_m": 9437,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sultanbeyli__Mecidiye Mahallesi": {
+    "mesafe_m": 10521,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sultanbeyli__Turgut Reis Mahallesi": {
+    "mesafe_m": 10859,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sultanbeyli__Adil Mahallesi": {
+    "mesafe_m": 11726,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sultanbeyli__Battalgazi Mahallesi": {
+    "mesafe_m": 12735,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sultanbeyli__Mimar Sinan Mahallesi": {
+    "mesafe_m": 13768,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sultanbeyli__Ahmet Yesevi Mahallesi": {
+    "mesafe_m": 11337,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Küçükçekmece__Fevzi Çakmak Mahallesi": {
+    "mesafe_m": 2606,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Küçükçekmece__Cennet Mahallesi": {
+    "mesafe_m": 635,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Küçükçekmece__Yeni Mahalle Mahallesi": {
+    "mesafe_m": 913,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Küçükçekmece__Yeşilova Mahallesi": {
+    "mesafe_m": 1247,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Küçükçekmece__Gültepe Mahallesi": {
+    "mesafe_m": 1799,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Küçükçekmece__Beşyol Mahallesi": {
+    "mesafe_m": 1963,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Küçükçekmece__Kartaltepe Mahallesi": {
+    "mesafe_m": 3209,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Küçükçekmece__Kemalpaşa Mahallesi": {
+    "mesafe_m": 2356,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Küçükçekmece__Sultan Murat Mahallesi": {
+    "mesafe_m": 1935,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Küçükçekmece__Cumhuriyet Mahallesi": {
+    "mesafe_m": 1293,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Küçükçekmece__Tevfikbey Mahallesi": {
+    "mesafe_m": 3430,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Küçükçekmece__Kanarya Mahallesi": {
+    "mesafe_m": 2516,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Küçükçekmece__Söğütlü Çeşme Mahallesi": {
+    "mesafe_m": 3679,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Küçükçekmece__İnönü Mahallesi": {
+    "mesafe_m": 4334,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Küçükçekmece__İstasyon Mahallesi": {
+    "mesafe_m": 3747,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Küçükçekmece__Halkalı Merkez Mahallesi": {
+    "mesafe_m": 5361,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Küçükçekmece__Yarımburgaz Mahallesi": {
+    "mesafe_m": 5443,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Küçükçekmece__Fatih Mahallesi": {
+    "mesafe_m": 219,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Küçükçekmece__Atakent Mahallesi": {
+    "mesafe_m": 6616,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Küçükçekmece__Atatürk Mahallesi": {
+    "mesafe_m": 7617,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Küçükçekmece__Mehmet Akif Mahallesi": {
+    "mesafe_m": 8020,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Zeytinburnu__Maltepe Mahallesi": {
+    "mesafe_m": 3228,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Zeytinburnu__Merkezefendi Mahallesi": {
+    "mesafe_m": 2217,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Zeytinburnu__Seyitnizam Mahallesi": {
+    "mesafe_m": 2306,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Zeytinburnu__Telsiz Mahallesi": {
+    "mesafe_m": 1418,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Zeytinburnu__Beştelsiz Mahallesi": {
+    "mesafe_m": 1527,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Zeytinburnu__Çırpıcı Mahallesi": {
+    "mesafe_m": 2037,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Zeytinburnu__Kazlıçeşme Mahallesi": {
+    "mesafe_m": 488,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Zeytinburnu__Yenidoğan Mahallesi": {
+    "mesafe_m": 587,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Zeytinburnu__Gökalp Mahallesi": {
+    "mesafe_m": 853,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Zeytinburnu__Nuripaşa Mahallesi": {
+    "mesafe_m": 789,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Zeytinburnu__Yeşiltepe Mahallesi": {
+    "mesafe_m": 1181,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Zeytinburnu__Sümer Mahallesi": {
+    "mesafe_m": 756,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Zeytinburnu__Veliefendi Mahallesi": {
+    "mesafe_m": 1638,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beyoğlu__Bereketzade Mahallesi": {
+    "mesafe_m": 388,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Emekyemez Mahallesi": {
+    "mesafe_m": 264,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Kemankeş Karamustafa Paşa Mahallesi": {
+    "mesafe_m": 106,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Arap Cami Mahallesi": {
+    "mesafe_m": 157,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Şahkulu Mahallesi": {
+    "mesafe_m": 626,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Hacımimi Mahallesi": {
+    "mesafe_m": 359,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Müeyyedzade Mahallesi": {
+    "mesafe_m": 323,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Kılıçali Paşa Mahallesi": {
+    "mesafe_m": 219,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Firuzağa Mahallesi": {
+    "mesafe_m": 543,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Tomtom Mahallesi": {
+    "mesafe_m": 685,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Asmalı Mescit Mahallesi": {
+    "mesafe_m": 684,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Evliya Çelebi Mahallesi": {
+    "mesafe_m": 519,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Bedrettin Mahallesi": {
+    "mesafe_m": 132,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Katip Mustafa Çelebi Mahallesi": {
+    "mesafe_m": 708,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Cihangir Mahallesi": {
+    "mesafe_m": 459,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Gümüşsuyu Mahallesi": {
+    "mesafe_m": 520,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Ömer Avni Mahallesi": {
+    "mesafe_m": 150,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Pürtelaş Hasan Efendi Mahallesi": {
+    "mesafe_m": 173,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Yenişehir Mahallesi": {
+    "mesafe_m": 1544,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beyoğlu__Bostan Mahallesi": {
+    "mesafe_m": 1231,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Kalyoncu Kulluğu Mahallesi": {
+    "mesafe_m": 1044,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Çukur Mahallesi": {
+    "mesafe_m": 1218,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Bülbül Mahallesi": {
+    "mesafe_m": 1247,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Kocatepe Mahallesi": {
+    "mesafe_m": 1029,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Şehit Muhtar Mahallesi": {
+    "mesafe_m": 939,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Hüseyinağa Mahallesi": {
+    "mesafe_m": 1053,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Kamer Hatun Mahallesi": {
+    "mesafe_m": 888,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Yahya Kahya Mahallesi": {
+    "mesafe_m": 582,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Çatma Mescit Mahallesi": {
+    "mesafe_m": 494,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Kuloğlu Mahallesi": {
+    "mesafe_m": 797,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Kadı Mehmet Efendi Mahallesi": {
+    "mesafe_m": 241,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Camiikebir Mahallesi": {
+    "mesafe_m": 123,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Küçük Piyale Mahallesi": {
+    "mesafe_m": 653,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__İstiklal Mahallesi": {
+    "mesafe_m": 1112,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Hacıahmet Mahallesi": {
+    "mesafe_m": 1411,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Sururi Mehmet Efendi Mahallesi": {
+    "mesafe_m": 847,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Kaptanpaşa Mahallesi": {
+    "mesafe_m": 966,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Keçeci Piri Mahallesi": {
+    "mesafe_m": 471,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Kulaksız Mahallesi": {
+    "mesafe_m": 444,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Sütlüce Mahallesi": {
+    "mesafe_m": 348,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Halıcıoğlu Mahallesi": {
+    "mesafe_m": 672,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Piri Paşa Mahallesi": {
+    "mesafe_m": 388,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Örnektepe Mahallesi": {
+    "mesafe_m": 251,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Fetihtepe Mahallesi": {
+    "mesafe_m": 1012,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beyoğlu__Piyalepaşa Mahallesi": {
+    "mesafe_m": 1350,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Fatih__Sururi Mahallesi": {
+    "mesafe_m": 574,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Sultanbeyli__Hamidiye Mahallesi": {
+    "mesafe_m": 9638,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Tuzla__Aydınlı Mahallesi": {
+    "mesafe_m": 4785,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Tuzla__Mescit Mahallesi": {
+    "mesafe_m": 6449,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Tuzla__Orhanlı Mahallesi": {
+    "mesafe_m": 7417,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Tuzla__Anadolu Mahallesi": {
+    "mesafe_m": 8941,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Tuzla__Fatih Mahallesi": {
+    "mesafe_m": 9335,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Tuzla__Tepeören Mahallesi": {
+    "mesafe_m": 11504,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Tuzla__Orta Mahallesi": {
+    "mesafe_m": 9144,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Tuzla__Akfırat Mahallesi": {
+    "mesafe_m": 15356,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Tuzla__Şifa Mahallesi": {
+    "mesafe_m": 2512,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Tuzla__Mimar Sinan Mahallesi": {
+    "mesafe_m": 3742,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Tuzla__İstasyon Mahallesi": {
+    "mesafe_m": 767,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Tuzla__Cami Mahallesi": {
+    "mesafe_m": 307,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Tuzla__Yayla Mahallesi": {
+    "mesafe_m": 1931,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Tuzla__Postane Mahallesi": {
+    "mesafe_m": 650,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Tuzla__Evliya Çelebi Mahallesi": {
+    "mesafe_m": 229,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Tuzla__İçmeler Mahallesi": {
+    "mesafe_m": 1181,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Tuzla__Aydıntepe Mahallesi": {
+    "mesafe_m": 1222,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Kâğıthane__Çağlayan Mahallesi": {
+    "mesafe_m": 3124,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Esenyurt__Akşemseddin Mahallesi": {
+    "mesafe_m": 4967,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Pendik__Ramazanoğlu Mahallesi": {
+    "mesafe_m": 4128,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kâğıthane__Yeşilce Mahallesi": {
+    "mesafe_m": 4182,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Bağcılar__Güneşli Mahallesi": {
+    "mesafe_m": 7202,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Bağcılar__Bağlar Mahallesi": {
+    "mesafe_m": 5869,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sultangazi__Zübeyde Hanım Mahallesi": {
+    "mesafe_m": 5744,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sultangazi__Gazi Mahallesi": {
+    "mesafe_m": 5970,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sultangazi__Yunus Emre Mahallesi": {
+    "mesafe_m": 5281,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Avcılar__Firuzköy Mahallesi": {
+    "mesafe_m": 5831,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Kadıköy__Kozyatağı Mahallesi": {
+    "mesafe_m": 1656,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Ataşehir__Küçükbakkalköy Mahallesi": {
+    "mesafe_m": 3936,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Bayrampaşa__Vatan Mahallesi": {
+    "mesafe_m": 2956,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Pendik__Çınardere Mahallesi": {
+    "mesafe_m": 2371,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Pendik__Göçbeyli Mahallesi": {
+    "mesafe_m": 21442,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Bucaklı Mahallesi": {
+    "mesafe_m": 1655,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şile__Geredeli Mahallesi": {
+    "mesafe_m": 6741,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Göçe Mahallesi": {
+    "mesafe_m": 2928,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şile__Ağva Merkez Mahallesi": {
+    "mesafe_m": 595,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Şile__Kurfallı Mahallesi": {
+    "mesafe_m": 1130,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Şile__İsaköy Mahallesi": {
+    "mesafe_m": 3017,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şile__Soğullu Mahallesi": {
+    "mesafe_m": 8180,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Kalem Mahallesi": {
+    "mesafe_m": 8624,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Çataklı Mahallesi": {
+    "mesafe_m": 10444,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Göksu Mahallesi": {
+    "mesafe_m": 7295,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Gökmaşlı Mahallesi": {
+    "mesafe_m": 4346,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şile__Şuayipli Mahallesi": {
+    "mesafe_m": 1613,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şile__Hacıllı Mahallesi": {
+    "mesafe_m": 12113,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Bozgoca Mahallesi": {
+    "mesafe_m": 2084,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şile__Karacaköy Mahallesi": {
+    "mesafe_m": 2107,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şile__İmrenli Mahallesi": {
+    "mesafe_m": 1824,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kâğıthane__Mehmet Akif Ersoy Mahallesi": {
+    "mesafe_m": 693,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Şile__Sortullu Mahallesi": {
+    "mesafe_m": 10811,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Karabeyli Mahallesi": {
+    "mesafe_m": 5130,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Akçakese Mahallesi": {
+    "mesafe_m": 2158,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şile__Kabakoz Mahallesi": {
+    "mesafe_m": 2227,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şile__Balibey Mahallesi": {
+    "mesafe_m": 555,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Şile__Hacı Kasım Mahallesi": {
+    "mesafe_m": 31,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Şile__Çavuş Mahallesi": {
+    "mesafe_m": 1164,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Şile__İmrendere Mahallesi": {
+    "mesafe_m": 3616,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şile__Ağaçdere Mahallesi": {
+    "mesafe_m": 12961,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Osmanköy Mahallesi": {
+    "mesafe_m": 8714,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Yeniköy Mahallesi": {
+    "mesafe_m": 6073,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Yaylalı Mahallesi": {
+    "mesafe_m": 7787,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Çayırbaşı Mahallesi": {
+    "mesafe_m": 2174,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Pendik__Ahmet Yesevi Mahallesi": {
+    "mesafe_m": 2351,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Pendik__Fatih Mahallesi": {
+    "mesafe_m": 1813,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şile__Kumbaba Mahallesi": {
+    "mesafe_m": 588,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Şile__Ahmetli Mahallesi": {
+    "mesafe_m": 2720,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şile__Meşrutiyet Mahallesi": {
+    "mesafe_m": 1456,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Şile__Çengilli Mahallesi": {
+    "mesafe_m": 16990,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Hasanlı Mahallesi": {
+    "mesafe_m": 14817,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Yazımanayır Mahallesi": {
+    "mesafe_m": 11195,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Teke Mahallesi": {
+    "mesafe_m": 12480,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Yaka Mahallesi": {
+    "mesafe_m": 18531,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Değirmen Çayırı Mahallesi": {
+    "mesafe_m": 20436,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Darlık Mahallesi": {
+    "mesafe_m": 12937,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Oruçoğlu Mahallesi": {
+    "mesafe_m": 13992,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Ulupelit Mahallesi": {
+    "mesafe_m": 10266,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Karamandere Mahallesi": {
+    "mesafe_m": 6457,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Ovacık Mahallesi": {
+    "mesafe_m": 6812,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Korucu Mahallesi": {
+    "mesafe_m": 6096,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Satmazlı Mahallesi": {
+    "mesafe_m": 5194,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Erenler Mahallesi": {
+    "mesafe_m": 8312,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Pendik__Esenyalı Mahallesi": {
+    "mesafe_m": 811,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Pendik__Orhangazi Mahallesi": {
+    "mesafe_m": 1470,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Pendik__Güzelyalı Mahallesi": {
+    "mesafe_m": 480,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Pendik__Kaynarca Mahallesi": {
+    "mesafe_m": 257,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Pendik__Doğu Mahallesi": {
+    "mesafe_m": 481,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Pendik__Batı Mahallesi": {
+    "mesafe_m": 356,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Pendik__Yeşilbağlar Mahallesi": {
+    "mesafe_m": 1893,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Pendik__Sapan Bağları Mahallesi": {
+    "mesafe_m": 896,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Pendik__Yeni Mahallesi": {
+    "mesafe_m": 1159,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Pendik__Bahçelievler Mahallesi": {
+    "mesafe_m": 1204,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Pendik__Çamçeşme Mahallesi": {
+    "mesafe_m": 1392,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Pendik__Kavakpınar Mahallesi": {
+    "mesafe_m": 2577,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Pendik__Esenler Mahallesi": {
+    "mesafe_m": 2456,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Pendik__Fevzi Çakmak Mahallesi": {
+    "mesafe_m": 1771,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Pendik__Dumlupınar Mahallesi": {
+    "mesafe_m": 1855,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Pendik__Sanayi Mahallesi": {
+    "mesafe_m": 5649,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Pendik__Güllü Bağlar Mahallesi": {
+    "mesafe_m": 3556,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Pendik__Şeyhli Mahallesi": {
+    "mesafe_m": 5083,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Pendik__Orta Mahallesi": {
+    "mesafe_m": 1705,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Pendik__Velibaba Mahallesi": {
+    "mesafe_m": 3796,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Pendik__Ertuğrul Gazi Mahallesi": {
+    "mesafe_m": 5348,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Pendik__Yayalar Mahallesi": {
+    "mesafe_m": 4107,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Pendik__Sülüntepe Mahallesi": {
+    "mesafe_m": 5342,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Kartal__Orhantepe Mahallesi": {
+    "mesafe_m": 593,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Kartal__Kordonboyu Mahallesi": {
+    "mesafe_m": 237,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Kartal__Atalar Mahallesi": {
+    "mesafe_m": 1120,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Kartal__Cevizli Mahallesi": {
+    "mesafe_m": 2067,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kartal__Yakacık Çarşı Mahallesi": {
+    "mesafe_m": 4767,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kartal__Petrol İş Mahallesi": {
+    "mesafe_m": 811,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Kartal__Esentepe Mahallesi": {
+    "mesafe_m": 2167,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kartal__Yukarı Mahallesi": {
+    "mesafe_m": 571,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Kartal__Karlıktepe Mahallesi": {
+    "mesafe_m": 1135,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Kartal__Çavuşoğlu Mahallesi": {
+    "mesafe_m": 928,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Kartal__Yunus Mahallesi": {
+    "mesafe_m": 1033,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Kartal__Topselvi Mahalesi": {
+    "mesafe_m": 1972,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kartal__Yalı Mahallesi": {
+    "mesafe_m": 1822,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kartal__Cumhuriyet Mahallesi": {
+    "mesafe_m": 2888,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kartal__Orta Mahallesi": {
+    "mesafe_m": 3210,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kartal__Soğanlık Yeni Mahallesi": {
+    "mesafe_m": 3180,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kartal__Gümüşpınar Mahallesi": {
+    "mesafe_m": 4109,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kartal__Hürriyet Mahallesi": {
+    "mesafe_m": 3180,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kartal__Uğur Mumcu Mahallesi": {
+    "mesafe_m": 5559,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Kartal__Yakacık Yeni Mahallesi": {
+    "mesafe_m": 6449,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Kadıköy__Bostancı Mahallesi": {
+    "mesafe_m": 694,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Kadıköy__Suadiye Mahallesi": {
+    "mesafe_m": 601,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Kadıköy__Rasimpaşa Mahallesi": {
+    "mesafe_m": 304,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Ataşehir__Ferhatpaşa Mahallesi": {
+    "mesafe_m": 7727,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ataşehir__Fetih Mahallesi": {
+    "mesafe_m": 4148,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Ataşehir__Kayışdağı Mahallesi": {
+    "mesafe_m": 5325,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ataşehir__Yenişehir Mahallesi": {
+    "mesafe_m": 6174,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ataşehir__İnönü Mahallesi": {
+    "mesafe_m": 4461,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Avcılar__Ambarlı Mahallesi": {
+    "mesafe_m": 382,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Avcılar__Tahtakale Mahallesi": {
+    "mesafe_m": 10059,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Beylikdüzü__Gürpınar Mahallesi": {
+    "mesafe_m": 489,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Çekmeköy__Taşdelen Mahallesi": {
+    "mesafe_m": 13360,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Beylikdüzü__Yakuplu Mahallesi": {
+    "mesafe_m": 2125,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beşiktaş__Vişnezade Mahallesi": {
+    "mesafe_m": 385,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Ümraniye__Şerifali Mahallesi": {
+    "mesafe_m": 6936,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ümraniye__Yukarı Dudullu Mahallesi": {
+    "mesafe_m": 8230,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Güngören__Haznedar Mahallesi": {
+    "mesafe_m": 3780,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Esenler__Çifte Havuzlar Mahallesi": {
+    "mesafe_m": 4395,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Büyükçekmece__Ahmediye Mahallesi": {
+    "mesafe_m": 8142,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenler__Davutpaşa Mahallesi": {
+    "mesafe_m": 4195,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Esenler__Namık Kemal Mahallesi": {
+    "mesafe_m": 3907,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Esenler__Yavuz Selim Mahallesi": {
+    "mesafe_m": 4120,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şişli__Harbiye Mahallesi": {
+    "mesafe_m": 989,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Şişli__İnönü Mahallesi": {
+    "mesafe_m": 1166,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Şişli__Ergenekon Mahallesi": {
+    "mesafe_m": 1470,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Şişli__Eskişehir Mahallesi": {
+    "mesafe_m": 1529,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şişli__Bozkurt Mahallesi": {
+    "mesafe_m": 1711,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şişli__Feriköy Mahallesi": {
+    "mesafe_m": 1916,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şişli__Mahmut Şevket Paşa Mahallesi": {
+    "mesafe_m": 1520,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şişli__Halil Rıfat Paşa Mahallesi": {
+    "mesafe_m": 1705,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şişli__Kaptanpaşa Mahallesi": {
+    "mesafe_m": 2146,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şişli__Halide Edip Adıvar Mahallesi": {
+    "mesafe_m": 2430,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şişli__Paşa Mahallesi": {
+    "mesafe_m": 2089,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şişli__Duatepe Mahallesi": {
+    "mesafe_m": 2222,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şişli__Yayla Mahallesi": {
+    "mesafe_m": 2020,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şişli__İzzetpaşa Mahallesi": {
+    "mesafe_m": 3230,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şişli__Merkez Mahallesi": {
+    "mesafe_m": 3038,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şişli__Cumhuriyet Mahallesi": {
+    "mesafe_m": 2382,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şişli__19 Mayıs Mahallesi": {
+    "mesafe_m": 2456,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şişli__Halaskargazi Mahallesi": {
+    "mesafe_m": 1692,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şişli__Meşrutiyet Mahallesi": {
+    "mesafe_m": 1987,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şişli__Teşvikiye Mahallesi": {
+    "mesafe_m": 1479,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Şişli__Fulya Mahallesi": {
+    "mesafe_m": 2435,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şişli__Esentepe Mahallesi": {
+    "mesafe_m": 2780,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şişli__Mecidiyeköy Mahallesi": {
+    "mesafe_m": 3334,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şişli__Gülbahar Mahallesi": {
+    "mesafe_m": 3365,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beşiktaş__Muradiye Mahallesi": {
+    "mesafe_m": 1014,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beşiktaş__Türkali Mahallesi": {
+    "mesafe_m": 829,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beşiktaş__Sinanpaşa Mahallesi": {
+    "mesafe_m": 248,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beşiktaş__Cihannüma Mahallesi": {
+    "mesafe_m": 604,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beşiktaş__Abbasağa Mahallesi": {
+    "mesafe_m": 944,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beşiktaş__Gayrettepe Mahallesi": {
+    "mesafe_m": 2196,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beşiktaş__Balmumcu Mahallesi": {
+    "mesafe_m": 1586,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beşiktaş__Dikilitaş Mahallesi": {
+    "mesafe_m": 1583,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beşiktaş__Yıldız Mahallesi": {
+    "mesafe_m": 479,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beşiktaş__Mecidiye Mahallesi": {
+    "mesafe_m": 741,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beşiktaş__Ortaköy Mahallesi": {
+    "mesafe_m": 603,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beşiktaş__Levazım Mahallesi": {
+    "mesafe_m": 1487,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beşiktaş__Ulus Mahallesi": {
+    "mesafe_m": 985,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beşiktaş__Nisbetiye Mahallesi": {
+    "mesafe_m": 1745,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beşiktaş__Kültür Mahallesi": {
+    "mesafe_m": 977,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beşiktaş__Arnavutköy Mahallesi": {
+    "mesafe_m": 181,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beşiktaş__Kuruçeşme Mahallesi": {
+    "mesafe_m": 287,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beşiktaş__Konaklar Mahallesi": {
+    "mesafe_m": 3115,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beşiktaş__Levent Mahallesi": {
+    "mesafe_m": 2343,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beşiktaş__Akat Mahallesi": {
+    "mesafe_m": 1775,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beşiktaş__Bebek Mahallesi": {
+    "mesafe_m": 121,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beşiktaş__Etiler Mahallesi": {
+    "mesafe_m": 1013,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Sarıyer__Rumelihisarı Mahallesi": {
+    "mesafe_m": 571,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Sarıyer__Baltalimanı Mahallesi": {
+    "mesafe_m": 518,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Sarıyer__Fatih Sultan Mehmet Mahallesi": {
+    "mesafe_m": 1511,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Sarıyer__Emirgan Mahallesi": {
+    "mesafe_m": 460,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Sarıyer__Reşitpaşa Mahallesi": {
+    "mesafe_m": 1871,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kâğıthane__Talatpaşa Mahallesi": {
+    "mesafe_m": 1268,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Kâğıthane__Merkez Mahallesi": {
+    "mesafe_m": 2416,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kâğıthane__Gürsel Mahallesi": {
+    "mesafe_m": 2167,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kâğıthane__Nurtepe Mahallesi": {
+    "mesafe_m": 1627,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Eyüpsultan__Emniyettepe Mahallesi": {
+    "mesafe_m": 470,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Eyüpsultan__Güzeltepe Mahallesi": {
+    "mesafe_m": 2092,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Eyüpsultan__Alibeyköy Mahallesi": {
+    "mesafe_m": 1740,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Pendik__Çamlık Mahallesi": {
+    "mesafe_m": 6500,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Kâğıthane__Hamidiye Mahallesi": {
+    "mesafe_m": 4059,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kâğıthane__Seyrantepe Mahallesi": {
+    "mesafe_m": 4964,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kâğıthane__Sultan Selim Mahallesi": {
+    "mesafe_m": 4180,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kâğıthane__Şirintepe Mahallesi": {
+    "mesafe_m": 4489,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kâğıthane__Emniyetevleri Mahallesi": {
+    "mesafe_m": 3522,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kâğıthane__Çeliktepe Mahallesi": {
+    "mesafe_m": 3803,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kâğıthane__Ortabayır Mahallesi": {
+    "mesafe_m": 3379,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kâğıthane__Telsizler Mahallesi": {
+    "mesafe_m": 3835,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kâğıthane__Gültepe Mahallesi": {
+    "mesafe_m": 4137,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kâğıthane__Harmantepe Mahallesi": {
+    "mesafe_m": 4071,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kâğıthane__Yahya Kemal Mahallesi": {
+    "mesafe_m": 3994,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kâğıthane__Hürriyet Mahallesi": {
+    "mesafe_m": 3273,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Pendik__Yenişehir Mahallesi": {
+    "mesafe_m": 8243,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Bayrampaşa__Orta Mahallesi": {
+    "mesafe_m": 2329,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Bayrampaşa__Yenidoğan Mahallesi": {
+    "mesafe_m": 2090,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Bayrampaşa__Terazidere Mahallesi": {
+    "mesafe_m": 3430,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Bayrampaşa__Altıntepsi Mahallesi": {
+    "mesafe_m": 3523,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Bayrampaşa__İsmet Paşa Mahallesi": {
+    "mesafe_m": 2588,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Bayrampaşa__Muratpaşa Mahallesi": {
+    "mesafe_m": 2386,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Bayrampaşa__Kartaltepe Mahallesi": {
+    "mesafe_m": 2954,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Bayrampaşa__Cevatpaşa Mahallesi": {
+    "mesafe_m": 4910,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Bayrampaşa__Yıldırım Mahallesi": {
+    "mesafe_m": 3955,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Bayrampaşa__Kocatepe Mahallesi": {
+    "mesafe_m": 3565,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Eyüpsultan__Defterdar Mahallesi": {
+    "mesafe_m": 774,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Eyüpsultan__Nişancı Mahallesi": {
+    "mesafe_m": 505,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Eyüpsultan__Merkez Mahallesi": {
+    "mesafe_m": 57,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Eyüpsultan__Silahtarağa Mahallesi": {
+    "mesafe_m": 362,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Eyüpsultan__İslambey Mahallesi": {
+    "mesafe_m": 597,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Eyüpsultan__Düğmeciler Mahallesi": {
+    "mesafe_m": 954,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Eyüpsultan__Rami Cuma Mahallesi": {
+    "mesafe_m": 1080,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Eyüpsultan__Topçular Mahallesi": {
+    "mesafe_m": 1507,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Eyüpsultan__Rami Yeni Mahallesi": {
+    "mesafe_m": 1549,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Eyüpsultan__Sakarya Mahallesi": {
+    "mesafe_m": 354,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Eyüpsultan__Esentepe Mahallesi": {
+    "mesafe_m": 723,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Eyüpsultan__Karadolap Mahallesi": {
+    "mesafe_m": 1405,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Eyüpsultan__Yeşilpınar Mahallesi": {
+    "mesafe_m": 2181,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Eyüpsultan__Çırçır Mahallesi": {
+    "mesafe_m": 1977,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Eyüpsultan__Akşemsettin Mahallesi": {
+    "mesafe_m": 2833,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Gaziosmanpaşa__Yıldıztabya Mahallesi": {
+    "mesafe_m": 1229,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Gaziosmanpaşa__Pazariçi Mahallesi": {
+    "mesafe_m": 620,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Gaziosmanpaşa__Karlıtepe Mahallesi": {
+    "mesafe_m": 888,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Gaziosmanpaşa__Yenidoğan Mahallesi": {
+    "mesafe_m": 1379,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Maltepe__Altıntepe Mahallesi": {
+    "mesafe_m": 759,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Gaziosmanpaşa__Sarıgöl Mahallesi": {
+    "mesafe_m": 1629,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Gaziosmanpaşa__Merkez Mahallesi": {
+    "mesafe_m": 2207,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Gaziosmanpaşa__Bağlarbaşı Mahallesi": {
+    "mesafe_m": 2306,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Gaziosmanpaşa__Karadeniz Mahallesi": {
+    "mesafe_m": 5411,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Gaziosmanpaşa__Barbaros Hayrettin Paşa Mahallesi": {
+    "mesafe_m": 4540,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Gaziosmanpaşa__Yeni Mahalle Mahallesi": {
+    "mesafe_m": 3903,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Gaziosmanpaşa__Hürriyet Mahallesi": {
+    "mesafe_m": 3504,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Gaziosmanpaşa__Şemsipaşa Mahallesi": {
+    "mesafe_m": 2948,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Gaziosmanpaşa__Karayolları Mahallesi": {
+    "mesafe_m": 4461,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Gaziosmanpaşa__Mevlana Mahallesi": {
+    "mesafe_m": 3599,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Gaziosmanpaşa__Fevzi Çakmak Mahallesi": {
+    "mesafe_m": 3094,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Gaziosmanpaşa__Kazım Karabekir Mahallesi": {
+    "mesafe_m": 3020,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Sultangazi__75. Yıl Mahallesi": {
+    "mesafe_m": 4500,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Sultangazi__Cumhuriyet Mahallesi": {
+    "mesafe_m": 6018,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sultangazi__Esentepe Mahallesi": {
+    "mesafe_m": 6424,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sultangazi__50. Yıl Mahallesi": {
+    "mesafe_m": 6737,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sultangazi__Uğur Mumcu Mahallesi": {
+    "mesafe_m": 7438,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sultangazi__Sultançiftliği Mahallesi": {
+    "mesafe_m": 7966,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sultangazi__İsmetpaşa Mahallesi": {
+    "mesafe_m": 8950,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Başakşehir__Malkoçoğlu Mahallesi": {
+    "mesafe_m": 10277,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sultangazi__Cebeci Mahallesi": {
+    "mesafe_m": 8339,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sultangazi__Eski Habipler Mahallesi": {
+    "mesafe_m": 11935,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sultangazi__Yayla Mahallesi": {
+    "mesafe_m": 11805,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sultangazi__Habibler Mahallesi": {
+    "mesafe_m": 10536,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Güngören__Abdurrahman Nafiz Gürman Mahallesi": {
+    "mesafe_m": 2787,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Güngören__Mehmet Nesih Özmen Mahallesi": {
+    "mesafe_m": 3580,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Güngören__Tozkoparan Mahallesi": {
+    "mesafe_m": 3405,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Güngören__Sanayi Mahallesi": {
+    "mesafe_m": 4521,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Güngören__Gençosman Mahallesi": {
+    "mesafe_m": 5090,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Güngören__Güven Mahallesi": {
+    "mesafe_m": 3776,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Güngören__Mareşal Çakmak Mahallesi": {
+    "mesafe_m": 4685,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Güngören__Akıncılar Mahallesi": {
+    "mesafe_m": 4251,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Güngören__Güneştepe Mahallesi": {
+    "mesafe_m": 5443,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Güngören__Merkez Mahallesi": {
+    "mesafe_m": 4773,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şile__Karakiraz Mahallesi": {
+    "mesafe_m": 3764,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şile__Kurna Mahallesi": {
+    "mesafe_m": 2712,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Ataşehir__Örnek Mahallesi": {
+    "mesafe_m": 3800,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Ataşehir__Esatpaşa Mahallesi": {
+    "mesafe_m": 4760,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Ataşehir__Yenisahra Mahallesi": {
+    "mesafe_m": 3475,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Ataşehir__Aşıkveysel Mahallesi": {
+    "mesafe_m": 5053,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ataşehir__Mustafa Kemal Mahallesi": {
+    "mesafe_m": 4871,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Ataşehir__Barbaros Mahallesi": {
+    "mesafe_m": 4322,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Ataşehir__Atatürk Mahallesi": {
+    "mesafe_m": 5086,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ataşehir__Mevlana Mahallesi": {
+    "mesafe_m": 6281,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ataşehir__Mimar Sinan Mahallesi": {
+    "mesafe_m": 6481,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ataşehir__Yeni Çamlıca Mahallesi": {
+    "mesafe_m": 7095,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Beylikdüzü__Marmara Mahallesi": {
+    "mesafe_m": 888,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beylikdüzü__Adnan Kahveci Mahallesi": {
+    "mesafe_m": 2598,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beylikdüzü__Dereağzı Mahallesi": {
+    "mesafe_m": 1279,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beylikdüzü__Büyükşehir Mahallesi": {
+    "mesafe_m": 3810,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beylikdüzü__Cumhuriyet Mahallesi": {
+    "mesafe_m": 3259,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şile__Kızılcaköy Mahallesi": {
+    "mesafe_m": 3124,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şile__Sofular Mahallesi": {
+    "mesafe_m": 2484,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şile__Alacalı Mahallesi": {
+    "mesafe_m": 3140,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şile__Doğancılı Mahallesi": {
+    "mesafe_m": 3804,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Şile__Avcıkoru Mahallesi": {
+    "mesafe_m": 8926,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Yeşilvadi Mahallesi": {
+    "mesafe_m": 7421,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Bıçkıdere Mahallesi": {
+    "mesafe_m": 12231,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Kervansaray Mahallesi": {
+    "mesafe_m": 16222,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Esenceli Mahallesi": {
+    "mesafe_m": 16649,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Kömürlük Mahallesi": {
+    "mesafe_m": 12710,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Üvezli Mahallesi": {
+    "mesafe_m": 9220,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Şile__Sahilköy Mahallesi": {
+    "mesafe_m": 3143,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Esenler__Fevzi Çakmak Mahallesi": {
+    "mesafe_m": 4518,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Esenler__Mimar Sinan Mahallesi": {
+    "mesafe_m": 4304,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Esenler__Nine Hatun Mahallesi": {
+    "mesafe_m": 4982,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Esenler__Menderes Mahallesi": {
+    "mesafe_m": 4980,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Esenler__Fatih Mahallesi": {
+    "mesafe_m": 5846,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenler__Kazım Karabekir Mahallesi": {
+    "mesafe_m": 5218,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenler__Tuna Mahallesi": {
+    "mesafe_m": 6139,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenler__Kemer Mahallesi": {
+    "mesafe_m": 4561,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Esenler__Birlik Mahallesi": {
+    "mesafe_m": 5437,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenler__Atışalanı Mahallesi": {
+    "mesafe_m": 5504,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenler__Turgut Reis Mahallesi": {
+    "mesafe_m": 6122,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenler__Oruçreis Mahallesi": {
+    "mesafe_m": 7332,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Bağcılar__Yenigün Mahallesi": {
+    "mesafe_m": 5300,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Bağcılar__Merkez Mahallesi": {
+    "mesafe_m": 6058,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Bağcılar__Yıldıztepe Mahallesi": {
+    "mesafe_m": 5523,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Bağcılar__100. Yıl Mahallesi": {
+    "mesafe_m": 7150,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Bağcılar__Mahmutbey Mahallesi": {
+    "mesafe_m": 8601,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Bağcılar__Göztepe Mahallesi": {
+    "mesafe_m": 8235,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Bağcılar__Fatih Mahallesi": {
+    "mesafe_m": 7559,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Bağcılar__Demirkapı Mahallesi": {
+    "mesafe_m": 8180,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Bağcılar__Kemalpaşa Mahallesi": {
+    "mesafe_m": 7009,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Bağcılar__Fevzi Çakmak Mahallesi": {
+    "mesafe_m": 6661,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Bağcılar__15 Temmuz Mahallesi": {
+    "mesafe_m": 6580,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Bağcılar__Yenimahalle Mahallesi": {
+    "mesafe_m": 7622,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Bağcılar__Yavuz Selim Mahallesi": {
+    "mesafe_m": 7009,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Bağcılar__Kirazlı Mahallesi": {
+    "mesafe_m": 6792,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Bağcılar__İnönü Mahallesi": {
+    "mesafe_m": 6144,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Bağcılar__Kâzım Karabekir Mahallesi": {
+    "mesafe_m": 5953,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Bağcılar__Sancaktepe Mahallesi": {
+    "mesafe_m": 6813,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Bağcılar__Çınar Mahallesi": {
+    "mesafe_m": 6160,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Bağcılar__Barbaros Mahallesi": {
+    "mesafe_m": 5833,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Bağcılar__Hürriyet Mahallesi": {
+    "mesafe_m": 6028,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Kadıköy__Osmanağa Mahallesi": {
+    "mesafe_m": 690,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Pendik__Kurna Mahallesi": {
+    "mesafe_m": 12595,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Pendik__Harmandere Mahallesi": {
+    "mesafe_m": 9019,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Pendik__Kurtköy Mahallesi": {
+    "mesafe_m": 6216,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Pendik__Kurtdoğmuş Mahallesi": {
+    "mesafe_m": 17838,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Pendik__Emirli Mahallesi": {
+    "mesafe_m": 15221,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Pendik__Ballıca Mahallesi": {
+    "mesafe_m": 18764,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Bahçelievler__Soğanlı Mahallesi": {
+    "mesafe_m": 4028,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Bahçelievler__Cumhuriyet Mahallesi": {
+    "mesafe_m": 4746,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Bahçelievler__Kocasinan Merkez Mahallesi": {
+    "mesafe_m": 4719,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Bahçelievler__Şirinevler Mahallesi": {
+    "mesafe_m": 2711,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Bahçelievler__Hürriyet Mahallesi": {
+    "mesafe_m": 2955,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Bahçelievler__Zafer Mahallesi": {
+    "mesafe_m": 3666,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Bahçelievler__Yenibosna Merkez Mahallesi": {
+    "mesafe_m": 4627,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Bahçelievler__Çobançeşme Mahallesi": {
+    "mesafe_m": 3702,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Bahçelievler__Fevzi Çakmak Mahallesi": {
+    "mesafe_m": 3190,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Bakırköy__Osmaniye Mahallesi": {
+    "mesafe_m": 1530,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Bakırköy__Kartaltepe Mahallesi": {
+    "mesafe_m": 1352,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Bakırköy__Zuhuratbaba Mahallesi": {
+    "mesafe_m": 1646,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Bakırköy__Yenimahalle Mahallesi": {
+    "mesafe_m": 438,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Bakırköy__Cevizlik Mahallesi": {
+    "mesafe_m": 378,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Bakırköy__Sakızağacı Mahallesi": {
+    "mesafe_m": 172,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Bakırköy__Zeytinlik Mahallesi": {
+    "mesafe_m": 444,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Kadıköy__Caferağa Mahallesi": {
+    "mesafe_m": 388,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Kadıköy__Koşuyolu Mahallesi": {
+    "mesafe_m": 1611,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Maltepe__Fındıklı Mahallesi": {
+    "mesafe_m": 3675,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Üsküdar__Selimiye Mahallesi": {
+    "mesafe_m": 459,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Şişli__Kuştepe Mahallesi": {
+    "mesafe_m": 3669,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kadıköy__Hasanpaşa Mahallesi": {
+    "mesafe_m": 1713,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kadıköy__Acıbadem Mahallesi": {
+    "mesafe_m": 1506,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kadıköy__Zühtüpaşa Mahallesi": {
+    "mesafe_m": 564,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Kadıköy__Eğitim Mahallesi": {
+    "mesafe_m": 1445,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Kadıköy__Fikirtepe Mahallesi": {
+    "mesafe_m": 1943,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kadıköy__Feneryolu Mahallesi": {
+    "mesafe_m": 984,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Kadıköy__Fenerbahçe Mahallesi": {
+    "mesafe_m": 362,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Kadıköy__Dumlupınar Mahallesi": {
+    "mesafe_m": 2403,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kadıköy__Göztepe Mahallesi": {
+    "mesafe_m": 1357,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Kadıköy__Merdivenköy Mahallesi": {
+    "mesafe_m": 2580,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kadıköy__Caddebostan Mahallesi": {
+    "mesafe_m": 486,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Kadıköy__Sahrayıcedit Mahallesi": {
+    "mesafe_m": 2599,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kadıköy__19 Mayıs Mahallesi": {
+    "mesafe_m": 2168,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Kadıköy__Erenköy Mahallesi": {
+    "mesafe_m": 1234,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Maltepe__Küçükyalı Merkez Mahallesi": {
+    "mesafe_m": 668,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Maltepe__Aydınevler Mahallesi": {
+    "mesafe_m": 1812,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Maltepe__Başıbüyük Mahallesi": {
+    "mesafe_m": 3975,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Maltepe__Büyükbakkalköy Mahallesi": {
+    "mesafe_m": 6235,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Maltepe__Çınar Mahallesi": {
+    "mesafe_m": 623,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Maltepe__İdealtepe Mahallesi": {
+    "mesafe_m": 716,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Maltepe__Yalı Mahallesi": {
+    "mesafe_m": 195,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Maltepe__Feyzullah Mahallesi": {
+    "mesafe_m": 685,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Maltepe__Altayçeşme Mahallesi": {
+    "mesafe_m": 1225,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Maltepe__Girne Mahallesi": {
+    "mesafe_m": 2065,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Maltepe__Zümrütevler Mahallesi": {
+    "mesafe_m": 3148,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Maltepe__Bağlarbaşı Mahallesi": {
+    "mesafe_m": 1276,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Maltepe__Gülensu Mahallesi": {
+    "mesafe_m": 3597,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Maltepe__Cevizli Mahallesi": {
+    "mesafe_m": 1830,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Maltepe__Esenkent Mahallesi": {
+    "mesafe_m": 3195,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Maltepe__Gülsuyu Mahallesi": {
+    "mesafe_m": 2844,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beylikdüzü__Barış Mahallesi": {
+    "mesafe_m": 3926,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beylikdüzü__Sahil Mahallesi": {
+    "mesafe_m": 650,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beylikdüzü__Kavaklı Mahallesi": {
+    "mesafe_m": 1981,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Arnavutköy__Şamlar Mahallesi": {
+    "mesafe_m": 14960,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Avcılar__Denizköşkler Mahallesi": {
+    "mesafe_m": 434,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Bakırköy__Ataköy 1. Kısım Mahallesi": {
+    "mesafe_m": 323,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Bakırköy__Ataköy 3-4-11. Kısım Mahallesi": {
+    "mesafe_m": 973,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Bakırköy__Ataköy 2-5-6. Kısım Mahallesi": {
+    "mesafe_m": 315,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Bakırköy__Ataköy 7-8-9-10. Kısım Mahallesi": {
+    "mesafe_m": 1579,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Bakırköy__Yeşilköy Mahallesi": {
+    "mesafe_m": 2067,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Bakırköy__Yeşilyurt Mahallesi": {
+    "mesafe_m": 398,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Bakırköy__Şenlikköy Mahallesi": {
+    "mesafe_m": 895,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Avcılar__Gümüşpala Mahallesi": {
+    "mesafe_m": 762,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Avcılar__Yeşilkent Mahallesi": {
+    "mesafe_m": 7485,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Avcılar__Üniversite Mahallesi": {
+    "mesafe_m": 2287,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Avcılar__Mustafa Kemal Paşa Mahallesi": {
+    "mesafe_m": 3135,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Avcılar__Merkez Mahallesi": {
+    "mesafe_m": 1243,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Avcılar__Cihangir Mahallesi": {
+    "mesafe_m": 1878,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Çatalca__Muratbey Merkez Mahallesi": {
+    "mesafe_m": 7019,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Büyükçekmece__Celaliye Mahallesi": {
+    "mesafe_m": 2067,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Büyükçekmece__Kamiloba Mahallesi": {
+    "mesafe_m": 2358,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Büyükçekmece__Kumburgaz Mahallesi": {
+    "mesafe_m": 1125,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Büyükçekmece__Yenimahalle Mahallesi": {
+    "mesafe_m": 581,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Büyükçekmece__Bahçelievler Mahallesi": {
+    "mesafe_m": 1561,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Büyükçekmece__Türkoba Mahallesi": {
+    "mesafe_m": 3980,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Büyükçekmece__Güzelce Mahallesi": {
+    "mesafe_m": 1003,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Büyükçekmece__Mimarsinan Mahallesi": {
+    "mesafe_m": 527,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Büyükçekmece__Murat Çesme Mahallesi": {
+    "mesafe_m": 1818,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "__Kınalıada Mahallesi": {
+    "mesafe_m": 120,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Adalar__Burgazada Mahallesi": {
+    "mesafe_m": 247,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Adalar__Heybeliada Mahallesi": {
+    "mesafe_m": 446,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Adalar__Nizam Mahallesi": {
+    "mesafe_m": 525,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "__Maden Mahallesi": {
+    "mesafe_m": 193,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Başakşehir__Başak Mahallesi": {
+    "mesafe_m": 11132,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Başakşehir__Ziya Gökalp Mahallesi": {
+    "mesafe_m": 9575,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Başakşehir__Başakşehir Mahallesi": {
+    "mesafe_m": 13551,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Başakşehir__Güvercintepe Mahallesi": {
+    "mesafe_m": 11204,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Başakşehir__İkitelli OSB Mahallesi": {
+    "mesafe_m": 10242,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ümraniye__Esenşehir Mahallesi": {
+    "mesafe_m": 8723,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ümraniye__Madenler Mahallesi": {
+    "mesafe_m": 10051,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ümraniye__Esenkent Mahallesi": {
+    "mesafe_m": 8886,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ümraniye__Necip Fazıl Mahallesi": {
+    "mesafe_m": 9899,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ümraniye__Aşağı Dudullu Mahallesi": {
+    "mesafe_m": 9897,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ümraniye__Huzur Mahallesi": {
+    "mesafe_m": 9411,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ümraniye__Adem Yavuz Mahallesi": {
+    "mesafe_m": 9119,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ümraniye__Parseller Mahallesi": {
+    "mesafe_m": 8760,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ümraniye__Hekimbaşı Mahallesi": {
+    "mesafe_m": 3461,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Ümraniye__Topağacı Mahallesi": {
+    "mesafe_m": 3961,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Ümraniye__Kazım Karabekir Mahallesi": {
+    "mesafe_m": 4522,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Ümraniye__İnkılap Mahallesi": {
+    "mesafe_m": 5218,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ümraniye__Dumlupınar Mahallesi": {
+    "mesafe_m": 3391,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Ümraniye__Elmalıkent Mahallesi": {
+    "mesafe_m": 3929,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Ümraniye__Tantavi Mahallesi": {
+    "mesafe_m": 3527,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Ümraniye__Atatürk Mahallesi": {
+    "mesafe_m": 4087,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Ümraniye__Yamanevler Mahallesi": {
+    "mesafe_m": 5509,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ümraniye__Namık Kemal Mahallesi": {
+    "mesafe_m": 4471,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Ümraniye__Fatih Sultan Mehmet Mahallesi": {
+    "mesafe_m": 6542,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ümraniye__Esenevler Mahallesi": {
+    "mesafe_m": 5099,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ümraniye__İstiklal Mahallesi": {
+    "mesafe_m": 5231,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ümraniye__Atakent Mahallesi": {
+    "mesafe_m": 5784,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ümraniye__Finanskent Mahallesi": {
+    "mesafe_m": 5694,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ümraniye__Armağanevler Mahallesi": {
+    "mesafe_m": 6373,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ümraniye__Site Mahallesi": {
+    "mesafe_m": 6496,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ümraniye__Çamlık Mahallesi": {
+    "mesafe_m": 6135,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ümraniye__Tatlısu Mahallesi": {
+    "mesafe_m": 6413,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ümraniye__Çakmak Mahallesi": {
+    "mesafe_m": 7252,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ümraniye__Tepeüstü Mahallesi": {
+    "mesafe_m": 7643,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ümraniye__Ihlamurkuyu Mahallesi": {
+    "mesafe_m": 7510,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ümraniye__Mehmet Akif Mahallesi": {
+    "mesafe_m": 7137,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ümraniye__Altınşehir Mahallesi": {
+    "mesafe_m": 7835,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Ümraniye__Cemil Meriç Mahallesi": {
+    "mesafe_m": 8216,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Üsküdar__Salacak Mahallesi": {
+    "mesafe_m": 142,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Üsküdar__Aziz Mahmut Hüdayi Mahallesi": {
+    "mesafe_m": 391,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Üsküdar__Ahmediye Mahallesi": {
+    "mesafe_m": 583,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Üsküdar__Mimar Sinan Mahallesi": {
+    "mesafe_m": 494,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Üsküdar__Sultantepe Mahallesi": {
+    "mesafe_m": 313,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Üsküdar__Zeynep Kamil Mahallesi": {
+    "mesafe_m": 889,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Üsküdar__Barbaros Mahallesi": {
+    "mesafe_m": 1706,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Üsküdar__Valide-i Atik Mahallesi": {
+    "mesafe_m": 1422,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Üsküdar__Muratreis Mahallesi": {
+    "mesafe_m": 1275,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Üsküdar__Selami Ali Mahallesi": {
+    "mesafe_m": 922,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Üsküdar__Kuzguncuk Mahallesi": {
+    "mesafe_m": 670,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Üsküdar__Kandilli Mahallesi": {
+    "mesafe_m": 320,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Üsküdar__İcadiye Mahallesi": {
+    "mesafe_m": 974,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beykoz__Göksu Mahallesi": {
+    "mesafe_m": 511,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Üsküdar__Beylerbeyi Mahallesi": {
+    "mesafe_m": 378,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Üsküdar__Çengelköy Mahallesi": {
+    "mesafe_m": 639,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Üsküdar__Küçük Çamlıca Mahallesi": {
+    "mesafe_m": 3646,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Üsküdar__Burhaniye Mahallesi": {
+    "mesafe_m": 1874,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Üsküdar__Kuleli Mahallesi": {
+    "mesafe_m": 499,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Üsküdar__Acıbadem Mahallesi": {
+    "mesafe_m": 2917,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Üsküdar__Altunizade Mahallesi": {
+    "mesafe_m": 2372,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Üsküdar__Küplüce Mahallesi": {
+    "mesafe_m": 1465,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Üsküdar__Kirazlıtepe Mahallesi": {
+    "mesafe_m": 1280,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Üsküdar__Ferah Mahallesi": {
+    "mesafe_m": 2405,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Üsküdar__Mehmet Akif Ersoy Mahallesi": {
+    "mesafe_m": 1815,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Üsküdar__Küçüksu Mahallesi": {
+    "mesafe_m": 1176,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Üsküdar__Güzeltepe Mahallesi": {
+    "mesafe_m": 1463,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Üsküdar__Bahçelievler Mahallesi": {
+    "mesafe_m": 2266,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Üsküdar__Yavuztürk Mahallesi": {
+    "mesafe_m": 2859,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Çekmeköy__Mehmet Akif Mahallesi": {
+    "mesafe_m": 10692,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çekmeköy__Çamlık Mahallesi": {
+    "mesafe_m": 11162,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çekmeköy__Hamidiye Mahallesi": {
+    "mesafe_m": 11427,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Büyükçekmece__Sinanoba Mahallesi": {
+    "mesafe_m": 550,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Büyükçekmece__Mimaroba Mahallesi": {
+    "mesafe_m": 1045,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Büyükçekmece__Ekinoba Mahallesi": {
+    "mesafe_m": 632,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Büyükçekmece__Ulus Mahallesi": {
+    "mesafe_m": 2550,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Büyükçekmece__Hürriyet Mahallesi": {
+    "mesafe_m": 3415,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Büyükçekmece__Karaağaç Mahallesi": {
+    "mesafe_m": 8028,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Büyükçekmece__Alkent 2000 Mahallesi": {
+    "mesafe_m": 5960,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Büyükçekmece__Çakmaklı Mahallesi": {
+    "mesafe_m": 4450,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Büyükçekmece__19 Mayıs Mahallesi": {
+    "mesafe_m": 2677,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Büyükçekmece__Dizdariye Mahallesi": {
+    "mesafe_m": 479,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Büyükçekmece__Pınartepe Mahallesi": {
+    "mesafe_m": 1069,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Büyükçekmece__Fatih Mahallesi": {
+    "mesafe_m": 633,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Büyükçekmece__Cumhuriyet Mahallesi": {
+    "mesafe_m": 2113,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Büyükçekmece__Atatürk Mahallesi": {
+    "mesafe_m": 487,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Çekmeköy__Mimar Sinan Mahallesi": {
+    "mesafe_m": 11044,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sancaktepe__Fatih Mahallesi": {
+    "mesafe_m": 8655,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Bahşayiş Mahallesi": {
+    "mesafe_m": 10838,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Nakkaş Mahallesi": {
+    "mesafe_m": 17450,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Aşık Veysel Mahallesi": {
+    "mesafe_m": 8378,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Esenkent Mahallesi": {
+    "mesafe_m": 8690,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Ardıçlı Mahallesi": {
+    "mesafe_m": 8035,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sarıyer__Kısırkaya Mahallesi": {
+    "mesafe_m": 1744,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Sarıyer__Gümüşdere Mahallesi": {
+    "mesafe_m": 1699,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Başakşehir__Altınşehir Mahallesi": {
+    "mesafe_m": 8767,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Başakşehir__Kayabaşı Mahallesi": {
+    "mesafe_m": 14601,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Başakşehir__Şahintepe Mahallesi": {
+    "mesafe_m": 11595,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Başakşehir__Bahçeşehir 2. Kısım Mahallesi": {
+    "mesafe_m": 9647,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Başakşehir__Bahçeşehir 1. Kısım Mahallesi": {
+    "mesafe_m": 11096,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Beykoz__İshaklı Mahallesi": {
+    "mesafe_m": 8741,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Beykoz__Kılıçlı Mahallesi": {
+    "mesafe_m": 6502,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Beykoz__Bozhane Mahallesi": {
+    "mesafe_m": 4583,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beykoz__Polonezköy Mahallesi": {
+    "mesafe_m": 8584,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Beykoz__Cumhuriyetköy Mahallesi": {
+    "mesafe_m": 11043,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Beykoz__Öğümce Mahallesi": {
+    "mesafe_m": 8163,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Beykoz__Göllü Mahallesi": {
+    "mesafe_m": 2661,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beykoz__Paşamandıra Mahallesi": {
+    "mesafe_m": 6033,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Beykoz__Riva Mahallesi": {
+    "mesafe_m": 1681,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beykoz__Alibahadır Mahallesi": {
+    "mesafe_m": 3284,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beykoz__Görele Mahallesi": {
+    "mesafe_m": 4316,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beykoz__Mahmutşevketpaşa Mahallesi": {
+    "mesafe_m": 7318,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sancaktepe__Akpınar Mahallesi": {
+    "mesafe_m": 9671,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sancaktepe__Emek Mahallesi": {
+    "mesafe_m": 9915,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sancaktepe__Meclis Mahallesi": {
+    "mesafe_m": 10800,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sancaktepe__Veysel Karani Mahallesi": {
+    "mesafe_m": 9137,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çekmeköy__Merkez Mahallesi": {
+    "mesafe_m": 9843,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çekmeköy__Kirazlıdere Mahallesi": {
+    "mesafe_m": 12170,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Ferhatpaşa Mahallesi": {
+    "mesafe_m": 11507,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Kaleiçi Mahallesi": {
+    "mesafe_m": 13292,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__İzzettin Mahallesi": {
+    "mesafe_m": 15886,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Beykoz__Anadolufeneri Mahallesi": {
+    "mesafe_m": 1953,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beykoz__Kaynarca Mahallesi": {
+    "mesafe_m": 3324,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beykoz__Poyrazköy Mahallesi": {
+    "mesafe_m": 1133,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beykoz__Anadolu Kavağı Mahallesi": {
+    "mesafe_m": 574,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beykoz__Tokatköy Mahallesi": {
+    "mesafe_m": 1423,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beykoz__Akbaba Mahallesi": {
+    "mesafe_m": 2676,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beykoz__Merkez Mahallesi": {
+    "mesafe_m": 1435,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beykoz__Elmalı Mahallesi": {
+    "mesafe_m": 2950,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beykoz__Zerzavatçı Mahallesi": {
+    "mesafe_m": 5474,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Beykoz__Örnekköy Mahallesi": {
+    "mesafe_m": 5035,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Beykoz__Dereseki Mahallesi": {
+    "mesafe_m": 4215,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beykoz__Ortaçeşme Mahallesi": {
+    "mesafe_m": 927,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beykoz__Çamlıbahçe Mahallesi": {
+    "mesafe_m": 597,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beykoz__Yalıköy Mahallesi": {
+    "mesafe_m": 103,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beykoz__Gümüşsuyu Mahallesi": {
+    "mesafe_m": 1100,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beykoz__İncirköy Mahallesi": {
+    "mesafe_m": 1443,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beykoz__Acarlar Mahallesi": {
+    "mesafe_m": 2583,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beykoz__Paşabahçe Mahallesi": {
+    "mesafe_m": 233,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beykoz__Soğuksu Mahallesi": {
+    "mesafe_m": 1380,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Sancaktepe__Sarıgazi Mahallesi": {
+    "mesafe_m": 10976,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çekmeköy__Aydınlar Mahallesi": {
+    "mesafe_m": 13166,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çekmeköy__Soğukpınar Mahallesi": {
+    "mesafe_m": 14082,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çekmeköy__Cumhuriyet Mahallesi": {
+    "mesafe_m": 13377,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çekmeköy__Güngören Mahallesi": {
+    "mesafe_m": 12423,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çekmeköy__Sultançiftliği Mahallesi": {
+    "mesafe_m": 12903,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Çakıl Mahallesi": {
+    "mesafe_m": 7540,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Ovayenice Mahallesi": {
+    "mesafe_m": 5996,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Elbasan Mahallesi": {
+    "mesafe_m": 10635,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Silivri__Selimpaşa Mahallesi": {
+    "mesafe_m": 1293,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Çatalca__İnceğiz Mahallesi": {
+    "mesafe_m": 15996,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Gökçeali Mahallesi": {
+    "mesafe_m": 17754,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Kabakça Mahallesi": {
+    "mesafe_m": 20487,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Akalan Mahallesi": {
+    "mesafe_m": 18475,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Subaşı Mahallesi": {
+    "mesafe_m": 19729,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Oklalı Mahallesi": {
+    "mesafe_m": 19085,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Kestanelik Mahallesi": {
+    "mesafe_m": 18014,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Örcünlü Mahallesi": {
+    "mesafe_m": 16534,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Kızılcaali Mahallesi": {
+    "mesafe_m": 13631,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Çanakça Mahallesi": {
+    "mesafe_m": 13781,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__İhsaniye Mahallesi": {
+    "mesafe_m": 16624,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Dağyenice Mahallesi": {
+    "mesafe_m": 13437,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Yazlık Mahallesi": {
+    "mesafe_m": 9032,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sarıyer__Maden Mahallesi": {
+    "mesafe_m": 2224,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beykoz__Göztepe Mahallesi": {
+    "mesafe_m": 1872,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beykoz__Yeni Mahalle Mahallesi": {
+    "mesafe_m": 2442,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beykoz__Baklacı Mahallesi": {
+    "mesafe_m": 6359,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Beykoz__Fatih Mahallesi": {
+    "mesafe_m": 3896,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beykoz__Rüzgarlıbahçe Mahallesi": {
+    "mesafe_m": 2524,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beykoz__Anadolu Hisarı Mahallesi": {
+    "mesafe_m": 396,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beykoz__Kanlıca Mahallesi": {
+    "mesafe_m": 585,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beykoz__Çubuklu Mahallesi": {
+    "mesafe_m": 665,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beykoz__Çiğdem Mahallesi": {
+    "mesafe_m": 734,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Beykoz__Kavacık Mahallesi": {
+    "mesafe_m": 1406,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Çatalca__Kalfa Mahallesi": {
+    "mesafe_m": 14098,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Örencik Mahallesi": {
+    "mesafe_m": 7809,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Celepköy Mahallesi": {
+    "mesafe_m": 3659,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Çatalca__Başak Mahallesi": {
+    "mesafe_m": 8220,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Gümüşpınar Mahallesi": {
+    "mesafe_m": 15972,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Hisarbeyli Mahallesi": {
+    "mesafe_m": 4409,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Çatalca__Belgrat Mahallesi": {
+    "mesafe_m": 8668,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Çiftlikköy": {
+    "mesafe_m": 8342,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Ormanlı Mahallesi": {
+    "mesafe_m": 2233,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Çatalca__Karamandere Mahallesi": {
+    "mesafe_m": 11047,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Aydınlar Mahallesi": {
+    "mesafe_m": 14196,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Yaylacık Mahallesi": {
+    "mesafe_m": 16115,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Karacaköy Merkez Mahallesi": {
+    "mesafe_m": 4864,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Çatalca__Hallaçlı Mahallesi": {
+    "mesafe_m": 22463,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Fatih Mahallesi": {
+    "mesafe_m": 6598,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çatalca__Yalıköy Mahallesi": {
+    "mesafe_m": 3166,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Çatalca__Atatürk Mahallesi": {
+    "mesafe_m": 15561,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Yassıören Mahallesi": {
+    "mesafe_m": 11814,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Akçaburgaz Mahallesi": {
+    "mesafe_m": 7023,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Orhan Gazi Mahallesi": {
+    "mesafe_m": 8543,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Koza Mahallesi": {
+    "mesafe_m": 7834,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Osmangazi Mahallesi": {
+    "mesafe_m": 5223,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Süleymaniye Mahallesi": {
+    "mesafe_m": 7879,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Yenikent Mahallesi": {
+    "mesafe_m": 7462,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sancaktepe__İnönü Mahallesi": {
+    "mesafe_m": 11940,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sancaktepe__Kemal Türkler Mahallesi": {
+    "mesafe_m": 11849,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çekmeköy__Ekşioğlu Mahallesi": {
+    "mesafe_m": 15522,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sancaktepe__Atatürk Mahallesi": {
+    "mesafe_m": 12590,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sancaktepe__Eyüp Sultan Mahallesi": {
+    "mesafe_m": 10038,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sancaktepe__Osmangazi Mahallesi": {
+    "mesafe_m": 11987,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sancaktepe__Yenidoğan Mahallesi": {
+    "mesafe_m": 13510,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sancaktepe__Yunus Emre Mahallesi": {
+    "mesafe_m": 14704,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sancaktepe__Hilal Mahallesi": {
+    "mesafe_m": 15975,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sancaktepe__Safa Mahallesi": {
+    "mesafe_m": 14080,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sancaktepe__Mevlana Mahallesi": {
+    "mesafe_m": 15041,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sancaktepe__Abdurrahmangazi Mahallesi": {
+    "mesafe_m": 12229,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sancaktepe__Merve Mahallesi": {
+    "mesafe_m": 13486,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Yeşilbayır Mahallesi": {
+    "mesafe_m": 12474,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Gökevler Mahallesi": {
+    "mesafe_m": 3260,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Esenyurt__Atatürk Mahallesi": {
+    "mesafe_m": 3922,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Esenyurt__Yunus Emre Mahallesi": {
+    "mesafe_m": 5909,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__İncirtepe Mahallesi": {
+    "mesafe_m": 5301,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Sultaniye Mahallesi": {
+    "mesafe_m": 6808,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Balıkyolu Mahallesi": {
+    "mesafe_m": 7016,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__İnönü Mahallesi": {
+    "mesafe_m": 5976,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Zafer Mahallesi": {
+    "mesafe_m": 4742,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Esenyurt__Namık Kemal Mahallesi": {
+    "mesafe_m": 3982,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Esenyurt__Turgut Özal Mahallesi": {
+    "mesafe_m": 3305,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Esenyurt__Saadetdere Mahallesi": {
+    "mesafe_m": 3870,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Esenyurt__Örnek Mahallesi": {
+    "mesafe_m": 7158,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Çınar Mahallesi": {
+    "mesafe_m": 6613,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Selahaddin Eyyubi Mahallesi": {
+    "mesafe_m": 6756,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Mevlana Mahallesi": {
+    "mesafe_m": 4776,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Esenyurt__Cumhuriyet Mahallesi": {
+    "mesafe_m": 4428,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Esenyurt__Piri Reis Mahallesi": {
+    "mesafe_m": 4489,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Esenyurt__Barbaros Hayrettin Paşa Mahallesi": {
+    "mesafe_m": 3758,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Esenyurt__Güzelyurt Mahallesi": {
+    "mesafe_m": 4501,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Esenyurt__Pınar Mahallesi": {
+    "mesafe_m": 6216,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Battalgazi Mahallesi": {
+    "mesafe_m": 5832,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Şehitler Mahallesi": {
+    "mesafe_m": 5459,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Necip Fazıl Kısakürek Mahallesi": {
+    "mesafe_m": 5126,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Hürriyet Mahallesi": {
+    "mesafe_m": 4568,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Esenyurt__İstiklal Mahallesi": {
+    "mesafe_m": 5146,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Mehterçeşme Mahallesi": {
+    "mesafe_m": 5470,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Yeşilkent Mahallesi": {
+    "mesafe_m": 5448,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Merkez Mahallesi": {
+    "mesafe_m": 6968,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Üçevler Mahallesi": {
+    "mesafe_m": 6061,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Fatih Mahallesi": {
+    "mesafe_m": 6535,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Talatpaşa Mahallesi": {
+    "mesafe_m": 5952,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Akevler Mahallesi 7 sokak": {
+    "mesafe_m": 5263,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenyurt__Mehmet Akif Ersoy Mahallesi": {
+    "mesafe_m": 5220,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Silivri__Ortaköy Mahallesi": {
+    "mesafe_m": 5397,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Silivri__Kavaklı Hürriyet Mahallesi": {
+    "mesafe_m": 4467,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Silivri__Kavaklı İstiklal Mahallesi": {
+    "mesafe_m": 3183,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Silivri__Cumhuriyet Mahallesi": {
+    "mesafe_m": 324,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Silivri__Gazitepe Mahallesi": {
+    "mesafe_m": 7268,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Silivri__Kadıköy Mahallesi": {
+    "mesafe_m": 10371,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Silivri__Alipaşa Mahallesi": {
+    "mesafe_m": 3628,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Silivri__Yeni Mahalle": {
+    "mesafe_m": 3653,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Silivri__Mimar Sinan Mahallesi": {
+    "mesafe_m": 727,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Silivri__Piri Mehmet Paşa Mahallesi": {
+    "mesafe_m": 74,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Silivri__Alibey Mahallesi": {
+    "mesafe_m": 709,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Silivri__Fatih Mahallesi": {
+    "mesafe_m": 174,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Silivri__Fener Mahallesi": {
+    "mesafe_m": 8934,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Silivri__Küçük Kılıçlı Mahallesi": {
+    "mesafe_m": 6724,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Silivri__Akören Mahallesi": {
+    "mesafe_m": 14555,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Silivri__Bekirli Mahallesi": {
+    "mesafe_m": 18971,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Beykoz__Yavuz Selim Mahallesi": {
+    "mesafe_m": 8545,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Beykoz__Çengeldere Mahallesi": {
+    "mesafe_m": 4791,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beykoz__Çavuşbaşı Çiftlik Mahallesi": {
+    "mesafe_m": 5653,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çekmeköy__Alemdağ Mahallesi": {
+    "mesafe_m": 12193,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sarıyer__Huzur Mahallesi": {
+    "mesafe_m": 4588,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Sarıyer__Maslak Mahallesi": {
+    "mesafe_m": 3381,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Sarıyer__Ayazağa Mahallesi": {
+    "mesafe_m": 5338,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sarıyer__Poligon Mahallesi": {
+    "mesafe_m": 1190,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Sarıyer__Pınar Mahallesi": {
+    "mesafe_m": 1956,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Sarıyer__Darüşşafaka Mahallesi": {
+    "mesafe_m": 2235,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Sarıyer__Çamlıtepe Mahallesi": {
+    "mesafe_m": 1972,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Sarıyer__Ferahevler Mahallesi": {
+    "mesafe_m": 1322,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Sarıyer__İstinye Mahallesi": {
+    "mesafe_m": 447,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Sarıyer__PTT Evleri Mahallesi": {
+    "mesafe_m": 1824,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Sarıyer__Bahçeköy Kemer Mahallesi": {
+    "mesafe_m": 5032,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sarıyer__Bahçeköy Merkez Mahallesi": {
+    "mesafe_m": 5632,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Sarıyer__Bahçeköy Yeni Mahalle": {
+    "mesafe_m": 3973,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Sarıyer__Cumhuriyet Mahallesi": {
+    "mesafe_m": 716,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Sarıyer__Kazım Karabekir Paşa Mahallesi": {
+    "mesafe_m": 2504,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Sarıyer__Tarabya Mahallesi": {
+    "mesafe_m": 475,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Sarıyer__Kireçburnu Mahallesi": {
+    "mesafe_m": 300,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Sarıyer__Yeniköy Mahallesi": {
+    "mesafe_m": 774,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Sarıyer__Kocataş Mahallesi": {
+    "mesafe_m": 2168,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Sarıyer__Çayırbaşı Mahallesi": {
+    "mesafe_m": 381,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Sarıyer__Büyükdere Mahallesi": {
+    "mesafe_m": 465,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Sarıyer__Yeni Mahalle": {
+    "mesafe_m": 366,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Sarıyer__Merkez Mahallesi": {
+    "mesafe_m": 626,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Sarıyer__Uskumruköy Mahallesi": {
+    "mesafe_m": 2843,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Sarıyer__Zekeriyaköy Mahallesi": {
+    "mesafe_m": 4000,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Sarıyer__Kumköy (Kilyos) Mahallesi": {
+    "mesafe_m": 463,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Sarıyer__Rumelikavağı Mahallesi": {
+    "mesafe_m": 840,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Sarıyer__Demirciköy Mahallesi": {
+    "mesafe_m": 1840,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Sarıyer__Garipçe Mahallesi": {
+    "mesafe_m": 587,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Sarıyer__Rumelifeneri Mahallesi": {
+    "mesafe_m": 1807,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Silivri__Semizkumlar Mahallesi": {
+    "mesafe_m": 1288,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Silivri__Danamandıra Mahallesi": {
+    "mesafe_m": 19408,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Silivri__Sayalar Mahallesi": {
+    "mesafe_m": 20906,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Eyüpsultan__Mimar Sinan Mahallesi": {
+    "mesafe_m": 7591,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Eyüpsultan__Mithatpaşa Mahallesi": {
+    "mesafe_m": 9457,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Eyüpsultan__Göktürk Merkez Mahallesi": {
+    "mesafe_m": 8799,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Eyüpsultan__Pirinççi Mahallesi": {
+    "mesafe_m": 11871,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Eyüpsultan__Işıklar Mahallesi": {
+    "mesafe_m": 6559,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Eyüpsultan__İhsaniye Mahallesi": {
+    "mesafe_m": 5859,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Eyüpsultan__Odayeri Mahallesi": {
+    "mesafe_m": 5096,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Eyüpsultan__Çiftalan Mahallesi": {
+    "mesafe_m": 2049,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Eyüpsultan__Ağaçlı Mahallesi": {
+    "mesafe_m": 1804,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Eyüpsultan__Akpınar Mahallesi": {
+    "mesafe_m": 2461,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Silivri__Değirmenköy Fevzipaşa Mahallesi": {
+    "mesafe_m": 6037,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çekmeköy__Çatalmeşe Mahallesi": {
+    "mesafe_m": 14998,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çekmeköy__Reşadiye Mahallesi": {
+    "mesafe_m": 13099,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çekmeköy__Nişantepe Mahallesi": {
+    "mesafe_m": 16687,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çekmeköy__Hüseyinli Mahallesi": {
+    "mesafe_m": 11099,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çekmeköy__Sırapınar Mahallesi": {
+    "mesafe_m": 11585,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çekmeköy__Koçullu Mahallesi": {
+    "mesafe_m": 14950,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Çekmeköy__Ömerli Mahallesi": {
+    "mesafe_m": 14682,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Balaban Mahallesi": {
+    "mesafe_m": 2635,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Arnavutköy__Terkos Mahallesi": {
+    "mesafe_m": 2523,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Arnavutköy__Karaburun Mahallesi": {
+    "mesafe_m": 563,
+    "grup": "Kıyı (≤1.5km)"
+  },
+  "Arnavutköy__Arnavutköy Merkez Mahallesi": {
+    "mesafe_m": 15065,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Mustafa Kemal Paşa Mahallesi": {
+    "mesafe_m": 13766,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Nene hatun Mahallesi": {
+    "mesafe_m": 12813,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Boğazköy İstiklal Mahallesi": {
+    "mesafe_m": 12394,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Durusu Mahallesi": {
+    "mesafe_m": 3990,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Arnavutköy__Hacımaşlı Mahallesi": {
+    "mesafe_m": 17539,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Ömerli Mahallesi": {
+    "mesafe_m": 11769,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Deliklikaya Mahallesi": {
+    "mesafe_m": 12308,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Taşoluk Mahallesi": {
+    "mesafe_m": 14060,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Hastane Mahallesi": {
+    "mesafe_m": 15045,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Hadımköy Mahallesi": {
+    "mesafe_m": 16051,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Sazlıbosna Mahallesi": {
+    "mesafe_m": 15901,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Boyalık Mahallesi": {
+    "mesafe_m": 8082,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Karlıbayır Mahallesi": {
+    "mesafe_m": 15091,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__İslambey Mahallesi": {
+    "mesafe_m": 12474,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Yavuz Selim Mahallesi": {
+    "mesafe_m": 11635,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Mareşal Fevzi Çakmak Mahallesi": {
+    "mesafe_m": 12129,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Mehmet Akif Ersoy Mahallesi": {
+    "mesafe_m": 13184,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Fatih Mahallesi": {
+    "mesafe_m": 11611,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Adnan Menderes Mahallesi": {
+    "mesafe_m": 12775,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__İmrahor Mahallesi": {
+    "mesafe_m": 6075,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Baklalı Mahallesi": {
+    "mesafe_m": 8446,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Çilingir Mahallesi": {
+    "mesafe_m": 15866,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Haraççı Mahallesi": {
+    "mesafe_m": 15569,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Dursunköy Mahallesi": {
+    "mesafe_m": 15011,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Arnavutköy__Yeniköy Mahallesi": {
+    "mesafe_m": 2527,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Arnavutköy__Tayakadın Mahallesi": {
+    "mesafe_m": 7586,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Silivri__Yolçatı Mahallesi": {
+    "mesafe_m": 6040,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Silivri__Çeltik Mahallesi": {
+    "mesafe_m": 7490,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Silivri__Değirmenköy İsmetpaşa Mahallesi": {
+    "mesafe_m": 9559,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Silivri__Çanta Balaban Mahallesi": {
+    "mesafe_m": 7518,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Silivri__Çayırdere Mahallesi": {
+    "mesafe_m": 22498,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Silivri__Büyük Çavuşlu Mahallesi": {
+    "mesafe_m": 18810,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Silivri__Büyük Sinekli Mahallesi": {
+    "mesafe_m": 15586,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Silivri__Küçük Sinekli Mahallesi": {
+    "mesafe_m": 19796,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Silivri__Beyciler Mahallesi": {
+    "mesafe_m": 17991,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Silivri__Büyük Kılıçlı Mahallesi": {
+    "mesafe_m": 12589,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Silivri__Seymen Mahallesi": {
+    "mesafe_m": 12125,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Silivri__Çanta Sancaktepe Mahallesi": {
+    "mesafe_m": 5414,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Silivri__Kurfallı Mahallesi": {
+    "mesafe_m": 14780,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Esenler__15 Temmuz Mahallesi": {
+    "mesafe_m": 5170,
+    "grup": "İç Kesim (>5km)"
+  },
+  "Eyüpsultan__5. Levent Mahallesi": {
+    "mesafe_m": 3761,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Beylikdüzü__Beylikdüzü Organize Sanayi Bölgesi": {
+    "mesafe_m": 3553,
+    "grup": "Kıyıya Yakın (1.5-5km)"
+  },
+  "Ümraniye__Dudullu OSB Mahallesi": {
+    "mesafe_m": 8336,
+    "grup": "İç Kesim (>5km)"
+  }
+}

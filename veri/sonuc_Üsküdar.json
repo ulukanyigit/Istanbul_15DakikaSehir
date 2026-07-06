@@ -1,0 +1,893 @@
+{
+  "Cumhuriyet Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 2.5487819306885724,
+      "poi_saglik": 4.263271393975626,
+      "poi_egitim": 4.875400455502504,
+      "yuksek_kapasite": 9.645297904008324,
+      "poi_otobus_duragi": 1.8178053423262834,
+      "poi_yesil_alan": 3.948748018438838,
+      "poi_gunluk_hizmet": 3.8275355755338936,
+      "poi_sosyal_kulturel": 5.183032778770454
+    },
+    "scores": {
+      "poi_gida": 87.25609034655713,
+      "poi_saglik": 78.68364303012187,
+      "poi_egitim": 75.62299772248748,
+      "yuksek_kapasite": 35.698013973277845,
+      "poi_otobus_duragi": 92.72877863069486,
+      "poi_yesil_alan": 84.20500792624465,
+      "poi_gunluk_hizmet": 84.68985769786443,
+      "poi_sosyal_kulturel": 79.26786888491819
+    },
+    "composite": 75.31185870705417,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.875400455502504
+  },
+  "Ünalan Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 3.7982260648323574,
+      "poi_saglik": 7.2843683138062705,
+      "poi_egitim": 4.8820524489544885,
+      "yuksek_kapasite": 11.617721805771,
+      "poi_otobus_duragi": 1.974065069628642,
+      "poi_yesil_alan": 6.023977282592964,
+      "poi_gunluk_hizmet": 4.256275950710135,
+      "poi_sosyal_kulturel": 8.67605523397043
+    },
+    "scores": {
+      "poi_gida": 81.00886967583821,
+      "poi_saglik": 63.57815843096864,
+      "poi_egitim": 75.58973775522756,
+      "yuksek_kapasite": 22.548521294860002,
+      "poi_otobus_duragi": 92.10373972148544,
+      "poi_yesil_alan": 75.90409086962815,
+      "poi_gunluk_hizmet": 82.97489619715945,
+      "poi_sosyal_kulturel": 65.29577906411828
+    },
+    "composite": 66.61260365552677,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.2843683138062705
+  },
+  "Bulgurlu Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 2.2979481401535637,
+      "poi_saglik": 3.250796417515358,
+      "poi_egitim": 4.392186222756137,
+      "yuksek_kapasite": 7.848301355965025,
+      "poi_otobus_duragi": 1.5210944734063343,
+      "poi_yesil_alan": 2.0762114277933565,
+      "poi_gunluk_hizmet": 3.1533225470379187,
+      "poi_sosyal_kulturel": 2.7280340603850983
+    },
+    "scores": {
+      "poi_gida": 88.51025929923219,
+      "poi_saglik": 83.74601791242321,
+      "poi_egitim": 78.03906888621933,
+      "yuksek_kapasite": 47.67799096023316,
+      "poi_otobus_duragi": 93.91562210637467,
+      "poi_yesil_alan": 91.69515428882657,
+      "poi_gunluk_hizmet": 87.38670981184833,
+      "poi_sosyal_kulturel": 89.0878637584596
+    },
+    "composite": 80.91809402287896,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.392186222756137
+  },
+  "Kısıklı Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 3.7566228518891136,
+      "poi_saglik": 3.63474807386052,
+      "poi_egitim": 3.824482248750033,
+      "yuksek_kapasite": 9.049373051476445,
+      "poi_otobus_duragi": 2.2539000833499307,
+      "poi_yesil_alan": 4.83074610318496,
+      "poi_gunluk_hizmet": 4.656025895745453,
+      "poi_sosyal_kulturel": 3.2790735673821794
+    },
+    "scores": {
+      "poi_gida": 81.21688574055443,
+      "poi_saglik": 81.82625963069741,
+      "poi_egitim": 80.87758875624984,
+      "yuksek_kapasite": 39.67084632349036,
+      "poi_otobus_duragi": 90.98439966660028,
+      "poi_yesil_alan": 80.67701558726016,
+      "poi_gunluk_hizmet": 81.3758964170182,
+      "poi_sosyal_kulturel": 86.88370573047128
+    },
+    "composite": 76.25439516850867,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.824482248750033
+  },
+  "Selimiye Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 9.826388372575641,
+      "poi_saglik": 6.540323061956793,
+      "poi_egitim": 8.374587230897259,
+      "yuksek_kapasite": 20.135481430404123,
+      "poi_otobus_duragi": 4.046448802517568,
+      "poi_yesil_alan": 5.645562653274833,
+      "poi_gunluk_hizmet": 6.9653048331604595,
+      "poi_sosyal_kulturel": 6.976155900153684
+    },
+    "scores": {
+      "poi_gida": 50.8680581371218,
+      "poi_saglik": 67.29838469021603,
+      "poi_egitim": 58.1270638455137,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 83.81420478992972,
+      "poi_yesil_alan": 77.41774938690067,
+      "poi_gunluk_hizmet": 72.13878066735816,
+      "poi_sosyal_kulturel": 72.09537639938526
+    },
+    "composite": 56.178021917824594,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.826388372575641
+  },
+  "Salacak Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 5.929943156032833,
+      "poi_saglik": 2.7331206983553775,
+      "poi_egitim": 3.0023241548961788,
+      "yuksek_kapasite": 15.615232397060376,
+      "poi_otobus_duragi": 4.744486114588971,
+      "poi_yesil_alan": 4.40890559375315,
+      "poi_gunluk_hizmet": 4.280562894008064,
+      "poi_sosyal_kulturel": 6.5271268887691765
+    },
+    "scores": {
+      "poi_gida": 70.35028421983583,
+      "poi_saglik": 86.33439650822311,
+      "poi_egitim": 84.98837922551911,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 81.02205554164411,
+      "poi_yesil_alan": 82.36437762498741,
+      "poi_gunluk_hizmet": 82.87774842396774,
+      "poi_sosyal_kulturel": 73.8914924449233
+    },
+    "composite": 67.83129076870429,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.929943156032833
+  },
+  "Aziz Mahmut Hüdayi Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 1.762281899062783,
+      "poi_saglik": 1.2770641111597563,
+      "poi_egitim": 1.3774699314432144,
+      "yuksek_kapasite": 7.388133562541798,
+      "poi_otobus_duragi": 4.50739753133505,
+      "poi_yesil_alan": 4.342089646866138,
+      "poi_gunluk_hizmet": 4.867871914991625,
+      "poi_sosyal_kulturel": 4.603347938840239
+    },
+    "scores": {
+      "poi_gida": 91.18859050468609,
+      "poi_saglik": 93.61467944420122,
+      "poi_egitim": 93.11265034278394,
+      "yuksek_kapasite": 50.745776249721345,
+      "poi_otobus_duragi": 81.9704098746598,
+      "poi_yesil_alan": 82.63164141253544,
+      "poi_gunluk_hizmet": 80.5285123400335,
+      "poi_sosyal_kulturel": 81.58660824463905
+    },
+    "composite": 82.45825615528739,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.50739753133505
+  },
+  "Ahmediye Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 3.332215397774478,
+      "poi_saglik": 2.3602669424861458,
+      "poi_egitim": 1.792362871155711,
+      "yuksek_kapasite": 12.60161713894241,
+      "poi_otobus_duragi": 4.044900871685971,
+      "poi_yesil_alan": 1.295435159746821,
+      "poi_gunluk_hizmet": 3.9186897290006706,
+      "poi_sosyal_kulturel": 6.7310137107714105
+    },
+    "scores": {
+      "poi_gida": 83.3389230111276,
+      "poi_saglik": 88.19866528756927,
+      "poi_egitim": 91.03818564422144,
+      "yuksek_kapasite": 15.989219073717265,
+      "poi_otobus_duragi": 83.82039651325613,
+      "poi_yesil_alan": 94.81825936101271,
+      "poi_gunluk_hizmet": 84.32524108399731,
+      "poi_sosyal_kulturel": 73.07594515691436
+    },
+    "composite": 75.45108586932842,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.044900871685971
+  },
+  "Mimar Sinan Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 3.406710893573724,
+      "poi_saglik": 3.4683960502191957,
+      "poi_egitim": 4.630430157388219,
+      "yuksek_kapasite": 6.997268752648713,
+      "poi_otobus_duragi": 2.262845561971454,
+      "poi_yesil_alan": 4.715726089393199,
+      "poi_gunluk_hizmet": 3.259886977184696,
+      "poi_sosyal_kulturel": 2.7848501626570363
+    },
+    "scores": {
+      "poi_gida": 82.96644553213139,
+      "poi_saglik": 82.65801974890402,
+      "poi_egitim": 76.84784921305891,
+      "yuksek_kapasite": 53.351541649008574,
+      "poi_otobus_duragi": 90.94861775211417,
+      "poi_yesil_alan": 81.1370956424272,
+      "poi_gunluk_hizmet": 86.96045209126122,
+      "poi_sosyal_kulturel": 88.86059934937185
+    },
+    "composite": 78.82138942076539,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.630430157388219
+  },
+  "Sultantepe Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 3.827631401535624,
+      "poi_saglik": 5.0484625972874895,
+      "poi_egitim": 4.442817158908025,
+      "yuksek_kapasite": 7.240960443158338,
+      "poi_otobus_duragi": 4.44706296432981,
+      "poi_yesil_alan": 3.728589218025377,
+      "poi_gunluk_hizmet": 5.7194868057015,
+      "poi_sosyal_kulturel": 5.334888518326158
+    },
+    "scores": {
+      "poi_gida": 80.86184299232188,
+      "poi_saglik": 74.75768701356256,
+      "poi_egitim": 77.78591420545987,
+      "yuksek_kapasite": 51.72693037894442,
+      "poi_otobus_duragi": 82.21174814268076,
+      "poi_yesil_alan": 85.08564312789849,
+      "poi_gunluk_hizmet": 77.122052777194,
+      "poi_sosyal_kulturel": 78.66044592669536
+    },
+    "composite": 75.17191844986144,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.0484625972874895
+  },
+  "Zeynep Kamil Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 1.0587588989036647,
+      "poi_saglik": 1.6744964870054992,
+      "poi_egitim": 3.7357645836156586,
+      "yuksek_kapasite": 19.412839619386464,
+      "poi_otobus_duragi": 3.17743603589498,
+      "poi_yesil_alan": 4.275091985102602,
+      "poi_gunluk_hizmet": 3.722788673322019,
+      "poi_sosyal_kulturel": 6.7458762046123235
+    },
+    "scores": {
+      "poi_gida": 94.70620550548168,
+      "poi_saglik": 91.6275175649725,
+      "poi_egitim": 81.3211770819217,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 87.29025585642007,
+      "poi_yesil_alan": 82.89963205958959,
+      "poi_gunluk_hizmet": 85.10884530671193,
+      "poi_sosyal_kulturel": 73.01649518155071
+    },
+    "composite": 73.14361237958511,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.7357645836156586
+  },
+  "Barbaros Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 5.743656444793722,
+      "poi_saglik": 5.754501200131095,
+      "poi_egitim": 5.477440860116053,
+      "yuksek_kapasite": 15.511572741972008,
+      "poi_otobus_duragi": 3.7505744099534977,
+      "poi_yesil_alan": 6.452352385333298,
+      "poi_gunluk_hizmet": 6.488682372788627,
+      "poi_sosyal_kulturel": 7.641744433322903
+    },
+    "scores": {
+      "poi_gida": 71.28171777603139,
+      "poi_saglik": 71.22749399934453,
+      "poi_egitim": 72.61279569941973,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 84.99770236018601,
+      "poi_yesil_alan": 74.1905904586668,
+      "poi_gunluk_hizmet": 74.04527050884549,
+      "poi_sosyal_kulturel": 69.43302226670839
+    },
+    "composite": 61.87018665917736,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.754501200131095
+  },
+  "Valide-i Atik Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 2.0194694772727804,
+      "poi_saglik": 3.5775994050982227,
+      "poi_egitim": 5.9021817489617865,
+      "yuksek_kapasite": 11.266846193437766,
+      "poi_otobus_duragi": 3.914188800385286,
+      "poi_yesil_alan": 2.81627402162386,
+      "poi_gunluk_hizmet": 4.876134988899371,
+      "poi_sosyal_kulturel": 5.494997529831723
+    },
+    "scores": {
+      "poi_gida": 89.9026526136361,
+      "poi_saglik": 82.1120029745089,
+      "poi_egitim": 70.48909125519107,
+      "yuksek_kapasite": 24.88769204374822,
+      "poi_otobus_duragi": 84.34324479845885,
+      "poi_yesil_alan": 88.73490391350455,
+      "poi_gunluk_hizmet": 80.4954600444025,
+      "poi_sosyal_kulturel": 78.0200098806731
+    },
+    "composite": 73.8426800601672,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.9021817489617865
+  },
+  "Muratreis Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 0.24685479761527876,
+      "poi_saglik": 3.100145739068423,
+      "poi_egitim": 3.6586479165211507,
+      "yuksek_kapasite": 9.126043603123152,
+      "poi_otobus_duragi": 2.534358581232422,
+      "poi_yesil_alan": 2.573139235366607,
+      "poi_gunluk_hizmet": 2.731312417567302,
+      "poi_sosyal_kulturel": 5.500269563210557
+    },
+    "scores": {
+      "poi_gida": 98.7657260119236,
+      "poi_saglik": 84.49927130465788,
+      "poi_egitim": 81.70676041739424,
+      "yuksek_kapasite": 39.15970931251231,
+      "poi_otobus_duragi": 89.86256567507031,
+      "poi_yesil_alan": 89.70744305853357,
+      "poi_gunluk_hizmet": 89.07475032973079,
+      "poi_sosyal_kulturel": 77.99892174715777
+    },
+    "composite": 80.35086443238183,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.6586479165211507
+  },
+  "Selami Ali Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 3.0383834778593024,
+      "poi_saglik": 0.6749180087427796,
+      "poi_egitim": 1.9627635064235966,
+      "yuksek_kapasite": 4.801150487090992,
+      "poi_otobus_duragi": 3.2578816809845383,
+      "poi_yesil_alan": 0.41346799399619916,
+      "poi_gunluk_hizmet": 2.8486436139423352,
+      "poi_sosyal_kulturel": 4.052828221802239
+    },
+    "scores": {
+      "poi_gida": 84.8080826107035,
+      "poi_saglik": 96.6254099562861,
+      "poi_egitim": 90.18618246788202,
+      "yuksek_kapasite": 67.99233008606005,
+      "poi_otobus_duragi": 86.96847327606186,
+      "poi_yesil_alan": 98.3461280240152,
+      "poi_gunluk_hizmet": 88.60542554423066,
+      "poi_sosyal_kulturel": 83.78868711279105
+    },
+    "composite": 87.06910066622395,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.2578816809845383
+  },
+  "Kuzguncuk Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 8.316966541731873,
+      "poi_saglik": 9.720856569110683,
+      "poi_egitim": 7.112075325385048,
+      "yuksek_kapasite": 12.309426507435491,
+      "poi_otobus_duragi": 6.264338982482379,
+      "poi_yesil_alan": 5.219457719490306,
+      "poi_gunluk_hizmet": 9.797538853591597,
+      "poi_sosyal_kulturel": 7.757998196288239
+    },
+    "scores": {
+      "poi_gida": 58.415167291340644,
+      "poi_saglik": 51.39571715444659,
+      "poi_egitim": 64.43962337307477,
+      "yuksek_kapasite": 17.93715661709673,
+      "poi_otobus_duragi": 74.94264407007047,
+      "poi_yesil_alan": 79.12216912203877,
+      "poi_gunluk_hizmet": 60.80984458563361,
+      "poi_sosyal_kulturel": 68.96800721484703
+    },
+    "composite": 56.93277745643852,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.720856569110683
+  },
+  "Kandilli Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 13.255296442580072,
+      "poi_saglik": 17.053918231236914,
+      "poi_egitim": 8.719061415361857,
+      "yuksek_kapasite": 60.49680707394549,
+      "poi_otobus_duragi": 4.357775171260494,
+      "poi_yesil_alan": 6.811015914724015,
+      "poi_gunluk_hizmet": 17.91181179081391,
+      "poi_sosyal_kulturel": 9.216405940403126
+    },
+    "scores": {
+      "poi_gida": 33.723517787099645,
+      "poi_saglik": 14.730408843815434,
+      "poi_egitim": 56.404692923190716,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 82.56889931495802,
+      "poi_yesil_alan": 72.75593634110393,
+      "poi_gunluk_hizmet": 28.352752836744354,
+      "poi_sosyal_kulturel": 63.13437623838749
+    },
+    "composite": 39.46048534726422,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 17.053918231236914
+  },
+  "İcadiye Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 2.783577958779819,
+      "poi_saglik": 3.3788402395900836,
+      "poi_egitim": 2.9385180268919804,
+      "yuksek_kapasite": 7.420538497196572,
+      "poi_otobus_duragi": 3.7440517585979993,
+      "poi_yesil_alan": 3.1744245828788635,
+      "poi_gunluk_hizmet": 2.948289419642266,
+      "poi_sosyal_kulturel": 2.097567296214334
+    },
+    "scores": {
+      "poi_gida": 86.08211020610091,
+      "poi_saglik": 83.10579880204958,
+      "poi_egitim": 85.3074098655401,
+      "yuksek_kapasite": 50.52974335202285,
+      "poi_otobus_duragi": 85.02379296560801,
+      "poi_yesil_alan": 87.30230166848455,
+      "poi_gunluk_hizmet": 88.20684232143094,
+      "poi_sosyal_kulturel": 91.60973081514267
+    },
+    "composite": 80.97748501551887,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.7440517585979993
+  },
+  "Beylerbeyi Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 5.9507666828776555,
+      "poi_saglik": 6.450079809202537,
+      "poi_egitim": 5.700015328137109,
+      "yuksek_kapasite": 18.94024616047207,
+      "poi_otobus_duragi": 4.732803287510939,
+      "poi_yesil_alan": 5.672794198077698,
+      "poi_gunluk_hizmet": 7.233563259104775,
+      "poi_sosyal_kulturel": 8.080939174323676
+    },
+    "scores": {
+      "poi_gida": 70.24616658561172,
+      "poi_saglik": 67.74960095398733,
+      "poi_egitim": 71.49992335931445,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 81.06878684995624,
+      "poi_yesil_alan": 77.30882320768922,
+      "poi_gunluk_hizmet": 71.0657469635809,
+      "poi_sosyal_kulturel": 67.6762433027053
+    },
+    "composite": 60.722938966339356,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.450079809202537
+  },
+  "Çengelköy Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 5.769769219700205,
+      "poi_saglik": 11.300582344160528,
+      "poi_egitim": 8.201042972741325,
+      "yuksek_kapasite": 37.976417018566124,
+      "poi_otobus_duragi": 3.837078544296496,
+      "poi_yesil_alan": 7.942087681126724,
+      "poi_gunluk_hizmet": 14.087847276517554,
+      "poi_sosyal_kulturel": 8.45182027315385
+    },
+    "scores": {
+      "poi_gida": 71.15115390149897,
+      "poi_saglik": 43.49708827919736,
+      "poi_egitim": 58.99478513629337,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 84.65168582281402,
+      "poi_yesil_alan": 68.2316492754931,
+      "poi_gunluk_hizmet": 43.648610893929785,
+      "poi_sosyal_kulturel": 66.1927189073846
+    },
+    "composite": 52.380778029009065,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 11.300582344160528
+  },
+  "Küçük Çamlıca Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 4.489736385681272,
+      "poi_saglik": 6.017955805503275,
+      "poi_egitim": 4.965086557628259,
+      "yuksek_kapasite": 7.83833415260995,
+      "poi_otobus_duragi": 2.3689428055236172,
+      "poi_yesil_alan": 4.314841381398522,
+      "poi_gunluk_hizmet": 7.0316983932857635,
+      "poi_sosyal_kulturel": 7.210376222949241
+    },
+    "scores": {
+      "poi_gida": 77.55131807159363,
+      "poi_saglik": 69.91022097248363,
+      "poi_egitim": 75.17456721185872,
+      "yuksek_kapasite": 47.744438982600336,
+      "poi_otobus_duragi": 90.52422877790553,
+      "poi_yesil_alan": 82.74063447440592,
+      "poi_gunluk_hizmet": 71.87320642685695,
+      "poi_sosyal_kulturel": 71.15849510820304
+    },
+    "composite": 71.7978525555399,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.017955805503275
+  },
+  "Burhaniye Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 5.1263136151853415,
+      "poi_saglik": 5.800527607566624,
+      "poi_egitim": 5.6137424827912605,
+      "yuksek_kapasite": 9.222439924216642,
+      "poi_otobus_duragi": 3.341981014803396,
+      "poi_yesil_alan": 4.486283489020524,
+      "poi_gunluk_hizmet": 7.268552827808133,
+      "poi_sosyal_kulturel": 8.701527625828271
+    },
+    "scores": {
+      "poi_gida": 74.36843192407329,
+      "poi_saglik": 70.99736196216688,
+      "poi_egitim": 71.93128758604371,
+      "yuksek_kapasite": 38.51706717188905,
+      "poi_otobus_duragi": 86.63207594078641,
+      "poi_yesil_alan": 82.05486604391791,
+      "poi_gunluk_hizmet": 70.92578868876747,
+      "poi_sosyal_kulturel": 65.19388949668692
+    },
+    "composite": 68.52908367768958,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.800527607566624
+  },
+  "Kuleli Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 7.926482700067569,
+      "poi_saglik": 13.531059039755194,
+      "poi_egitim": 10.04508306035814,
+      "yuksek_kapasite": 49.50006280569377,
+      "poi_otobus_duragi": 5.892283836562429,
+      "poi_yesil_alan": 9.71483379859032,
+      "poi_gunluk_hizmet": 11.388792625690996,
+      "poi_sosyal_kulturel": 17.05830682085663
+    },
+    "scores": {
+      "poi_gida": 60.36758649966215,
+      "poi_saglik": 32.34470480122403,
+      "poi_egitim": 49.7745846982093,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 76.43086465375029,
+      "poi_yesil_alan": 61.14066480563872,
+      "poi_gunluk_hizmet": 54.444829497236015,
+      "poi_sosyal_kulturel": 31.766772716573488
+    },
+    "composite": 42.227300949735394,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 13.531059039755194
+  },
+  "Acıbadem Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 5.0435799993518255,
+      "poi_saglik": 6.857008050111266,
+      "poi_egitim": 5.793400353763133,
+      "yuksek_kapasite": 11.563332505818208,
+      "poi_otobus_duragi": 3.5378514225302613,
+      "poi_yesil_alan": 5.024671959101875,
+      "poi_gunluk_hizmet": 5.927358100340952,
+      "poi_sosyal_kulturel": 5.048097853897466
+    },
+    "scores": {
+      "poi_gida": 74.78210000324087,
+      "poi_saglik": 65.71495974944366,
+      "poi_egitim": 71.03299823118434,
+      "yuksek_kapasite": 22.911116627878613,
+      "poi_otobus_duragi": 85.84859430987896,
+      "poi_yesil_alan": 79.9013121635925,
+      "poi_gunluk_hizmet": 76.29056759863619,
+      "poi_sosyal_kulturel": 79.80760858441013
+    },
+    "composite": 66.88995566963976,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.857008050111266
+  },
+  "Altunizade Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 3.605964658941585,
+      "poi_saglik": 3.0258773067571774,
+      "poi_egitim": 5.270926946446451,
+      "yuksek_kapasite": 9.293181206941027,
+      "poi_otobus_duragi": 2.8369325523215205,
+      "poi_yesil_alan": 2.6432531506122423,
+      "poi_gunluk_hizmet": 5.267946564215369,
+      "poi_sosyal_kulturel": 4.799414033138652
+    },
+    "scores": {
+      "poi_gida": 81.97017670529208,
+      "poi_saglik": 84.87061346621412,
+      "poi_egitim": 73.64536526776774,
+      "yuksek_kapasite": 38.045458620393156,
+      "poi_otobus_duragi": 88.65226979071392,
+      "poi_yesil_alan": 89.42698739755103,
+      "poi_gunluk_hizmet": 78.92821374313851,
+      "poi_sosyal_kulturel": 80.80234386744539
+    },
+    "composite": 75.89939500911474,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.270926946446451
+  },
+  "Küplüce Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 6.503014114115463,
+      "poi_saglik": 5.250315215673463,
+      "poi_egitim": 3.8849750165186823,
+      "yuksek_kapasite": 14.897440359997612,
+      "poi_otobus_duragi": 2.4936333364958534,
+      "poi_yesil_alan": 4.4944543434444215,
+      "poi_gunluk_hizmet": 8.414972034824045,
+      "poi_sosyal_kulturel": 12.473393523212962
+    },
+    "scores": {
+      "poi_gida": 67.48492942942268,
+      "poi_saglik": 73.74842392163269,
+      "poi_egitim": 80.5751249174066,
+      "yuksek_kapasite": 0.683730933349258,
+      "poi_otobus_duragi": 90.02546665401658,
+      "poi_yesil_alan": 82.02218262622232,
+      "poi_gunluk_hizmet": 66.34011186070381,
+      "poi_sosyal_kulturel": 50.10642590714816
+    },
+    "composite": 61.39351792499808,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.503014114115463
+  },
+  "Kirazlıtepe Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 5.22080780592007,
+      "poi_saglik": 5.543305457663006,
+      "poi_egitim": 4.9518184863058,
+      "yuksek_kapasite": 24.069606660438904,
+      "poi_otobus_duragi": 2.189554811884561,
+      "poi_yesil_alan": 3.3436489099061544,
+      "poi_gunluk_hizmet": 13.578832575418389,
+      "poi_sosyal_kulturel": 16.762367458280117
+    },
+    "scores": {
+      "poi_gida": 73.89596097039966,
+      "poi_saglik": 72.28347271168496,
+      "poi_egitim": 75.24090756847099,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 91.24178075246175,
+      "poi_yesil_alan": 86.62540436037538,
+      "poi_gunluk_hizmet": 45.68466969832644,
+      "poi_sosyal_kulturel": 32.95053016687953
+    },
+    "composite": 59.06772256361483,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.543305457663006
+  },
+  "Ferah Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 5.848014792231874,
+      "poi_saglik": 7.311538681282124,
+      "poi_egitim": 6.018948009844737,
+      "yuksek_kapasite": 20.075804108367777,
+      "poi_otobus_duragi": 3.83511754125166,
+      "poi_yesil_alan": 7.127708321149672,
+      "poi_gunluk_hizmet": 11.79742307224007,
+      "poi_sosyal_kulturel": 10.46662054917358
+    },
+    "scores": {
+      "poi_gida": 70.75992603884063,
+      "poi_saglik": 63.44230659358938,
+      "poi_egitim": 69.90525995077631,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 84.65952983499336,
+      "poi_yesil_alan": 71.48916671540131,
+      "poi_gunluk_hizmet": 52.81030771103972,
+      "poi_sosyal_kulturel": 58.13351780330568
+    },
+    "composite": 57.23378665248876,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.311538681282124
+  },
+  "Mehmet Akif Ersoy Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 4.4701433837360085,
+      "poi_saglik": 4.945178992329706,
+      "poi_egitim": 6.759056225236031,
+      "yuksek_kapasite": 29.19600655933352,
+      "poi_otobus_duragi": 2.402975589560346,
+      "poi_yesil_alan": 6.69523249241886,
+      "poi_gunluk_hizmet": 13.641903856365504,
+      "poi_sosyal_kulturel": 10.357948899849529
+    },
+    "scores": {
+      "poi_gida": 77.64928308131995,
+      "poi_saglik": 75.27410503835146,
+      "poi_egitim": 66.20471887381984,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 90.38809764175862,
+      "poi_yesil_alan": 73.21907003032454,
+      "poi_gunluk_hizmet": 45.432384574537984,
+      "poi_sosyal_kulturel": 58.568204400601886
+    },
+    "composite": 60.374392034384265,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.759056225236031
+  },
+  "Küçüksu Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 3.931177810836928,
+      "poi_saglik": 7.663891987393275,
+      "poi_egitim": 5.604337522237144,
+      "yuksek_kapasite": 50.20984953947755,
+      "poi_otobus_duragi": 2.927890537670776,
+      "poi_yesil_alan": 5.349431778488265,
+      "poi_gunluk_hizmet": 15.701740797513692,
+      "poi_sosyal_kulturel": 12.796699229734662
+    },
+    "scores": {
+      "poi_gida": 80.34411094581536,
+      "poi_saglik": 61.68054006303363,
+      "poi_egitim": 71.97831238881427,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 88.28843784931689,
+      "poi_yesil_alan": 78.60227288604695,
+      "poi_gunluk_hizmet": 37.193036809945234,
+      "poi_sosyal_kulturel": 48.81320308106135
+    },
+    "composite": 58.15445574850841,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.663891987393275
+  },
+  "Güzeltepe Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 7.526785675729767,
+      "poi_saglik": 7.925063785199831,
+      "poi_egitim": 6.616376944612013,
+      "yuksek_kapasite": 40.12519133075636,
+      "poi_otobus_duragi": 4.379080211495396,
+      "poi_yesil_alan": 6.819291472262666,
+      "poi_gunluk_hizmet": 9.643633411917326,
+      "poi_sosyal_kulturel": 11.565950473273817
+    },
+    "scores": {
+      "poi_gida": 62.36607162135117,
+      "poi_saglik": 60.37468107400085,
+      "poi_egitim": 66.91811527693994,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 82.48367915401842,
+      "poi_yesil_alan": 72.72283411094934,
+      "poi_gunluk_hizmet": 61.425466352330695,
+      "poi_sosyal_kulturel": 53.73619810690473
+    },
+    "composite": 54.715296745275175,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.925063785199831
+  },
+  "Bahçelievler Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 7.57393856848319,
+      "poi_saglik": 10.413367758075179,
+      "poi_egitim": 6.8744522949254385,
+      "yuksek_kapasite": 31.481871407190862,
+      "poi_otobus_duragi": 4.0226187234248885,
+      "poi_yesil_alan": 5.655826910996323,
+      "poi_gunluk_hizmet": 16.587797166778813,
+      "poi_sosyal_kulturel": 11.553005848451411
+    },
+    "scores": {
+      "poi_gida": 62.130307157584056,
+      "poi_saglik": 47.93316120962411,
+      "poi_egitim": 65.6277385253728,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 83.90952510630044,
+      "poi_yesil_alan": 77.37669235601471,
+      "poi_gunluk_hizmet": 33.64881133288474,
+      "poi_sosyal_kulturel": 53.787976606194356
+    },
+    "composite": 51.57356958644343,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 10.413367758075179
+  },
+  "Yavuztürk Mahallesi": {
+    "ilce_adi": "Üsküdar",
+    "avg_times": {
+      "poi_gida": 8.000105699999756,
+      "poi_saglik": 5.994730616589812,
+      "poi_egitim": 5.064287608162561,
+      "yuksek_kapasite": 17.474723207279933,
+      "poi_otobus_duragi": 3.0579778007871665,
+      "poi_yesil_alan": 3.609228602878711,
+      "poi_gunluk_hizmet": 20.88584380356812,
+      "poi_sosyal_kulturel": 11.20519626297915
+    },
+    "scores": {
+      "poi_gida": 59.99947150000122,
+      "poi_saglik": 70.02634691705094,
+      "poi_egitim": 74.67856195918719,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 87.76808879685134,
+      "poi_yesil_alan": 85.56308558848515,
+      "poi_gunluk_hizmet": 16.456624785727513,
+      "poi_sosyal_kulturel": 55.1792149480834
+    },
+    "composite": 56.946483857134254,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.000105699999756
+  }
+}

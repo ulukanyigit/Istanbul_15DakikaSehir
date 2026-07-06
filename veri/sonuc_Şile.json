@@ -1,0 +1,1614 @@
+{
+  "Kadıköy Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 66.66484555860275,
+      "poi_saglik": 80.46578383209221,
+      "poi_egitim": 75.12992327306755,
+      "poi_otobus_duragi": 11.269008425621372,
+      "poi_yesil_alan": 26.88418454745737,
+      "poi_gunluk_hizmet": 78.78318159900088,
+      "poi_sosyal_kulturel": 81.74343969462895
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 54.923966297514504,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 3.2954379778508702,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 80.46578383209221
+  },
+  "Çelebi Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 100.60037308633439,
+      "poi_saglik": 114.40131135982388,
+      "poi_egitim": 109.06545080079921,
+      "poi_otobus_duragi": 35.43893039921293,
+      "poi_yesil_alan": 62.51563701957093,
+      "poi_gunluk_hizmet": 112.71870912673255,
+      "poi_sosyal_kulturel": 115.67896722236058
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 114.40131135982388
+  },
+  "Bucaklı Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 39.20027211672162,
+      "poi_saglik": 50.999071579094725,
+      "poi_egitim": 46.545741416035575,
+      "poi_otobus_duragi": 18.05517678864645,
+      "poi_yesil_alan": 21.43168894069324,
+      "poi_gunluk_hizmet": 49.22461940174389,
+      "poi_sosyal_kulturel": 52.309165653288204
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 27.779292845414204,
+      "poi_yesil_alan": 14.273244237227045,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 3.522279321564368,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 50.999071579094725
+  },
+  "Geredeli Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 82.68882466117661,
+      "poi_saglik": 99.69721342250438,
+      "poi_egitim": 94.3613528634797,
+      "poi_otobus_duragi": 14.966026173570931,
+      "poi_yesil_alan": 92.50081123553541,
+      "poi_gunluk_hizmet": 98.01461118941303,
+      "poi_sosyal_kulturel": 100.97486928504107
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 40.135895305716275,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 2.408153718342976,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 99.69721342250438
+  },
+  "Göçe Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 20.4012477689546,
+      "poi_saglik": 37.07242314883259,
+      "poi_egitim": 31.736562589807942,
+      "poi_otobus_duragi": 3.528658327544646,
+      "poi_yesil_alan": 33.23106427660646,
+      "poi_gunluk_hizmet": 35.38982091574126,
+      "poi_sosyal_kulturel": 38.35007901136931
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 85.88536668982142,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 5.153122001389285,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 37.07242314883259
+  },
+  "Ağva Merkez Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 2.342885391206362,
+      "poi_saglik": 12.07220715777371,
+      "poi_egitim": 9.23929343346982,
+      "poi_otobus_duragi": 3.354052285779168,
+      "poi_yesil_alan": 4.470922769843734,
+      "poi_gunluk_hizmet": 11.313078986347092,
+      "poi_sosyal_kulturel": 9.07139222666911
+    },
+    "scores": {
+      "poi_gida": 88.28557304396818,
+      "poi_saglik": 39.63896421113146,
+      "poi_egitim": 53.8035328326509,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 86.58379085688333,
+      "poi_yesil_alan": 82.11630892062506,
+      "poi_gunluk_hizmet": 54.74768405461163,
+      "poi_sosyal_kulturel": 63.714431093323554
+    },
+    "composite": 56.27413951918622,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 12.07220715777371
+  },
+  "Kurfallı Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 25.73200182973597,
+      "poi_saglik": 32.25786470821558,
+      "poi_egitim": 31.91879658674002,
+      "poi_otobus_duragi": 9.044787645440692,
+      "poi_yesil_alan": 23.085149598565184,
+      "poi_gunluk_hizmet": 32.03297620926556,
+      "poi_sosyal_kulturel": 26.353097216091072
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 63.82084941823722,
+      "poi_yesil_alan": 7.659401605739258,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 4.824973173840337,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 32.25786470821558
+  },
+  "İsaköy Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 51.90765699409436,
+      "poi_saglik": 63.62633997880992,
+      "poi_egitim": 61.173938104411874,
+      "poi_otobus_duragi": 9.572256969818941,
+      "poi_yesil_alan": 53.30196460422053,
+      "poi_gunluk_hizmet": 62.20179790962156,
+      "poi_sosyal_kulturel": 60.45092927827254
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 61.71097212072423,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 3.7026583272434537,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 63.62633997880992
+  },
+  "Soğullu Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 109.62802107214952,
+      "poi_saglik": 126.87324387330523,
+      "poi_egitim": 121.53738331428058,
+      "poi_otobus_duragi": 74.3209899476743,
+      "poi_yesil_alan": 122.4199370875735,
+      "poi_gunluk_hizmet": 125.19064164021388,
+      "poi_sosyal_kulturel": 128.15089973584193
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 126.87324387330523
+  },
+  "Kalem Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 111.76210117000393,
+      "poi_saglik": 128.93965710263737,
+      "poi_egitim": 123.6037965436127,
+      "poi_otobus_duragi": 70.23837208242702,
+      "poi_yesil_alan": 123.81238542094957,
+      "poi_gunluk_hizmet": 127.25705486954602,
+      "poi_sosyal_kulturel": 130.21731296517407
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 128.93965710263737
+  },
+  "Çataklı Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 152.10841089638475,
+      "poi_saglik": 169.35363369754046,
+      "poi_egitim": 164.0177731385158,
+      "poi_otobus_duragi": 91.20508844334343,
+      "poi_yesil_alan": 164.9003269118087,
+      "poi_gunluk_hizmet": 167.6710314644491,
+      "poi_sosyal_kulturel": 170.63128956007714
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 169.35363369754046
+  },
+  "Göksu Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 133.10155270857746,
+      "poi_saglik": 130.67630325303685,
+      "poi_egitim": 123.7079735581613,
+      "poi_otobus_duragi": 37.25747993312103,
+      "poi_yesil_alan": 136.80648432766142,
+      "poi_gunluk_hizmet": 148.66417327664183,
+      "poi_sosyal_kulturel": 131.2613969565866
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 133.10155270857746
+  },
+  "Gökmaşlı Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 81.69189766508732,
+      "poi_saglik": 93.84508676628619,
+      "poi_egitim": 92.11849290090954,
+      "poi_otobus_duragi": 27.268428156251936,
+      "poi_yesil_alan": 83.7470583850733,
+      "poi_gunluk_hizmet": 93.32865552050791,
+      "poi_sosyal_kulturel": 89.37680394509393
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 93.84508676628619
+  },
+  "Şuayipli Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 65.95989586810643,
+      "poi_saglik": 73.03650400013944,
+      "poi_egitim": 72.50640791549247,
+      "poi_otobus_duragi": 13.210725188974525,
+      "poi_yesil_alan": 30.722824281786114,
+      "poi_gunluk_hizmet": 37.27510211688598,
+      "poi_sosyal_kulturel": 67.13173650801494
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 47.1570992441019,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 2.829425954646114,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 73.03650400013944
+  },
+  "Hacıllı Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 214.42258503532835,
+      "poi_saglik": 185.59380086173624,
+      "poi_egitim": 178.21735388289798,
+      "poi_otobus_duragi": 116.47823231840653,
+      "poi_yesil_alan": 227.21450105075238,
+      "poi_gunluk_hizmet": 229.9852056033927,
+      "poi_sosyal_kulturel": 185.69166289191708
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 214.42258503532835
+  },
+  "Bozgoca Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 93.51879059278541,
+      "poi_saglik": 100.59539872481844,
+      "poi_egitim": 100.06530264017144,
+      "poi_otobus_duragi": 13.37063796406244,
+      "poi_yesil_alan": 52.55298120724252,
+      "poi_gunluk_hizmet": 41.77865063162227,
+      "poi_sosyal_kulturel": 94.69063123269393
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 46.51744814375024,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 2.791046888625014,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 100.59539872481844
+  },
+  "Karacaköy Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 111.9449960292802,
+      "poi_saglik": 119.71346040696722,
+      "poi_egitim": 117.52346168048251,
+      "poi_otobus_duragi": 16.925057313666105,
+      "poi_yesil_alan": 75.90611429192238,
+      "poi_gunluk_hizmet": 76.85661875117661,
+      "poi_sosyal_kulturel": 113.89997071213995
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 32.29977074533558,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 1.9379862447201346,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 119.71346040696722
+  },
+  "İmrenli Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 148.62185156742453,
+      "poi_saglik": 140.46065148247794,
+      "poi_egitim": 134.31104601198862,
+      "poi_otobus_duragi": 14.478431663540851,
+      "poi_yesil_alan": 43.22738417501739,
+      "poi_gunluk_hizmet": 89.41987945509636,
+      "poi_sosyal_kulturel": 138.0665011995996
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 42.0862733458366,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 2.5251764007501962,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 148.62185156742453
+  },
+  "Sortullu Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 210.4145591683633,
+      "poi_saglik": 131.73386208451294,
+      "poi_egitim": 123.94929782171188,
+      "poi_otobus_duragi": 60.80368635879296,
+      "poi_yesil_alan": 179.99611839178718,
+      "poi_gunluk_hizmet": 225.97717973642764,
+      "poi_sosyal_kulturel": 131.97267470856917
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 210.4145591683633
+  },
+  "Karabeyli Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 166.22556292170626,
+      "poi_saglik": 116.65917414082716,
+      "poi_egitim": 107.7573036049084,
+      "poi_otobus_duragi": 18.581630860461814,
+      "poi_yesil_alan": 104.93423969081911,
+      "poi_gunluk_hizmet": 157.4878999608938,
+      "poi_sosyal_kulturel": 116.89798676488344
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 25.673476558152743,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 1.5404085934891645,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 166.22556292170626
+  },
+  "Akçakese Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 157.99379126716218,
+      "poi_saglik": 158.04206946906586,
+      "poi_egitim": 122.34847072067997,
+      "poi_otobus_duragi": 22.080727887309155,
+      "poi_yesil_alan": 55.29567122070926,
+      "poi_gunluk_hizmet": 109.07393180361989,
+      "poi_sosyal_kulturel": 154.8796837224193
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 11.677088450763373,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.7006253070458024,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 158.04206946906586
+  },
+  "Kabakoz Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 122.70203375469244,
+      "poi_saglik": 133.7082518223934,
+      "poi_egitim": 85.33219435433213,
+      "poi_otobus_duragi": 19.360929106982855,
+      "poi_yesil_alan": 82.28703099145389,
+      "poi_gunluk_hizmet": 128.3183438549403,
+      "poi_sosyal_kulturel": 128.7962608721578
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 22.55628357206858,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 1.3533770143241148,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 133.7082518223934
+  },
+  "Balibey Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 17.099680493000843,
+      "poi_saglik": 25.874066334141517,
+      "poi_egitim": 20.971532634665788,
+      "poi_otobus_duragi": 16.86641827098831,
+      "poi_yesil_alan": 16.730167978226888,
+      "poi_gunluk_hizmet": 31.67010567483722,
+      "poi_sosyal_kulturel": 22.485940278587712
+    },
+    "scores": {
+      "poi_gida": 14.501597534995781,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 32.534326916046766,
+      "poi_yesil_alan": 33.07932808709245,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 10.05623888564915
+    },
+    "composite": 10.069408488861963,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 25.874066334141517
+  },
+  "Hacı Kasım Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 5.218633651402106,
+      "poi_saglik": 7.3206779343132125,
+      "poi_egitim": 2.5006591270581984,
+      "poi_otobus_duragi": 5.972290846535514,
+      "poi_yesil_alan": 4.939245680072543,
+      "poi_gunluk_hizmet": 5.170533383314976,
+      "poi_sosyal_kulturel": 5.988211587956029
+    },
+    "scores": {
+      "poi_gida": 73.90683174298947,
+      "poi_saglik": 63.39661032843394,
+      "poi_egitim": 87.496704364709,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 76.11083661385794,
+      "poi_yesil_alan": 80.24301727970983,
+      "poi_gunluk_hizmet": 79.3178664667401,
+      "poi_sosyal_kulturel": 76.04715364817588
+    },
+    "composite": 64.17898534458024,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.3206779343132125
+  },
+  "Çavuş Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 13.230905492452038,
+      "poi_saglik": 20.160498309406865,
+      "poi_egitim": 19.912594915941565,
+      "poi_otobus_duragi": 9.34806066925883,
+      "poi_yesil_alan": 14.75309742005856,
+      "poi_gunluk_hizmet": 21.293744319113824,
+      "poi_sosyal_kulturel": 19.66980730166651
+    },
+    "scores": {
+      "poi_gida": 33.84547253773981,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.43702542029218083,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 62.60775732296469,
+      "poi_yesil_alan": 40.98761031976576,
+      "poi_gunluk_hizmet": 14.8250227235447,
+      "poi_sosyal_kulturel": 21.320770793333963
+    },
+    "composite": 18.53359677375589,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 20.160498309406865
+  },
+  "İmrendere Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 149.60510357364566,
+      "poi_saglik": 154.76054502515862,
+      "poi_egitim": 50.72047296338169,
+      "poi_otobus_duragi": 27.22509531069183,
+      "poi_yesil_alan": 132.68145323728538,
+      "poi_gunluk_hizmet": 152.56815689922018,
+      "poi_sosyal_kulturel": 145.82246631622735
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 154.76054502515862
+  },
+  "Ağaçdere Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 271.2546090639458,
+      "poi_saglik": 95.10920453317851,
+      "poi_egitim": 89.90869028129013,
+      "poi_otobus_duragi": 60.0731022204232,
+      "poi_yesil_alan": 205.9354478372845,
+      "poi_gunluk_hizmet": 287.32184266152666,
+      "poi_sosyal_kulturel": 85.27298494337437
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 271.2546090639458
+  },
+  "Osmanköy Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 198.24598723087587,
+      "poi_saglik": 90.65971884201826,
+      "poi_egitim": 82.8751545792173,
+      "poi_otobus_duragi": 30.997548570213166,
+      "poi_yesil_alan": 156.8788200099078,
+      "poi_gunluk_hizmet": 209.61084050246868,
+      "poi_sosyal_kulturel": 90.89853146607454
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 198.24598723087587
+  },
+  "Yeniköy Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 151.13069346162985,
+      "poi_saglik": 78.03552943706829,
+      "poi_egitim": 74.75803051893267,
+      "poi_otobus_duragi": 31.228498822771954,
+      "poi_yesil_alan": 142.90723134668687,
+      "poi_gunluk_hizmet": 166.96675808628098,
+      "poi_sosyal_kulturel": 76.89303480356519
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 151.13069346162985
+  },
+  "Yaylalı Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 184.6542899209194,
+      "poi_saglik": 48.523499984235464,
+      "poi_egitim": 53.65918577599743,
+      "poi_otobus_duragi": 21.623637490871133,
+      "poi_yesil_alan": 172.33658202797938,
+      "poi_gunluk_hizmet": 200.63918110554812,
+      "poi_sosyal_kulturel": 47.38100535073237
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 13.505450036515466,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.8103270021909279,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 184.6542899209194
+  },
+  "Çayırbaşı Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 58.32476528190311,
+      "poi_saglik": 71.20448847498206,
+      "poi_egitim": 24.150302227415715,
+      "poi_otobus_duragi": 11.894855402992473,
+      "poi_yesil_alan": 59.37545491234796,
+      "poi_gunluk_hizmet": 76.91506402706639,
+      "poi_sosyal_kulturel": 65.00479663117355
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 52.420578388030115,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 3.145234703281807,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 71.20448847498206
+  },
+  "Kumbaba Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 6.346151520944857,
+      "poi_saglik": 9.477791787257962,
+      "poi_egitim": 34.363799226759205,
+      "poi_otobus_duragi": 10.807657734202825,
+      "poi_yesil_alan": 5.923539993208366,
+      "poi_gunluk_hizmet": 25.47392829183721,
+      "poi_sosyal_kulturel": 9.865450774716154
+    },
+    "scores": {
+      "poi_gida": 68.26924239527573,
+      "poi_saglik": 52.611041063710196,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 56.769369063188705,
+      "poi_yesil_alan": 76.30584002716654,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 60.538196901135386
+    },
+    "composite": 42.34895599807668,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 34.363799226759205
+  },
+  "Ahmetli Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 76.39659082131433,
+      "poi_saglik": 95.38377760151617,
+      "poi_egitim": 29.2258097473617,
+      "poi_otobus_duragi": 11.490669115623206,
+      "poi_yesil_alan": 63.100468901624595,
+      "poi_gunluk_hizmet": 84.80549662666374,
+      "poi_sosyal_kulturel": 79.67529092189031
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 54.03732353750718,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 3.2422394122504303,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 95.38377760151617
+  },
+  "Meşrutiyet Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 52.06369310705982,
+      "poi_saglik": 69.61225557081555,
+      "poi_egitim": 28.424853136499074,
+      "poi_otobus_duragi": 13.71829867989476,
+      "poi_yesil_alan": 43.095843360441435,
+      "poi_gunluk_hizmet": 55.655226946603314,
+      "poi_sosyal_kulturel": 53.874860944746274
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 45.12680528042095,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 2.707608316825257,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 69.61225557081555
+  },
+  "Çengilli Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 297.1233853880779,
+      "poi_saglik": 119.11256385084012,
+      "poi_egitim": 124.58159935042588,
+      "poi_otobus_duragi": 32.79672012072442,
+      "poi_yesil_alan": 218.31535161151373,
+      "poi_gunluk_hizmet": 314.57830481682913,
+      "poi_sosyal_kulturel": 70.5355504908964
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 297.1233853880779
+  },
+  "Hasanlı Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 256.07040981459573,
+      "poi_saglik": 73.9484893080441,
+      "poi_egitim": 79.08417509980607,
+      "poi_otobus_duragi": 19.513618784990385,
+      "poi_yesil_alan": 161.14098646727902,
+      "poi_gunluk_hizmet": 277.9153639948468,
+      "poi_sosyal_kulturel": 36.73330011101738
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 21.945524860038457,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 1.3167314916023074,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 256.07040981459573
+  },
+  "Yazımanayır Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 228.00166996065875,
+      "poi_saglik": 53.550714501680076,
+      "poi_egitim": 50.19595025758638,
+      "poi_otobus_duragi": 27.639282047561153,
+      "poi_yesil_alan": 162.73508249808125,
+      "poi_gunluk_hizmet": 242.63076942407585,
+      "poi_sosyal_kulturel": 48.37472469354949
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 228.00166996065875
+  },
+  "Teke Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 203.07555465175554,
+      "poi_saglik": 69.92883775995018,
+      "poi_egitim": 77.64857356262475,
+      "poi_otobus_duragi": 40.66811847109977,
+      "poi_yesil_alan": 91.31859130465881,
+      "poi_gunluk_hizmet": 269.97578895313694,
+      "poi_sosyal_kulturel": 68.42438709694123
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 203.07555465175554
+  },
+  "Yaka Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 407.91514634045103,
+      "poi_saglik": 221.2321526576651,
+      "poi_egitim": 228.95188846033957,
+      "poi_otobus_duragi": 45.96871122094848,
+      "poi_yesil_alan": 320.94816710057563,
+      "poi_gunluk_hizmet": 426.5054450856143,
+      "poi_sosyal_kulturel": 159.3520850169689
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 407.91514634045103
+  },
+  "Değirmen Çayırı Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 335.07691187585516,
+      "poi_saglik": 148.73526797445479,
+      "poi_egitim": 156.45500377712935,
+      "poi_otobus_duragi": 14.735620989630606,
+      "poi_yesil_alan": 248.45128241736543,
+      "poi_gunluk_hizmet": 354.00856040240416,
+      "poi_sosyal_kulturel": 86.85520033375862
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 41.057516041477584,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 2.463450962488655,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 335.07691187585516
+  },
+  "Darlık Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 156.52675113640728,
+      "poi_saglik": 140.60331563212145,
+      "poi_egitim": 148.323051434796,
+      "poi_otobus_duragi": 38.54768516430956,
+      "poi_yesil_alan": 41.59932088295826,
+      "poi_gunluk_hizmet": 291.3686426552814,
+      "poi_sosyal_kulturel": 133.3273381813164
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 156.52675113640728
+  },
+  "Oruçoğlu Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 83.71486642624579,
+      "poi_saglik": 227.11375130204055,
+      "poi_egitim": 184.74181101967915,
+      "poi_otobus_duragi": 47.818438484512825,
+      "poi_yesil_alan": 103.96396941992403,
+      "poi_gunluk_hizmet": 282.8152105755118,
+      "poi_sosyal_kulturel": 93.44420218462204
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 227.11375130204055
+  },
+  "Ulupelit Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 90.26142106629945,
+      "poi_saglik": 206.61633735206843,
+      "poi_egitim": 154.4714415219401,
+      "poi_otobus_duragi": 34.58877833409853,
+      "poi_yesil_alan": 122.95721447045119,
+      "poi_gunluk_hizmet": 206.03483529378335,
+      "poi_sosyal_kulturel": 106.0320687599639
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 206.61633735206843
+  },
+  "Karamandere Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 151.6759883097601,
+      "poi_saglik": 114.06755342853835,
+      "poi_egitim": 56.19991359570943,
+      "poi_otobus_duragi": 36.26499001999604,
+      "poi_yesil_alan": 137.74806130120064,
+      "poi_gunluk_hizmet": 157.24358253859938,
+      "poi_sosyal_kulturel": 109.47144194790786
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 151.6759883097601
+  },
+  "Ovacık Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 168.86046684803074,
+      "poi_saglik": 94.64578244344666,
+      "poi_egitim": 75.69420407046373,
+      "poi_otobus_duragi": 21.991822198768524,
+      "poi_yesil_alan": 157.3875002743521,
+      "poi_gunluk_hizmet": 176.6036054942251,
+      "poi_sosyal_kulturel": 93.2270263584317
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 12.032711204925906,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.7219626722955543,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 168.86046684803074
+  },
+  "Korucu Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 144.4955516849431,
+      "poi_saglik": 139.5684251786792,
+      "poi_egitim": 54.790380713223094,
+      "poi_otobus_duragi": 29.769664607825685,
+      "poi_yesil_alan": 127.57190134858281,
+      "poi_gunluk_hizmet": 147.4586050105176,
+      "poi_sosyal_kulturel": 127.96012511021263
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 144.4955516849431
+  },
+  "Satmazlı Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 120.40705694833879,
+      "poi_saglik": 143.28795868759076,
+      "poi_egitim": 61.80858683077455,
+      "poi_otobus_duragi": 20.838999579305625,
+      "poi_yesil_alan": 104.1680750633707,
+      "poi_gunluk_hizmet": 124.0547787253055,
+      "poi_sosyal_kulturel": 122.80507022888264
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 16.6440016827775,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.9986401009666499,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 143.28795868759076
+  },
+  "Erenler Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 136.8254412630432,
+      "poi_saglik": 194.55605831896264,
+      "poi_egitim": 136.19121150114444,
+      "poi_otobus_duragi": 62.46955272315613,
+      "poi_yesil_alan": 124.00554994952951,
+      "poi_gunluk_hizmet": 212.62822393113453,
+      "poi_sosyal_kulturel": 149.82576891297384
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 194.55605831896264
+  },
+  "Karakiraz Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 137.72332888436603,
+      "poi_saglik": 120.84126636229713,
+      "poi_egitim": 103.8928463671149,
+      "poi_otobus_duragi": 44.96359549949624,
+      "poi_yesil_alan": 98.71307187403036,
+      "poi_gunluk_hizmet": 400.3267668429097,
+      "poi_sosyal_kulturel": 137.8877111960748
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 137.72332888436603
+  },
+  "Kurna Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 94.57935173999361,
+      "poi_saglik": 150.01846898734166,
+      "poi_egitim": 62.74653938173429,
+      "poi_otobus_duragi": 29.2679581486771,
+      "poi_yesil_alan": 71.18973984881303,
+      "poi_gunluk_hizmet": 361.0157586929497,
+      "poi_sosyal_kulturel": 94.74373405170236
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 150.01846898734166
+  },
+  "Kızılcaköy Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 89.32883277130458,
+      "poi_saglik": 114.40619122419243,
+      "poi_egitim": 74.55266007748223,
+      "poi_otobus_duragi": 37.841791648840335,
+      "poi_yesil_alan": 75.28630759997243,
+      "poi_gunluk_hizmet": 95.1730112619072,
+      "poi_sosyal_kulturel": 93.92330276548437
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 114.40619122419243
+  },
+  "Sofular Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 91.33031712669904,
+      "poi_saglik": 272.16287381075495,
+      "poi_egitim": 93.17337043520862,
+      "poi_otobus_duragi": 17.477998990362558,
+      "poi_yesil_alan": 91.29582264587486,
+      "poi_gunluk_hizmet": 311.33813096414764,
+      "poi_sosyal_kulturel": 93.30618463373027
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 30.088004038549766,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 1.805280242312986,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 272.16287381075495
+  },
+  "Alacalı Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 64.39497248306063,
+      "poi_saglik": 252.6404476029199,
+      "poi_egitim": 72.48819883487815,
+      "poi_otobus_duragi": 30.162284194417246,
+      "poi_yesil_alan": 70.3093273607131,
+      "poi_gunluk_hizmet": 295.92468308614843,
+      "poi_sosyal_kulturel": 68.16303105415435
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 252.6404476029199
+  },
+  "Doğancılı Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 63.799603287078355,
+      "poi_saglik": 207.9666332134816,
+      "poi_egitim": 67.92320101244475,
+      "poi_otobus_duragi": 45.090612309901914,
+      "poi_yesil_alan": 62.24215032475805,
+      "poi_gunluk_hizmet": 306.09490783670384,
+      "poi_sosyal_kulturel": 64.65332719161674
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 207.9666332134816
+  },
+  "Avcıkoru Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 102.68154388328011,
+      "poi_saglik": 139.71988165147235,
+      "poi_egitim": 126.23016423184667,
+      "poi_otobus_duragi": 55.22737946141502,
+      "poi_yesil_alan": 109.60940175702677,
+      "poi_gunluk_hizmet": 276.6390318566266,
+      "poi_sosyal_kulturel": 108.55945057503575
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 139.71988165147235
+  },
+  "Yeşilvadi Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 94.59888334207518,
+      "poi_saglik": 203.7501025531777,
+      "poi_egitim": 160.15623067120183,
+      "poi_otobus_duragi": 29.81338085756407,
+      "poi_yesil_alan": 152.84504787184025,
+      "poi_gunluk_hizmet": 184.51692259089248,
+      "poi_sosyal_kulturel": 111.71380694308196
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 203.7501025531777
+  },
+  "Bıçkıdere Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 31.85340333579519,
+      "poi_saglik": 244.09246499467747,
+      "poi_egitim": 171.0448979840008,
+      "poi_otobus_duragi": 22.239568462478857,
+      "poi_yesil_alan": 149.1579776439443,
+      "poi_gunluk_hizmet": 225.64046145440747,
+      "poi_sosyal_kulturel": 45.179097182458115
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 11.041726150084575,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.6625035690050745,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 244.09246499467747
+  },
+  "Kervansaray Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 60.679979924540774,
+      "poi_saglik": 271.81770476807077,
+      "poi_egitim": 165.01847474305416,
+      "poi_otobus_duragi": 48.05028554095459,
+      "poi_yesil_alan": 176.0830487415242,
+      "poi_gunluk_hizmet": 288.27148290504493,
+      "poi_sosyal_kulturel": 70.29945952150787
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 271.81770476807077
+  },
+  "Esenceli Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 88.42750819754802,
+      "poi_saglik": 341.91881755983445,
+      "poi_egitim": 268.5338185887429,
+      "poi_otobus_duragi": 44.34661435827481,
+      "poi_yesil_alan": 248.4253940907026,
+      "poi_gunluk_hizmet": 340.20568378511297,
+      "poi_sosyal_kulturel": 83.57326531857888
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 341.91881755983445
+  },
+  "Kömürlük Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 25.26297810579524,
+      "poi_saglik": 268.0044472071201,
+      "poi_egitim": 214.06843874370497,
+      "poi_otobus_duragi": 23.754859090581697,
+      "poi_yesil_alan": 207.7464700330617,
+      "poi_gunluk_hizmet": 266.29131343239857,
+      "poi_sosyal_kulturel": 46.0125181257924
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 4.980563637673219,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.2988338182603931,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 268.0044472071201
+  },
+  "Üvezli Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_otobus_duragi": 12.231250179418737,
+      "poi_gida": 60.421671074440226,
+      "poi_saglik": 210.74126926813034,
+      "poi_egitim": 163.00061196039655,
+      "poi_yesil_alan": 161.42438785589417,
+      "poi_gunluk_hizmet": 201.11239636839855,
+      "poi_sosyal_kulturel": 79.36516064809511
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 51.07499928232505,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 3.064499956939503,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 210.74126926813034
+  },
+  "Sahilköy Mahallesi": {
+    "ilce_adi": "Şile",
+    "avg_times": {
+      "poi_gida": 67.89790459073481,
+      "poi_saglik": 172.95540732271579,
+      "poi_egitim": 44.64100475107387,
+      "poi_otobus_duragi": 39.812962603383035,
+      "poi_yesil_alan": 48.43599326680188,
+      "poi_gunluk_hizmet": 343.8759478434393,
+      "poi_sosyal_kulturel": 68.06228690244357
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 172.95540732271579
+  }
+}

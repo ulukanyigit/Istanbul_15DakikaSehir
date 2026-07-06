@@ -1,0 +1,974 @@
+{
+  "Şerifali Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 8.195245568066602,
+      "poi_saglik": 7.553356067395988,
+      "poi_egitim": 7.437054707099378,
+      "yuksek_kapasite": 10.62503597922004,
+      "poi_otobus_duragi": 1.8690470724194526,
+      "poi_yesil_alan": 8.434316001510952,
+      "poi_gunluk_hizmet": 7.835283408276743,
+      "poi_sosyal_kulturel": 7.5727283919647235
+    },
+    "scores": {
+      "poi_gida": 59.02377215966699,
+      "poi_saglik": 62.23321966302006,
+      "poi_egitim": 62.81472646450311,
+      "yuksek_kapasite": 29.16642680519973,
+      "poi_otobus_duragi": 92.52381171032219,
+      "poi_yesil_alan": 66.26273599395618,
+      "poi_gunluk_hizmet": 68.65886636689302,
+      "poi_sosyal_kulturel": 69.7090864321411
+    },
+    "composite": 60.33075506128425,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.195245568066602
+  },
+  "Yukarı Dudullu Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 6.123563174098542,
+      "poi_saglik": 5.915730035838919,
+      "poi_egitim": 7.238589567337585,
+      "yuksek_kapasite": 6.435334189819216,
+      "poi_otobus_duragi": 3.15913696925557,
+      "poi_yesil_alan": 4.919411169552039,
+      "poi_gunluk_hizmet": 8.20026135442422,
+      "poi_sosyal_kulturel": 6.136324066063489
+    },
+    "scores": {
+      "poi_gida": 69.3821841295073,
+      "poi_saglik": 70.4213498208054,
+      "poi_egitim": 63.80705216331207,
+      "yuksek_kapasite": 57.0977720678719,
+      "poi_otobus_duragi": 87.36345212297772,
+      "poi_yesil_alan": 80.32235532179183,
+      "poi_gunluk_hizmet": 67.19895458230312,
+      "poi_sosyal_kulturel": 75.45470373574604
+    },
+    "composite": 70.12244419908392,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.238589567337585
+  },
+  "Esenşehir Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 7.035895915248207,
+      "poi_saglik": 6.0100763968744895,
+      "poi_egitim": 7.72952773793217,
+      "yuksek_kapasite": 8.098855684181691,
+      "poi_otobus_duragi": 3.267405061859883,
+      "poi_yesil_alan": 5.6886031118430935,
+      "poi_gunluk_hizmet": 8.703471619121268,
+      "poi_sosyal_kulturel": 12.430110601539349
+    },
+    "scores": {
+      "poi_gida": 64.82052042375896,
+      "poi_saglik": 69.94961801562755,
+      "poi_egitim": 61.352361310339155,
+      "yuksek_kapasite": 46.007628772122054,
+      "poi_otobus_duragi": 86.93037975256047,
+      "poi_yesil_alan": 77.24558755262763,
+      "poi_gunluk_hizmet": 65.18611352351493,
+      "poi_sosyal_kulturel": 50.279557593842604
+    },
+    "composite": 63.686177959684045,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.72952773793217
+  },
+  "Madenler Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 4.353463400239882,
+      "poi_saglik": 4.755405500666924,
+      "poi_egitim": 2.8202976178938193,
+      "yuksek_kapasite": 8.94244883105597,
+      "poi_otobus_duragi": 4.0538091632062985,
+      "poi_yesil_alan": 4.55115203427907,
+      "poi_gunluk_hizmet": 5.515926567840544,
+      "poi_sosyal_kulturel": 4.3559568748145425
+    },
+    "scores": {
+      "poi_gida": 78.2326829988006,
+      "poi_saglik": 76.22297249666539,
+      "poi_egitim": 85.8985119105309,
+      "yuksek_kapasite": 40.383674459626874,
+      "poi_otobus_duragi": 83.7847633471748,
+      "poi_yesil_alan": 81.79539186288372,
+      "poi_gunluk_hizmet": 77.93629372863784,
+      "poi_sosyal_kulturel": 82.57617250074183
+    },
+    "composite": 74.4928178360232,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.755405500666924
+  },
+  "Esenkent Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 8.107821035942024,
+      "poi_saglik": 13.606149744242058,
+      "poi_egitim": 7.468394065533161,
+      "yuksek_kapasite": 25.353694029278248,
+      "poi_otobus_duragi": 3.916880819300025,
+      "poi_yesil_alan": 7.346766072401538,
+      "poi_gunluk_hizmet": 14.16396283361377,
+      "poi_sosyal_kulturel": 17.11686594358957
+    },
+    "scores": {
+      "poi_gida": 59.46089482028988,
+      "poi_saglik": 31.969251278789713,
+      "poi_egitim": 62.658029672334195,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 84.3324767227999,
+      "poi_yesil_alan": 70.61293571039384,
+      "poi_gunluk_hizmet": 43.34414866554492,
+      "poi_sosyal_kulturel": 31.532536225641717
+    },
+    "composite": 44.793712181311214,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 13.606149744242058
+  },
+  "Necip Fazıl Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 8.786820038446733,
+      "poi_saglik": 5.400671898685106,
+      "poi_egitim": 5.454402647237991,
+      "yuksek_kapasite": 10.211945143694294,
+      "poi_otobus_duragi": 3.830986921858968,
+      "poi_yesil_alan": 4.251662225840713,
+      "poi_gunluk_hizmet": 10.41145239108323,
+      "poi_sosyal_kulturel": 10.540163948239883
+    },
+    "scores": {
+      "poi_gida": 56.06589980776634,
+      "poi_saglik": 72.99664050657448,
+      "poi_egitim": 72.72798676381005,
+      "yuksek_kapasite": 31.92036570870471,
+      "poi_otobus_duragi": 84.67605231256414,
+      "poi_yesil_alan": 82.99335109663714,
+      "poi_gunluk_hizmet": 58.35419043566708,
+      "poi_sosyal_kulturel": 57.83934420704047
+    },
+    "composite": 63.202080000127246,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.786820038446733
+  },
+  "Aşağı Dudullu Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 8.64016128564915,
+      "poi_saglik": 5.531480387853153,
+      "poi_egitim": 4.60420895099868,
+      "yuksek_kapasite": 11.231348116807945,
+      "poi_otobus_duragi": 2.763736353904058,
+      "poi_yesil_alan": 5.106492417787942,
+      "poi_gunluk_hizmet": 5.420634552401875,
+      "poi_sosyal_kulturel": 10.263073829750288
+    },
+    "scores": {
+      "poi_gida": 56.799193571754245,
+      "poi_saglik": 72.34259806073423,
+      "poi_egitim": 76.9789552450066,
+      "yuksek_kapasite": 25.12434588794703,
+      "poi_otobus_duragi": 88.94505458438377,
+      "poi_yesil_alan": 79.57403032884824,
+      "poi_gunluk_hizmet": 78.3174617903925,
+      "poi_sosyal_kulturel": 58.94770468099885
+    },
+    "composite": 63.69236342794362,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.64016128564915
+  },
+  "Huzur Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 13.805197327063581,
+      "poi_saglik": 3.4890559708059747,
+      "poi_egitim": 6.443428591346379,
+      "yuksek_kapasite": 7.068653500979376,
+      "poi_otobus_duragi": 2.276325525363416,
+      "poi_yesil_alan": 1.9857318054011865,
+      "poi_gunluk_hizmet": 10.00076541816097,
+      "poi_sosyal_kulturel": 20.305034641121132
+    },
+    "scores": {
+      "poi_gida": 30.974013364682097,
+      "poi_saglik": 82.55472014597012,
+      "poi_egitim": 67.78285704326811,
+      "yuksek_kapasite": 52.875643326804166,
+      "poi_otobus_duragi": 90.89469789854634,
+      "poi_yesil_alan": 92.05707277839525,
+      "poi_gunluk_hizmet": 59.99693832735612,
+      "poi_sosyal_kulturel": 18.779861435515464
+    },
+    "composite": 59.852821570296705,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 13.805197327063581
+  },
+  "Adem Yavuz Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 4.608493765046785,
+      "poi_saglik": 5.430893179649619,
+      "poi_egitim": 3.7175178075706783,
+      "yuksek_kapasite": 6.772313095819762,
+      "poi_otobus_duragi": 4.028362413161414,
+      "poi_yesil_alan": 4.439712377884851,
+      "poi_gunluk_hizmet": 14.038946866722483,
+      "poi_sosyal_kulturel": 12.596651871576377
+    },
+    "scores": {
+      "poi_gida": 76.95753117476607,
+      "poi_saglik": 72.84553410175191,
+      "poi_egitim": 81.41241096214661,
+      "yuksek_kapasite": 54.85124602786825,
+      "poi_otobus_duragi": 83.88655034735434,
+      "poi_yesil_alan": 82.2411504884606,
+      "poi_gunluk_hizmet": 43.844212533110074,
+      "poi_sosyal_kulturel": 49.613392513694485
+    },
+    "composite": 69.6462123916725,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.430893179649619
+  },
+  "Parseller Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 18.080959401478292,
+      "poi_saglik": 11.331645275984888,
+      "poi_egitim": 8.288534159595825,
+      "yuksek_kapasite": 8.522066333412559,
+      "poi_otobus_duragi": 5.5568803481826095,
+      "poi_yesil_alan": 3.3176740788688766,
+      "poi_gunluk_hizmet": 10.434736541283085,
+      "poi_sosyal_kulturel": 28.282253494995302
+    },
+    "scores": {
+      "poi_gida": 9.595202992608542,
+      "poi_saglik": 43.341773620075564,
+      "poi_egitim": 58.55732920202088,
+      "yuksek_kapasite": 43.186224443916274,
+      "poi_otobus_duragi": 77.77247860726956,
+      "poi_yesil_alan": 86.7293036845245,
+      "poi_gunluk_hizmet": 58.26105383486766,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 42.47325314030103,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 18.080959401478292
+  },
+  "Hekimbaşı Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 12.221657602781441,
+      "poi_saglik": 18.835509616988322,
+      "poi_egitim": 13.751882988236117,
+      "yuksek_kapasite": 29.436683446014126,
+      "poi_otobus_duragi": 5.228478535514573,
+      "poi_yesil_alan": 8.709693269414549,
+      "poi_gunluk_hizmet": 35.36705268135292,
+      "poi_sosyal_kulturel": 19.395541158181516
+    },
+    "scores": {
+      "poi_gida": 38.891711986092794,
+      "poi_saglik": 5.822451915058391,
+      "poi_egitim": 31.240585058819413,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 79.0860858579417,
+      "poi_yesil_alan": 65.16122692234181,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 22.41783536727394
+    },
+    "composite": 28.016090455307545,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 18.835509616988322
+  },
+  "Topağacı Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 8.780766603017158,
+      "poi_saglik": 6.23626927321161,
+      "poi_egitim": 9.613726703468021,
+      "yuksek_kapasite": 15.39668819778501,
+      "poi_otobus_duragi": 3.0742423378409147,
+      "poi_yesil_alan": 5.864305729301803,
+      "poi_gunluk_hizmet": 30.049922969477592,
+      "poi_sosyal_kulturel": 25.736423562806966
+    },
+    "scores": {
+      "poi_gida": 56.096166984914205,
+      "poi_saglik": 68.81865363394195,
+      "poi_egitim": 51.93136648265989,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 87.70303064863634,
+      "poi_yesil_alan": 76.5427770827928,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 44.448488213821136,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.613726703468021
+  },
+  "Kazım Karabekir Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 6.110129539247686,
+      "poi_saglik": 3.3918507258080943,
+      "poi_egitim": 6.144558660513514,
+      "yuksek_kapasite": 9.071302850288154,
+      "poi_otobus_duragi": 2.06048990418686,
+      "poi_yesil_alan": 5.214996649758271,
+      "poi_gunluk_hizmet": 18.276727242771297,
+      "poi_sosyal_kulturel": 13.68179538783645
+    },
+    "scores": {
+      "poi_gida": 69.44935230376157,
+      "poi_saglik": 83.04074637095952,
+      "poi_egitim": 69.27720669743242,
+      "yuksek_kapasite": 39.524647664745636,
+      "poi_otobus_duragi": 91.75804038325256,
+      "poi_yesil_alan": 79.14001340096691,
+      "poi_gunluk_hizmet": 26.893091028914807,
+      "poi_sosyal_kulturel": 45.27281844865419
+    },
+    "composite": 64.95402871223295,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.144558660513514
+  },
+  "İnkılap Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 9.16173887396557,
+      "poi_saglik": 7.6757007757073,
+      "poi_egitim": 6.4260586907539565,
+      "yuksek_kapasite": 20.78073149386147,
+      "poi_otobus_duragi": 2.5408367384304045,
+      "poi_yesil_alan": 7.199683950712138,
+      "poi_gunluk_hizmet": 14.109060312642603,
+      "poi_sosyal_kulturel": 11.467167566082153
+    },
+    "scores": {
+      "poi_gida": 54.191305630172145,
+      "poi_saglik": 61.6214961214635,
+      "poi_egitim": 67.86970654623022,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 89.83665304627839,
+      "poi_yesil_alan": 71.20126419715145,
+      "poi_gunluk_hizmet": 43.563758749429596,
+      "poi_sosyal_kulturel": 54.131329735671386
+    },
+    "composite": 52.98967720046278,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.16173887396557
+  },
+  "Dumlupınar Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 6.52104937358007,
+      "poi_saglik": 6.022623457838619,
+      "poi_egitim": 8.390717230587187,
+      "yuksek_kapasite": 13.495892126920797,
+      "poi_otobus_duragi": 3.097892844123384,
+      "poi_yesil_alan": 6.151423752993427,
+      "poi_gunluk_hizmet": 26.912119440407032,
+      "poi_sosyal_kulturel": 23.68086520861631
+    },
+    "scores": {
+      "poi_gida": 67.39475313209965,
+      "poi_saglik": 69.8868827108069,
+      "poi_egitim": 58.04641384706406,
+      "yuksek_kapasite": 10.027385820528023,
+      "poi_otobus_duragi": 87.60842862350646,
+      "poi_yesil_alan": 75.39430498802629,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 5.276539165534755
+    },
+    "composite": 49.451786190638686,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.390717230587187
+  },
+  "Elmalıkent Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 7.306172260283851,
+      "poi_saglik": 6.662681141336,
+      "poi_egitim": 6.110644954426919,
+      "yuksek_kapasite": 13.294555290254827,
+      "poi_otobus_duragi": 4.4875862450001005,
+      "poi_yesil_alan": 6.6296473157846165,
+      "poi_gunluk_hizmet": 15.579315074351078,
+      "poi_sosyal_kulturel": 13.032400050935347
+    },
+    "scores": {
+      "poi_gida": 63.46913869858075,
+      "poi_saglik": 66.68659429332,
+      "poi_egitim": 69.44677522786542,
+      "yuksek_kapasite": 11.36963139830115,
+      "poi_otobus_duragi": 82.0496550199996,
+      "poi_yesil_alan": 73.48141073686153,
+      "poi_gunluk_hizmet": 37.68273970259569,
+      "poi_sosyal_kulturel": 47.87039979625861
+    },
+    "composite": 56.2657050855826,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.306172260283851
+  },
+  "Tantavi Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 3.1354590946877336,
+      "poi_saglik": 4.382843403040606,
+      "poi_egitim": 4.358185317854181,
+      "yuksek_kapasite": 12.26337849884125,
+      "poi_otobus_duragi": 2.59241207032449,
+      "poi_yesil_alan": 3.7873732404879217,
+      "poi_gunluk_hizmet": 8.908151656479864,
+      "poi_sosyal_kulturel": 3.0692807021223985
+    },
+    "scores": {
+      "poi_gida": 84.32270452656134,
+      "poi_saglik": 78.08578298479696,
+      "poi_egitim": 78.20907341072909,
+      "yuksek_kapasite": 18.244143341058326,
+      "poi_otobus_duragi": 89.63035171870204,
+      "poi_yesil_alan": 84.85050703804832,
+      "poi_gunluk_hizmet": 64.36739337408055,
+      "poi_sosyal_kulturel": 87.7228771915104
+    },
+    "composite": 72.2908307463517,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.382843403040606
+  },
+  "Atatürk Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 1.9688157491275224,
+      "poi_saglik": 2.8312007229054172,
+      "poi_egitim": 3.688885539317758,
+      "yuksek_kapasite": 6.551373523317526,
+      "poi_otobus_duragi": 1.6683606426675213,
+      "poi_yesil_alan": 3.829957097508024,
+      "poi_gunluk_hizmet": 2.6443502511179235,
+      "poi_sosyal_kulturel": 3.2055745647243534
+    },
+    "scores": {
+      "poi_gida": 90.1559212543624,
+      "poi_saglik": 85.8439963854729,
+      "poi_egitim": 81.55557230341121,
+      "yuksek_kapasite": 56.32417651121649,
+      "poi_otobus_duragi": 93.32655742932991,
+      "poi_yesil_alan": 84.6801716099679,
+      "poi_gunluk_hizmet": 89.4225989955283,
+      "poi_sosyal_kulturel": 87.17770174110258
+    },
+    "composite": 82.27130596506063,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.688885539317758
+  },
+  "Yamanevler Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 5.513456500023558,
+      "poi_saglik": 4.936817982167829,
+      "poi_egitim": 6.329328249144129,
+      "yuksek_kapasite": 8.935257534436733,
+      "poi_otobus_duragi": 3.510758349657787,
+      "poi_yesil_alan": 8.430629310597444,
+      "poi_gunluk_hizmet": 4.350737356046631,
+      "poi_sosyal_kulturel": 6.7863216559744
+    },
+    "scores": {
+      "poi_gida": 72.4327174998822,
+      "poi_saglik": 75.31591008916085,
+      "poi_egitim": 68.35335875427936,
+      "yuksek_kapasite": 40.431616437088444,
+      "poi_otobus_duragi": 85.95696660136885,
+      "poi_yesil_alan": 66.27748275761023,
+      "poi_gunluk_hizmet": 82.59705057581348,
+      "poi_sosyal_kulturel": 72.8547133761024
+    },
+    "composite": 68.19134095814175,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.329328249144129
+  },
+  "Namık Kemal Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 1.8091405374314493,
+      "poi_saglik": 3.606756086912704,
+      "poi_egitim": 4.138886151262927,
+      "yuksek_kapasite": 9.877156824821803,
+      "poi_otobus_duragi": 1.362468381957977,
+      "poi_yesil_alan": 3.1846863771160354,
+      "poi_gunluk_hizmet": 4.707371952503413,
+      "poi_sosyal_kulturel": 4.9822908126206364
+    },
+    "scores": {
+      "poi_gida": 90.95429731284275,
+      "poi_saglik": 81.96621956543649,
+      "poi_egitim": 79.30556924368537,
+      "yuksek_kapasite": 34.15228783452131,
+      "poi_otobus_duragi": 94.55012647216809,
+      "poi_yesil_alan": 87.26125449153585,
+      "poi_gunluk_hizmet": 81.17051218998634,
+      "poi_sosyal_kulturel": 80.07083674951745
+    },
+    "composite": 77.2422569066187,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.138886151262927
+  },
+  "Fatih Sultan Mehmet Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 34.65669840314282,
+      "poi_saglik": 35.42886070521662,
+      "poi_egitim": 22.501554244869357,
+      "yuksek_kapasite": 45.947231638982636,
+      "poi_otobus_duragi": 16.306484568740835,
+      "poi_yesil_alan": 22.86717538982365,
+      "poi_gunluk_hizmet": 44.73811468900899,
+      "poi_sosyal_kulturel": 37.854908571131375
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 34.77406172503667,
+      "poi_yesil_alan": 8.531298440705404,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 3.1955125007939027,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 35.42886070521662
+  },
+  "Esenevler Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 0.5697844844227796,
+      "poi_saglik": 1.4007853530045005,
+      "poi_egitim": 3.674659933824684,
+      "yuksek_kapasite": 18.39916257016085,
+      "poi_otobus_duragi": 1.7792107060028253,
+      "poi_yesil_alan": 2.300139877099729,
+      "poi_gunluk_hizmet": 3.861358215484607,
+      "poi_sosyal_kulturel": 8.220027625265791
+    },
+    "scores": {
+      "poi_gida": 97.1510775778861,
+      "poi_saglik": 92.9960732349775,
+      "poi_egitim": 81.62670033087657,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 92.8831571759887,
+      "poi_yesil_alan": 90.79944049160108,
+      "poi_gunluk_hizmet": 84.55456713806157,
+      "poi_sosyal_kulturel": 67.11988949893683
+    },
+    "composite": 74.49698998057237,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.674659933824684
+  },
+  "İstiklal Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 2.848993046734209,
+      "poi_saglik": 2.5766992189872115,
+      "poi_egitim": 5.528121745264808,
+      "yuksek_kapasite": 14.324278204255082,
+      "poi_otobus_duragi": 1.8806685525815643,
+      "poi_yesil_alan": 2.8055939971912895,
+      "poi_gunluk_hizmet": 4.012597104096062,
+      "poi_sosyal_kulturel": 7.984645568843305
+    },
+    "scores": {
+      "poi_gida": 85.75503476632895,
+      "poi_saglik": 87.11650390506394,
+      "poi_egitim": 72.35939127367597,
+      "yuksek_kapasite": 4.504811971632783,
+      "poi_otobus_duragi": 92.47732578967374,
+      "poi_yesil_alan": 88.77762401123485,
+      "poi_gunluk_hizmet": 83.94961158361576,
+      "poi_sosyal_kulturel": 68.06141772462678
+    },
+    "composite": 70.65390099715047,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.528121745264808
+  },
+  "Atakent Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 2.729117222010304,
+      "poi_saglik": 2.8534029131950382,
+      "poi_egitim": 2.381977144001258,
+      "yuksek_kapasite": 15.956320500263226,
+      "poi_otobus_duragi": 2.1930970437569965,
+      "poi_yesil_alan": 1.163187682422706,
+      "poi_gunluk_hizmet": 4.829290612595357,
+      "poi_sosyal_kulturel": 6.537736841481763
+    },
+    "scores": {
+      "poi_gida": 86.35441388994848,
+      "poi_saglik": 85.73298543402481,
+      "poi_egitim": 88.09011427999371,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 91.22761182497202,
+      "poi_yesil_alan": 95.34724927030918,
+      "poi_gunluk_hizmet": 80.68283754961857,
+      "poi_sosyal_kulturel": 73.84905263407295
+    },
+    "composite": 73.19227404292258,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 2.8534029131950382
+  },
+  "Finanskent Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 9.398215425831442,
+      "poi_saglik": 9.784505117877812,
+      "poi_egitim": 9.82006553989808,
+      "yuksek_kapasite": 19.005203469661343,
+      "poi_otobus_duragi": 6.31768805386372,
+      "poi_yesil_alan": 9.381760547799589,
+      "poi_gunluk_hizmet": 8.389184193643827,
+      "poi_sosyal_kulturel": 11.625936094933339
+    },
+    "scores": {
+      "poi_gida": 53.00892287084279,
+      "poi_saglik": 51.07747441061095,
+      "poi_egitim": 50.8996723005096,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 74.72924778454512,
+      "poi_yesil_alan": 62.472957808801645,
+      "poi_gunluk_hizmet": 66.44326322542469,
+      "poi_sosyal_kulturel": 53.49625562026665
+    },
+    "composite": 47.699462127648076,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.82006553989808
+  },
+  "Armağanevler Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 3.545925473915555,
+      "poi_saglik": 3.3628696922895003,
+      "poi_egitim": 3.925738547640875,
+      "yuksek_kapasite": 13.853069982312382,
+      "poi_otobus_duragi": 3.383123426558061,
+      "poi_yesil_alan": 2.826347774409035,
+      "poi_gunluk_hizmet": 8.798753147639953,
+      "poi_sosyal_kulturel": 6.266028656672026
+    },
+    "scores": {
+      "poi_gida": 82.27037263042223,
+      "poi_saglik": 83.18565153855249,
+      "poi_egitim": 80.37130726179562,
+      "yuksek_kapasite": 7.646200117917457,
+      "poi_otobus_duragi": 86.46750629376776,
+      "poi_yesil_alan": 88.69460890236385,
+      "poi_gunluk_hizmet": 64.80498740944019,
+      "poi_sosyal_kulturel": 74.9358853733119
+    },
+    "composite": 70.3281894623393,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.925738547640875
+  },
+  "Site Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 3.6320505353014916,
+      "poi_saglik": 4.585678539407266,
+      "poi_egitim": 2.628268305330864,
+      "yuksek_kapasite": 20.25434709160301,
+      "poi_otobus_duragi": 2.0347046420577497,
+      "poi_yesil_alan": 5.215510257548018,
+      "poi_gunluk_hizmet": 7.319163672723492,
+      "poi_sosyal_kulturel": 4.7971454817055195
+    },
+    "scores": {
+      "poi_gida": 81.83974732349255,
+      "poi_saglik": 77.07160730296367,
+      "poi_egitim": 86.85865847334568,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 91.861181431769,
+      "poi_yesil_alan": 79.13795896980793,
+      "poi_gunluk_hizmet": 70.72334530910604,
+      "poi_sosyal_kulturel": 80.81141807317792
+    },
+    "composite": 68.92881242051487,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.585678539407266
+  },
+  "Çamlık Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 6.931585039916684,
+      "poi_saglik": 5.241535150589678,
+      "poi_egitim": 9.924929267206632,
+      "yuksek_kapasite": 27.10180979639555,
+      "poi_otobus_duragi": 3.477267945444149,
+      "poi_yesil_alan": 5.556988091368781,
+      "poi_gunluk_hizmet": 8.21447260276328,
+      "poi_sosyal_kulturel": 12.041377369599374
+    },
+    "scores": {
+      "poi_gida": 65.34207480041658,
+      "poi_saglik": 73.79232424705161,
+      "poi_egitim": 50.375353663966834,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 86.09092821822341,
+      "poi_yesil_alan": 77.77204763452488,
+      "poi_gunluk_hizmet": 67.14210958894688,
+      "poi_sosyal_kulturel": 51.834490521602504
+    },
+    "composite": 56.44605403248125,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.924929267206632
+  },
+  "Tatlısu Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 1.89105793372843,
+      "poi_saglik": 2.4021746383828817,
+      "poi_egitim": 5.154480073711801,
+      "yuksek_kapasite": 23.496905212436655,
+      "poi_otobus_duragi": 1.7462282370903595,
+      "poi_yesil_alan": 4.778596882095162,
+      "poi_gunluk_hizmet": 4.6500133765783005,
+      "poi_sosyal_kulturel": 4.281859772092116
+    },
+    "scores": {
+      "poi_gida": 90.54471033135785,
+      "poi_saglik": 87.98912680808559,
+      "poi_egitim": 74.227599631441,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 93.01508705163857,
+      "poi_yesil_alan": 80.88561247161935,
+      "poi_gunluk_hizmet": 81.3999464936868,
+      "poi_sosyal_kulturel": 82.87256091163154
+    },
+    "composite": 71.8964181156761,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.154480073711801
+  },
+  "Çakmak Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 4.404492645324276,
+      "poi_saglik": 3.776451349575917,
+      "poi_egitim": 6.39017611992212,
+      "yuksek_kapasite": 13.4172956998769,
+      "poi_otobus_duragi": 2.9753742684108047,
+      "poi_yesil_alan": 1.4831430520216122,
+      "poi_gunluk_hizmet": 5.2393080853921,
+      "poi_sosyal_kulturel": 6.406973435949342
+    },
+    "scores": {
+      "poi_gida": 77.97753677337862,
+      "poi_saglik": 81.11774325212042,
+      "poi_egitim": 68.0491194003894,
+      "yuksek_kapasite": 10.551362000820664,
+      "poi_otobus_duragi": 88.09850292635679,
+      "poi_yesil_alan": 94.06742779191354,
+      "poi_gunluk_hizmet": 79.0427676584316,
+      "poi_sosyal_kulturel": 74.37210625620263
+    },
+    "composite": 69.45770714895961,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.39017611992212
+  },
+  "Tepeüstü Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 2.631374819785,
+      "poi_saglik": 2.973337951225068,
+      "poi_egitim": 3.6768254881234808,
+      "yuksek_kapasite": 7.020037408531358,
+      "poi_otobus_duragi": 3.0116914551350504,
+      "poi_yesil_alan": 4.053606243690928,
+      "poi_gunluk_hizmet": 2.4457688674090603,
+      "poi_sosyal_kulturel": 5.506068773956788
+    },
+    "scores": {
+      "poi_gida": 86.843125901075,
+      "poi_saglik": 85.13331024387466,
+      "poi_egitim": 81.6158725593826,
+      "yuksek_kapasite": 53.19975060979094,
+      "poi_otobus_duragi": 87.9532341794598,
+      "poi_yesil_alan": 83.7855750252363,
+      "poi_gunluk_hizmet": 90.21692453036377,
+      "poi_sosyal_kulturel": 77.97572490417285
+    },
+    "composite": 79.58303654934656,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.6768254881234808
+  },
+  "Ihlamurkuyu Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 10.274384117922713,
+      "poi_saglik": 8.858610144173603,
+      "poi_egitim": 9.624198912336578,
+      "yuksek_kapasite": 9.838094863091822,
+      "poi_otobus_duragi": 3.3836816699871024,
+      "poi_yesil_alan": 8.063457418606843,
+      "poi_gunluk_hizmet": 8.707869984620096,
+      "poi_sosyal_kulturel": 12.26895991122985
+    },
+    "scores": {
+      "poi_gida": 48.62807941038644,
+      "poi_saglik": 55.706949279131976,
+      "poi_egitim": 51.879005438317115,
+      "yuksek_kapasite": 34.412700912721185,
+      "poi_otobus_duragi": 86.4652733200516,
+      "poi_yesil_alan": 67.74617032557263,
+      "poi_gunluk_hizmet": 65.16852006151962,
+      "poi_sosyal_kulturel": 50.9241603550806
+    },
+    "composite": 54.050724795215906,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 10.274384117922713
+  },
+  "Mehmet Akif Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 2.5232237369629393,
+      "poi_saglik": 1.7166488083960612,
+      "poi_egitim": 1.9848682180979504,
+      "yuksek_kapasite": 16.797755560548154,
+      "poi_otobus_duragi": 2.2389374534521527,
+      "poi_yesil_alan": 3.022471008879231,
+      "poi_gunluk_hizmet": 5.542487940442236,
+      "poi_sosyal_kulturel": 3.6227568202829405
+    },
+    "scores": {
+      "poi_gida": 87.3838813151853,
+      "poi_saglik": 91.41675595801969,
+      "poi_egitim": 90.07565890951025,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 91.04425018619139,
+      "poi_yesil_alan": 87.91011596448308,
+      "poi_gunluk_hizmet": 77.83004823823106,
+      "poi_sosyal_kulturel": 85.50897271886824
+    },
+    "composite": 74.93749959214325,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 2.5232237369629393
+  },
+  "Altınşehir Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 4.234010206645894,
+      "poi_saglik": 4.460392599546449,
+      "poi_egitim": 5.602344991950786,
+      "yuksek_kapasite": 9.718500300540484,
+      "poi_otobus_duragi": 2.49317310915791,
+      "poi_yesil_alan": 5.542954480292497,
+      "poi_gunluk_hizmet": 7.982155607232943,
+      "poi_sosyal_kulturel": 6.0862311705797465
+    },
+    "scores": {
+      "poi_gida": 78.82994896677053,
+      "poi_saglik": 77.69803700226777,
+      "poi_egitim": 71.98827504024608,
+      "yuksek_kapasite": 35.20999799639678,
+      "poi_otobus_duragi": 90.02730756336837,
+      "poi_yesil_alan": 77.82818207883001,
+      "poi_gunluk_hizmet": 68.07137757106823,
+      "poi_sosyal_kulturel": 75.65507531768101
+    },
+    "composite": 70.81649296984354,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.602344991950786
+  },
+  "Cemil Meriç Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 19.809342137885615,
+      "poi_saglik": 20.110152578261168,
+      "poi_egitim": 17.45706980081205,
+      "yuksek_kapasite": 25.47817618674207,
+      "poi_otobus_duragi": 9.60464638643401,
+      "poi_yesil_alan": 15.462543494534609,
+      "poi_gunluk_hizmet": 25.687834611806714,
+      "poi_sosyal_kulturel": 29.963922971553416
+    },
+    "scores": {
+      "poi_gida": 0.9532893105719253,
+      "poi_saglik": 0.0,
+      "poi_egitim": 12.714650995939747,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 61.58141445426395,
+      "poi_yesil_alan": 38.149826021861564,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 10.478858955472955,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 20.110152578261168
+  },
+  "Dudullu OSB Mahallesi": {
+    "ilce_adi": "Ümraniye",
+    "avg_times": {
+      "poi_gida": 14.772273384988907,
+      "poi_saglik": 15.114958408952246,
+      "poi_egitim": 15.08215052036114,
+      "yuksek_kapasite": 20.991343558094638,
+      "poi_otobus_duragi": 2.90533178124122,
+      "poi_yesil_alan": 8.204624092768965,
+      "poi_gunluk_hizmet": 8.331821210644017,
+      "poi_sosyal_kulturel": 21.811166262810435
+    },
+    "scores": {
+      "poi_gida": 26.138633075055463,
+      "poi_saglik": 24.42520795523877,
+      "poi_egitim": 24.589247398194303,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 88.37867287503511,
+      "poi_yesil_alan": 67.18150362892415,
+      "poi_gunluk_hizmet": 66.67271515742392,
+      "poi_sosyal_kulturel": 12.755334948758257
+    },
+    "composite": 31.19868534320265,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 15.114958408952246
+  }
+}

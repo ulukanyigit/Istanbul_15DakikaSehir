@@ -1,0 +1,461 @@
+{
+  "Aydınlı Mahallesi": {
+    "ilce_adi": "Tuzla",
+    "avg_times": {
+      "poi_gida": 41.96483229547684,
+      "poi_saglik": 47.20034838159382,
+      "poi_egitim": 43.65897706686437,
+      "yuksek_kapasite": 75.91054826024155,
+      "poi_otobus_duragi": 21.703249138880604,
+      "poi_yesil_alan": 37.96064461178806,
+      "poi_gunluk_hizmet": 34.52458805693907,
+      "poi_sosyal_kulturel": 46.29886593620588
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 13.187003444477586,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.7912202066686551,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 47.20034838159382
+  },
+  "Mescit Mahallesi": {
+    "ilce_adi": "Tuzla",
+    "avg_times": {
+      "poi_gida": 45.25756902054221,
+      "poi_saglik": 47.26488083298578,
+      "poi_egitim": 51.195824552723096,
+      "yuksek_kapasite": 82.91452794040342,
+      "poi_otobus_duragi": 41.96392733882122,
+      "poi_yesil_alan": 49.459774777660115,
+      "poi_gunluk_hizmet": 43.12794315342402,
+      "poi_sosyal_kulturel": 46.122349407620995
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 51.195824552723096
+  },
+  "Orhanlı Mahallesi": {
+    "ilce_adi": "Tuzla",
+    "avg_times": {
+      "poi_gida": 23.92520767219646,
+      "poi_saglik": 27.78917737318838,
+      "poi_egitim": 26.37841306422261,
+      "yuksek_kapasite": 77.32512280989991,
+      "poi_otobus_duragi": 9.244042895305926,
+      "poi_yesil_alan": 16.898798014176375,
+      "poi_gunluk_hizmet": 22.978327177799382,
+      "poi_sosyal_kulturel": 29.783112882190284
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 63.0238284187763,
+      "poi_yesil_alan": 32.4048079432945,
+      "poi_gunluk_hizmet": 8.086691288802472,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 8.398389302194987,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 27.78917737318838
+  },
+  "Anadolu Mahallesi": {
+    "ilce_adi": "Tuzla",
+    "avg_times": {
+      "poi_gida": 26.04608433925491,
+      "poi_saglik": 20.357333056022735,
+      "poi_egitim": 11.605795024683681,
+      "yuksek_kapasite": 75.77918938918678,
+      "poi_otobus_duragi": 8.757637734736754,
+      "poi_yesil_alan": 16.39488171792208,
+      "poi_gunluk_hizmet": 21.13875197924124,
+      "poi_sosyal_kulturel": 29.411766519651884
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 41.971024876581595,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 64.96944906105298,
+      "poi_yesil_alan": 34.42047312831168,
+      "poi_gunluk_hizmet": 15.444992083035046,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 14.601311288451058,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 26.04608433925491
+  },
+  "Fatih Mahallesi": {
+    "ilce_adi": "Tuzla",
+    "avg_times": {
+      "poi_gida": 18.42586034197425,
+      "poi_saglik": 36.30418772405136,
+      "poi_egitim": 16.276381364820967,
+      "yuksek_kapasite": 43.98313998478517,
+      "poi_otobus_duragi": 6.129391696369778,
+      "poi_yesil_alan": 34.06722565581268,
+      "poi_gunluk_hizmet": 29.346938550076178,
+      "poi_sosyal_kulturel": 34.56582661239403
+    },
+    "scores": {
+      "poi_gida": 7.870698290128752,
+      "poi_saglik": 0.0,
+      "poi_egitim": 18.61809317589517,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 75.48243321452088,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 8.3660237979608,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 36.30418772405136
+  },
+  "Tepeören Mahallesi": {
+    "ilce_adi": "Tuzla",
+    "avg_times": {
+      "poi_gida": 40.50286933997306,
+      "poi_saglik": 42.831312834532476,
+      "poi_egitim": 37.439275215526564,
+      "yuksek_kapasite": 112.36630696253911,
+      "poi_otobus_duragi": 15.977881279048383,
+      "poi_yesil_alan": 40.0933514504379,
+      "poi_gunluk_hizmet": 37.70241217109246,
+      "poi_sosyal_kulturel": 42.18461145165444
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 36.08847488380646,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 2.1653084930283875,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 42.831312834532476
+  },
+  "Orta Mahallesi": {
+    "ilce_adi": "Tuzla",
+    "avg_times": {
+      "poi_gida": 19.518999786926944,
+      "poi_saglik": 19.62333900519,
+      "poi_egitim": 20.38357779444544,
+      "yuksek_kapasite": 100.48005875157936,
+      "poi_otobus_duragi": 11.200145721131108,
+      "poi_yesil_alan": 17.722209287762126,
+      "poi_gunluk_hizmet": 19.47979293871743,
+      "poi_sosyal_kulturel": 20.064817562728308
+    },
+    "scores": {
+      "poi_gida": 2.4050010653652754,
+      "poi_saglik": 1.883304974049993,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 55.19941711547557,
+      "poi_yesil_alan": 29.1111628489515,
+      "poi_gunluk_hizmet": 22.08082824513028,
+      "poi_sosyal_kulturel": 19.74072974908677
+    },
+    "composite": 11.341240266533905,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 20.38357779444544
+  },
+  "Akfırat Mahallesi": {
+    "ilce_adi": "Tuzla",
+    "avg_times": {
+      "poi_gida": 45.65793681152393,
+      "poi_saglik": 64.62758444605706,
+      "poi_egitim": 38.84934478583695,
+      "yuksek_kapasite": 159.55962701915618,
+      "poi_otobus_duragi": 17.45280998687976,
+      "poi_yesil_alan": 59.95542742515947,
+      "poi_gunluk_hizmet": 96.3178647991775,
+      "poi_sosyal_kulturel": 93.57664502127899
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 30.188760052480955,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 1.8113256031488572,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 64.62758444605706
+  },
+  "Şifa Mahallesi": {
+    "ilce_adi": "Tuzla",
+    "avg_times": {
+      "poi_gida": 19.2992341420233,
+      "poi_saglik": 2.854120773988336,
+      "poi_egitim": 7.466143318289353,
+      "yuksek_kapasite": 130.07012055571144,
+      "poi_otobus_duragi": 1.172717581312378,
+      "poi_yesil_alan": 4.90543554953064,
+      "poi_gunluk_hizmet": 8.9488944046939,
+      "poi_sosyal_kulturel": 85.87816908104563
+    },
+    "scores": {
+      "poi_gida": 3.503829289883509,
+      "poi_saglik": 85.72939613005832,
+      "poi_egitim": 62.669283408553234,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 95.3091296747505,
+      "poi_yesil_alan": 80.37825780187744,
+      "poi_gunluk_hizmet": 64.20442238122439,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 43.58692983249177,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 19.2992341420233
+  },
+  "Mimar Sinan Mahallesi": {
+    "ilce_adi": "Tuzla",
+    "avg_times": {
+      "poi_gida": 9.613078524957519,
+      "poi_saglik": 5.348853417099395,
+      "poi_egitim": 7.205069884675973,
+      "yuksek_kapasite": 119.04530025955751,
+      "poi_otobus_duragi": 1.6950452705771208,
+      "poi_yesil_alan": 3.085467324715241,
+      "poi_gunluk_hizmet": 9.15498559270613,
+      "poi_sosyal_kulturel": 74.85334878489171
+    },
+    "scores": {
+      "poi_gida": 51.93460737521241,
+      "poi_saglik": 73.25573291450303,
+      "poi_egitim": 63.97465057662013,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 93.21981891769151,
+      "poi_yesil_alan": 87.65813070113904,
+      "poi_gunluk_hizmet": 63.38005762917549,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 51.008714834777734,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.613078524957519
+  },
+  "İstasyon Mahallesi": {
+    "ilce_adi": "Tuzla",
+    "avg_times": {
+      "poi_gida": 56.10614892162218,
+      "poi_saglik": 53.08788528138847,
+      "poi_egitim": 53.36869782253615,
+      "yuksek_kapasite": 94.69824304782004,
+      "poi_otobus_duragi": 46.600124858099605,
+      "poi_yesil_alan": 48.090798285555195,
+      "poi_gunluk_hizmet": 52.390064398518,
+      "poi_sosyal_kulturel": 78.33231988780638
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 56.10614892162218
+  },
+  "Cami Mahallesi": {
+    "ilce_adi": "Tuzla",
+    "avg_times": {
+      "poi_gida": 4.860177673517933,
+      "poi_saglik": 5.534813507688744,
+      "poi_egitim": 10.868748221871622,
+      "yuksek_kapasite": 25.427712173612157,
+      "poi_otobus_duragi": 4.845696567918615,
+      "poi_yesil_alan": 4.792864597674614,
+      "poi_gunluk_hizmet": 10.928850479893253,
+      "poi_sosyal_kulturel": 5.7084153708339205
+    },
+    "scores": {
+      "poi_gida": 75.69911163241034,
+      "poi_saglik": 72.32593246155628,
+      "poi_egitim": 45.65625889064189,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 80.61721372832554,
+      "poi_yesil_alan": 80.82854160930155,
+      "poi_gunluk_hizmet": 56.28459808042698,
+      "poi_sosyal_kulturel": 77.16633851666433
+    },
+    "composite": 59.99875535162724,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 10.868748221871622
+  },
+  "Yayla Mahallesi": {
+    "ilce_adi": "Tuzla",
+    "avg_times": {
+      "poi_gida": 5.294666676054161,
+      "poi_saglik": 5.897359221396384,
+      "poi_egitim": 3.164671989274616,
+      "yuksek_kapasite": 19.570900865650994,
+      "poi_otobus_duragi": 2.7693301094784926,
+      "poi_yesil_alan": 3.4008784388398423,
+      "poi_gunluk_hizmet": 7.530025372000695,
+      "poi_sosyal_kulturel": 15.101926426409115
+    },
+    "scores": {
+      "poi_gida": 73.5266666197292,
+      "poi_saglik": 70.51320389301809,
+      "poi_egitim": 84.17664005362693,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 88.92267956208603,
+      "poi_yesil_alan": 86.39648624464063,
+      "poi_gunluk_hizmet": 69.87989851199721,
+      "poi_sosyal_kulturel": 39.59229429436354
+    },
+    "composite": 61.68211412571794,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.897359221396384
+  },
+  "Postane Mahallesi": {
+    "ilce_adi": "Tuzla",
+    "avg_times": {
+      "poi_gida": 13.088001740868652,
+      "poi_saglik": 12.630049474173555,
+      "poi_egitim": 12.332772422796234,
+      "yuksek_kapasite": 46.75821646764066,
+      "poi_otobus_duragi": 6.767160511582965,
+      "poi_yesil_alan": 6.620259845185906,
+      "poi_gunluk_hizmet": 27.128956301546925,
+      "poi_sosyal_kulturel": 11.045719985547015
+    },
+    "scores": {
+      "poi_gida": 34.559991295656744,
+      "poi_saglik": 36.849752629132226,
+      "poi_egitim": 38.336137886018825,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 72.93135795366814,
+      "poi_yesil_alan": 73.51896061925638,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 55.81712005781194
+    },
+    "composite": 38.46885259630531,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 13.088001740868652
+  },
+  "Evliya Çelebi Mahallesi": {
+    "ilce_adi": "Tuzla",
+    "avg_times": {
+      "poi_gida": 38.04639182874875,
+      "poi_saglik": 30.517038881822547,
+      "poi_egitim": 30.138634003510703,
+      "yuksek_kapasite": 39.61278425749736,
+      "poi_otobus_duragi": 28.53208164772988,
+      "poi_yesil_alan": 17.490375274669972,
+      "poi_gunluk_hizmet": 30.10862255531102,
+      "poi_sosyal_kulturel": 17.18961784673579
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 30.03849890132011,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 31.241528613056847
+    },
+    "composite": 7.653988290738436,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 38.04639182874875
+  },
+  "İçmeler Mahallesi": {
+    "ilce_adi": "Tuzla",
+    "avg_times": {
+      "poi_gida": 5.0135004196490565,
+      "poi_saglik": 3.3464437171003367,
+      "poi_egitim": 3.780901354223033,
+      "yuksek_kapasite": 6.733974784669445,
+      "poi_otobus_duragi": 2.818275280182673,
+      "poi_yesil_alan": 5.185566843995243,
+      "poi_gunluk_hizmet": 5.937970466596053,
+      "poi_sosyal_kulturel": 6.106306194603992
+    },
+    "scores": {
+      "poi_gida": 74.93249790175472,
+      "poi_saglik": 83.26778141449832,
+      "poi_egitim": 81.09549322888483,
+      "yuksek_kapasite": 55.10683476887037,
+      "poi_otobus_duragi": 88.72689887926931,
+      "poi_yesil_alan": 79.25773262401903,
+      "poi_gunluk_hizmet": 76.24811813361578,
+      "poi_sosyal_kulturel": 75.57477522158403
+    },
+    "composite": 75.79298771916064,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.0135004196490565
+  },
+  "Aydıntepe Mahallesi": {
+    "ilce_adi": "Tuzla",
+    "avg_times": {
+      "poi_otobus_duragi": 5.605763516649174,
+      "poi_gida": 11.069902778817053,
+      "poi_saglik": 10.20172866415992,
+      "poi_egitim": 9.527807364262015,
+      "yuksek_kapasite": 24.346509483366003,
+      "poi_yesil_alan": 6.653953111160417,
+      "poi_gunluk_hizmet": 14.373203702417936,
+      "poi_sosyal_kulturel": 13.143402012070487
+    },
+    "scores": {
+      "poi_gida": 44.65048610591473,
+      "poi_saglik": 48.99135667920041,
+      "poi_egitim": 52.36096317868992,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 77.57694593340331,
+      "poi_yesil_alan": 73.38418755535834,
+      "poi_gunluk_hizmet": 42.50718519032826,
+      "poi_sosyal_kulturel": 47.42639195171805
+    },
+    "composite": 45.673544346473776,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 11.069902778817053
+  }
+}

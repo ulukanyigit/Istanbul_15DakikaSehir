@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="initial-scale=1,user-scalable=no,maximum-scale=1,width=device-width">
+        <meta name="mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+        <link rel="stylesheet" href="css/leaflet.css">
+        <link rel="stylesheet" href="css/L.Control.Layers.Tree.css">
+        <link rel="stylesheet" href="css/qgis2web.css">
+        <link rel="stylesheet" href="css/fontawesome-all.min.css">
+        <link rel="stylesheet" href="css/leaflet-search.css">
+		<link rel="stylesheet" href="css/MarkerCluster.css">
+		<link rel="stylesheet" href="css/MarkerCluster.Default.css">
+        <link rel="stylesheet" href="css/filter.css">
+<link rel="stylesheet" href="css/nouislider.min.css">
+        <link rel="stylesheet" href="css/leaflet.photon.css">
+        <style>
+        html, body, #map {
+            width: 100%;
+            height: 100%;
+            padding: 0;
+            margin: 0;
+        }
+        </style>
+        <title></title>
+    </head>
+    <body>
+        <div id="map">
+        </div>
+        <script src="js/qgis2web_expressions.js"></script>
+        <script src="js/leaflet.js"></script>
+        <script src="js/L.Control.Layers.Tree.min.js"></script>
+        <script src="js/leaflet.rotatedMarker.js"></script>
+        <script src="js/leaflet.pattern.js"></script>
+        <script src="js/leaflet-hash.js"></script>
+        <script src="js/Autolinker.min.js"></script>
+        <script src="js/rbush.min.js"></script>
+        <script src="js/labelgun.min.js"></script>
+        <script src="js/labels.js"></script>
+        <script src="js/leaflet.photon.js"></script>
+        <script src="js/leaflet-search.js"></script>
+        <script src="js/tailDT.js"></script>
+<script src="js/nouislider.min.js"></script>
+<script src="js/wNumb.js"></script>
+        <script src="js/leaflet.markercluster.js"></script>
+		<script src="data/istanbul_15dk_web_0.js"></script>
+		<script src="data/ranking_ve_istatistik.js"></script>
+		<script src="data/ilce_sinirlari.js"></script>
+		<script src="data/ilce_etiketleri.js"></script>
+		<script src="data/metro_hatlari.js"></script>
+		<script src="data/metro_duraklari.js"></script>
+		<script src="data/marmaray_hatti.js"></script>
+		<script src="data/marmaray_duraklari.js"></script>
+		<script src="data/metrobus_duraklari.js"></script>
+		<script src="data/otobus_duraklari.js"></script>
+        <script>
+        var highlightLayer;
+        function highlightFeature(e) {
+            highlightLayer = e.target;
+
+            if (e.target.feature.geometry.type === 'LineString' || e.target.feature.geometry.type === 'MultiLineString') {
+              highlightLayer.setStyle({
+                color: 'rgba(255, 255, 0, 1.00)',
+              });
+            } else {
+              highlightLayer.setStyle({
+                fillColor: 'rgba(255, 255, 0, 1.00)',
+                fillOpacity: 1
+              });
+            }
+        }
+        var map = L.map('map', {
+            zoomControl:false, maxZoom:28, minZoom:1
+        }).fitBounds([[40.01901226094882,27.776720014403953],[41.93756514723925,29.751243649403012]]);
+        var hash = new L.Hash(map);
+        var satelliteLayer = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+            attribution: 'Tiles &copy; Esri', maxZoom: 19, pane: 'tilePane'
+        });
+        satelliteLayer.addTo(map);
+        map.attributionControl.setPrefix('<a href="https://github.com/qgis2web/qgis2web" target="_blank">qgis2web</a> &middot; <a href="https://leafletjs.com" title="A JS library for interactive maps">Leaflet</a> &middot; <a href="https://qgis.org">QGIS</a>');
+        var autolinker = new Autolinker({truncate: {length: 30, location: 'smart'}});
+        // remove popup's row if "visible-with-data"
+        function removeEmptyRowsFromPopupContent(content, feature) {
+         var tempDiv = document.createElement('div');
+         tempDiv.innerHTML = content;
+         var rows = tempDiv.querySelectorAll('tr');
+         for (var i = 0; i < rows.length; i++) {
+             var td = rows[i].querySelector('td.visible-with-data');
+             var key = td ? td.id : '';
+             if (td && td.classList.contains('visible-with-data') && feature.properties[key] == null) {
+                 rows[i].parentNode.removeChild(rows[i]);
+             }
+         }
+         return tempDiv.innerHTML;
+        }
+        // modify popup if contains media
+        function addClassToPopupIfMedia(content, popup) {
+            var tempDiv = document.createElement('div');
+            tempDiv.innerHTML = content;
+            var imgTd = tempDiv.querySelector('td img');
+            if (imgTd) {
+                var src = imgTd.getAttribute('src');
+                if (/\.(jpg|jpeg|png|gif|bmp|webp|avif)$/i.test(src)) {
+                    popup._contentNode.classList.add('media');
+                    setTimeout(function() {
+                        popup.update();
+                    }, 10);
+                } else if (/\.(mp3|wav|ogg|aac)$/i.test(src)) {
+                    var audio = document.createElement('audio');
+                    audio.controls = true;
+                    audio.src = src;
+                    imgTd.parentNode.replaceChild(audio, imgTd);
+                    popup._contentNode.classList.add('media');
+                    setTimeout(function() {
+                        popup.setContent(tempDiv.innerHTML);
+                        popup.update();
+                    }, 10);
+                } else if (/\.(mp4|webm|ogg|mov)$/i.test(src)) {
+                    var video = document.createElement('video');
+                    video.controls = true;
+                    video.src = src;
+                    video.style.width = "400px";
+                    video.style.height = "300px";
+                    video.style.maxHeight = "60vh";
+                    video.style.maxWidth = "60vw";
+                    imgTd.parentNode.replaceChild(video, imgTd);
+                    popup._contentNode.classList.add('media');
+                    // Aggiorna il popup quando il video carica i metadati
+                    video.addEventListener('loadedmetadata', function() {
+                        popup.update();
+                    });
+                    setTimeout(function() {
+                        popup.setContent(tempDiv.innerHTML);
+                        popup.update();
+                    }, 10);
+                } else {
+                    popup._contentNode.classList.remove('media');
+                }
+            } else {
+                popup._contentNode.classList.remove('media');
+            }
+        }
+        var zoomControl = L.control.zoom({
+            position: 'topleft'
+        }).addTo(map);
+        var bounds_group = new L.featureGroup([]);
+        function setBounds() {
+        }
+        function pop_istanbul_15dk_web_0(feature, layer) {
+            layer.on({
+                mouseout: function(e) {
+                    for (var i in e.target._eventParents) {
+                        if (typeof e.target._eventParents[i].resetStyle === 'function') {
+                            e.target._eventParents[i].resetStyle(e.target);
+                        }
+                    }
+                },
+                mouseover: highlightFeature,
+            });
+            var popupContent = (function(p) {
+                function row(label, key, suffix) {
+                    var v = p[key];
+                    if (v === null || v === undefined || v === '' || v === -1 || v === '-1') { return ''; }
+                    var vs = (typeof v === 'number') ? v.toLocaleString('tr-TR') : String(v);
+                    return '<tr><td style="font-weight:bold;padding-right:10px;white-space:nowrap;">' + label + '</td><td>' + vs + (suffix || '') + '</td></tr>';
+                }
+                var html = '<div style="max-height:360px;overflow-y:auto;min-width:240px;">';
+                html += '<h4 style="margin:2px 0 0 0;">' + (p['Mahalle'] || '') + '</h4>';
+                html += '<div style="margin-bottom:6px;color:#666;font-size:12px;">' + (p['Ilce'] || '') + ' \u0130l\u00e7esi</div>';
+                html += '<table style="font-size:12px;border-collapse:collapse;">';
+                html += row('Eri\u015filebilirlik Puan\u0131', 'Puan');
+                html += row('Grup (Toplam Puan)', 'Grup_Puan');
+                html += row('Metro Durumu', 'Metro_Grup');
+                html += row('Denge Durumu', 'Denge_Grup');
+                html += '</table>';
+                html += '<div style="border-top:1px solid #ccc;margin:6px 0;"></div>';
+                html += '<b style="font-size:12px;">Y\u00fcr\u00fcme S\u00fcreleri</b>';
+                html += '<table style="font-size:12px;border-collapse:collapse;">';
+                html += row('G\u0131da', 'Gida_Dk', ' dk');
+                html += row('Sa\u011fl\u0131k', 'Saglik_Dk', ' dk');
+                html += row('E\u011fitim', 'Egitim_Dk', ' dk');
+                html += row('Metro/Rayl\u0131 Sistem', 'Metro_Dk', ' dk');
+                html += row('Otob\u00fcs Dura\u011f\u0131', 'Otobus_Dk', ' dk');
+                html += row('Ye\u015fil Alan', 'Park_Dk', ' dk');
+                html += row('Banka/PTT', 'BankaPTT_Dk', ' dk');
+                html += row('Sosyal/K\u00fclt\u00fcrel', 'SosyalKultur_Dk', ' dk');
+                html += '</table>';
+                html += '<div style="border-top:1px solid #ccc;margin:6px 0;"></div>';
+                html += '<b style="font-size:12px;">Mahalledeki Say\u0131lar</b>';
+                html += '<table style="font-size:12px;border-collapse:collapse;">';
+                html += row('Market/Bakkal', 'Market_Sayisi');
+                html += row('Eczane/Klinik', 'Saglik_Sayisi');
+                html += row('Okul/Anaokulu', 'Egitim_Sayisi');
+                html += row('Metro/Tramvay/Marmaray', 'Metro_Sayisi');
+                html += row('Metrob\u00fcs Dura\u011f\u0131', 'Metrobus_Sayisi');
+                html += row('Otob\u00fcs Dura\u011f\u0131', 'Otobus_Sayisi');
+                html += row('Park', 'Park_Sayisi');
+                html += row('Banka/PTT', 'BankaPTT_Sayisi');
+                html += row('K\u00fct\u00fcphane/Kafe', 'KutupKafe_Sayisi');
+                html += row('N\u00fcfus (2014 tahmini)', 'Nufus_2014_Tahmini');
+                html += '</table></div>';
+                return html;
+            })(feature.properties);
+            var content = popupContent;
+			layer.on('popupopen', function(e) {
+				addClassToPopupIfMedia(content, e.popup);
+			});
+			layer.bindPopup(content, { maxHeight: 400 });
+        }
+
+        function style_istanbul_15dk_web_0_0(feature) {
+            if (feature.properties['Puan'] >= 0.000000 && feature.properties['Puan'] <= 40.000000 ) {
+                return {
+                pane: 'pane_istanbul_15dk_web_0',
+                opacity: 1,
+                color: 'rgba(0,0,0,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1, 
+                fill: true,
+                fillOpacity: 0.55,
+                fillColor: 'rgba(215,48,39,1.0)',
+                interactive: true,
+            }
+            }
+            if (feature.properties['Puan'] >= 40.000000 && feature.properties['Puan'] <= 60.000000 ) {
+                return {
+                pane: 'pane_istanbul_15dk_web_0',
+                opacity: 1,
+                color: 'rgba(0,0,0,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1, 
+                fill: true,
+                fillOpacity: 0.55,
+                fillColor: 'rgba(252,141,89,1.0)',
+                interactive: true,
+            }
+            }
+            if (feature.properties['Puan'] >= 60.000000 && feature.properties['Puan'] <= 80.000000 ) {
+                return {
+                pane: 'pane_istanbul_15dk_web_0',
+                opacity: 1,
+                color: 'rgba(0,0,0,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1, 
+                fill: true,
+                fillOpacity: 0.55,
+                fillColor: 'rgba(254,224,139,1.0)',
+                interactive: true,
+            }
+            }
+            if (feature.properties['Puan'] >= 80.000000 && feature.properties['Puan'] <= 100.010000 ) {
+                return {
+                pane: 'pane_istanbul_15dk_web_0',
+                opacity: 1,
+                color: 'rgba(0,0,0,1.0)',
+                dashArray: '',
+                lineCap: 'butt',
+                lineJoin: 'miter',
+                weight: 1, 
+                fill: true,
+                fillOpacity: 0.55,
+                fillColor: 'rgba(26,152,80,1.0)',
+                interactive: true,
+            }
+            }
+        }
+        map.createPane('pane_istanbul_15dk_web_0');
+        map.getPane('pane_istanbul_15dk_web_0').style.zIndex = 400;
+        map.getPane('pane_istanbul_15dk_web_0').style['mix-blend-mode'] = 'normal';
+        var layer_istanbul_15dk_web_0 = new L.geoJson(json_istanbul_15dk_web_0, {
+            attribution: '',
+            interactive: true,
+            dataVar: 'json_istanbul_15dk_web_0',
+            layerName: 'layer_istanbul_15dk_web_0',
+            pane: 'pane_istanbul_15dk_web_0',
+            onEachFeature: pop_istanbul_15dk_web_0,
+            style: style_istanbul_15dk_web_0_0,
+        });
+        bounds_group.addLayer(layer_istanbul_15dk_web_0);
+        map.addLayer(layer_istanbul_15dk_web_0);
+        
+        // ==== ULAŞIM KATMANLARI (Metro, Marmaray, Metrobüs, Otobüs) ====
+
+        function transitStationPopup(tipEmoji) {
+            return function(feature, layer) {
+                var d = feature.properties['Durak'] || '';
+                var t = feature.properties['Tip'] || '';
+                layer.bindPopup('<div style="font-size:13px;"><b>' + tipEmoji + ' ' + d + '</b><br><span style="color:#666;">' + t + '</span></div>');
+            };
+        }
+
+        function transitLinePopup(feature, layer) {
+            var h = feature.properties['Hat'] || '';
+            layer.bindPopup('<div style="font-size:13px;"><b>\u{1F687} Hat: ' + h + '</b></div>');
+        }
+
+        // --- Metro hatti (kirmizi cizgi) ---
+        map.createPane('pane_metro_hatti');
+        map.getPane('pane_metro_hatti').style.zIndex = 410;
+        var layer_metro_hatlari = new L.geoJson(json_metro_hatlari, {
+            pane: 'pane_metro_hatti',
+            style: function(feature) { return { color: '#e6194b', weight: 4, opacity: 0.85 }; },
+            onEachFeature: transitLinePopup,
+        });
+
+        // --- Metro duraklari (kirmizi nokta) ---
+        map.createPane('pane_metro_duraklari');
+        map.getPane('pane_metro_duraklari').style.zIndex = 420;
+        var layer_metro_duraklari = new L.geoJson(json_metro_duraklari, {
+            pane: 'pane_metro_duraklari',
+            pointToLayer: function(feature, latlng) {
+                return L.circleMarker(latlng, {
+                    radius: 6, weight: 2, color: '#ffffff', fillColor: '#e6194b', fillOpacity: 1, pane: 'pane_metro_duraklari'
+                });
+            },
+            onEachFeature: transitStationPopup('\u{1F687}'),
+        });
+
+        // --- Marmaray hatti (lacivert cizgi) ---
+        map.createPane('pane_marmaray_hatti');
+        map.getPane('pane_marmaray_hatti').style.zIndex = 410;
+        var layer_marmaray_hatti = new L.geoJson(json_marmaray_hatti, {
+            pane: 'pane_marmaray_hatti',
+            style: function(feature) { return { color: '#4363d8', weight: 4, opacity: 0.85 }; },
+            onEachFeature: transitLinePopup,
+        });
+
+        // --- Marmaray duraklari (lacivert nokta) ---
+        map.createPane('pane_marmaray_duraklari');
+        map.getPane('pane_marmaray_duraklari').style.zIndex = 420;
+        var layer_marmaray_duraklari = new L.geoJson(json_marmaray_duraklari, {
+            pane: 'pane_marmaray_duraklari',
+            pointToLayer: function(feature, latlng) {
+                return L.circleMarker(latlng, {
+                    radius: 6, weight: 2, color: '#ffffff', fillColor: '#4363d8', fillOpacity: 1, pane: 'pane_marmaray_duraklari'
+                });
+            },
+            onEachFeature: transitStationPopup('\u{1F686}'),
+        });
+
+        // --- Metrobus duraklari (turuncu nokta) ---
+        map.createPane('pane_metrobus_duraklari');
+        map.getPane('pane_metrobus_duraklari').style.zIndex = 420;
+        var layer_metrobus_duraklari = new L.geoJson(json_metrobus_duraklari, {
+            pane: 'pane_metrobus_duraklari',
+            pointToLayer: function(feature, latlng) {
+                return L.circleMarker(latlng, {
+                    radius: 5, weight: 1.5, color: '#ffffff', fillColor: '#f58231', fillOpacity: 1, pane: 'pane_metrobus_duraklari'
+                });
+            },
+            onEachFeature: transitStationPopup('\u{1F68C}'),
+        });
+
+        // --- Otobus duraklari (gri nokta, kumeli - 14.940 nokta oldugu icin) ---
+        var layer_otobus_duraklari = L.markerClusterGroup({
+            pane: 'overlayPane',
+            disableClusteringAtZoom: 16,
+            maxClusterRadius: 50,
+            iconCreateFunction: function(cluster) {
+                return L.divIcon({
+                    html: '<div style="background:#616161;color:white;border-radius:50%;width:32px;height:32px;display:flex;align-items:center;justify-content:center;font-size:12px;border:2px solid white;">' + cluster.getChildCount() + '</div>',
+                    className: '', iconSize: [32, 32]
+                });
+            }
+        });
+        var geo_otobus_duraklari = L.geoJson(json_otobus_duraklari, {
+            pointToLayer: function(feature, latlng) {
+                return L.circleMarker(latlng, { radius: 4, weight: 1, color: '#ffffff', fillColor: '#616161', fillOpacity: 1 });
+            },
+            onEachFeature: transitStationPopup('\u{1F68F}'),
+        });
+        layer_otobus_duraklari.addLayer(geo_otobus_duraklari);
+
+        // Haritaya ekle (varsayilan olarak metro+marmaray acik, metrobus+otobus da acik baslasin)
+        map.addLayer(layer_metro_hatlari);
+        map.addLayer(layer_metro_duraklari);
+        map.addLayer(layer_marmaray_hatti);
+        map.addLayer(layer_marmaray_duraklari);
+        map.addLayer(layer_metrobus_duraklari);
+        map.addLayer(layer_otobus_duraklari);
+
+        // --- Ilce sinirlari (sadece cizgi, dolgu yok) ---
+        map.createPane('pane_ilce_sinir');
+        map.getPane('pane_ilce_sinir').style.zIndex = 440;
+        map.getPane('pane_ilce_sinir').style.pointerEvents = 'none';
+        var layer_ilce_sinirlari = new L.geoJson(json_ilce_sinirlari, {
+            pane: 'pane_ilce_sinir',
+            style: function(feature) {
+                return { color: '#222222', weight: 2, opacity: 0.85, fill: false, interactive: false };
+            }
+        });
+
+        // --- Ilce isim etiketleri ---
+        map.createPane('pane_ilce_etiket');
+        map.getPane('pane_ilce_etiket').style.zIndex = 450;
+        map.getPane('pane_ilce_etiket').style.pointerEvents = 'none';
+        var layer_ilce_etiketleri = new L.geoJson(json_ilce_etiketleri, {
+            pane: 'pane_ilce_etiket',
+            pointToLayer: function(feature, latlng) {
+                return L.marker(latlng, {
+                    pane: 'pane_ilce_etiket',
+                    interactive: false,
+                    icon: L.divIcon({
+                        className: '',
+                        html: '<div style="font-size:12px;font-weight:bold;color:#111;text-shadow:-1px -1px 0 #fff,1px -1px 0 #fff,-1px 1px 0 #fff,1px 1px 0 #fff, 0 0 3px #fff;white-space:nowrap;transform:translate(-50%,-50%);">' + feature.properties.Ilce + '</div>',
+                        iconSize: [0, 0]
+                    })
+                });
+            }
+        });
+
+        map.addLayer(layer_ilce_sinirlari);
+        map.addLayer(layer_ilce_etiketleri);
+
+        // --- Lejant (renk aciklamasi) ---
+        var legend = L.control({position: 'bottomleft'});
+        legend.onAdd = function(map) {
+            var div = L.DomUtil.create('div', 'info-legend');
+            div.style.background = 'rgba(255,255,255,0.92)';
+            div.style.padding = '10px 14px';
+            div.style.borderRadius = '10px';
+            div.style.boxShadow = '0 1px 4px rgba(16,24,40,0.15)';
+            div.style.fontFamily = '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif';
+            div.style.fontSize = '12.5px';
+            div.style.lineHeight = '1.7';
+            var grades = [
+                ['#1a9850', '15 Dakikalık Mahalle (80-100 puan)'],
+                ['#fee08b', '20 Dakikalık Mahalle (60-79 puan)'],
+                ['#fc8d59', '30 Dakikalık Mahalle (40-59 puan)'],
+                ['#d73027', '30+ Dakikalık Mahalle (0-39 puan)']
+            ];
+            var html = '<div style="font-weight:700;margin-bottom:6px;color:#1a2332;">Erişilebilirlik Puanı</div>';
+            for (var i = 0; i < grades.length; i++) {
+                html += '<div><span style="display:inline-block;width:14px;height:14px;background:' + grades[i][0] +
+                        ';border-radius:3px;margin-right:6px;vertical-align:middle;border:1px solid rgba(0,0,0,0.15);"></span>' +
+                        grades[i][1] + '</div>';
+            }
+            div.innerHTML = html;
+            return div;
+        };
+        legend.addTo(map);
+
+        // --- Hakkinda / Metodoloji paneli ---
+        var infoBtn = L.control({position: 'topleft'});
+        infoBtn.onAdd = function(map) {
+            var div = L.DomUtil.create('div');
+            div.innerHTML = '<button id="infoPanelBtn" style="background:#2166ac;color:#fff;border:none;padding:8px 14px;border-radius:8px;font-family:-apple-system,\'Segoe UI\',Arial,sans-serif;font-size:13px;font-weight:600;cursor:pointer;box-shadow:0 1px 4px rgba(16,24,40,0.25);">\u2139\uFE0F Nas\u0131l Hesapland\u0131?</button>';
+            L.DomEvent.disableClickPropagation(div);
+            return div;
+        };
+        infoBtn.addTo(map);
+
+        var enIyiListesi = rankingData.en_iyi_20.map(function(r, i) {
+            return '<tr><td>' + (i+1) + '</td><td>' + r.mahalle + '</td><td>' + r.ilce + '</td><td style="text-align:right;font-weight:600;color:#1a9850;">' + r.puan + '</td></tr>';
+        }).join('');
+        var enKotuListesi = rankingData.en_kotu_20.map(function(r, i) {
+            return '<tr><td>' + (i+1) + '</td><td>' + r.mahalle + '</td><td>' + r.ilce + '</td><td style="text-align:right;font-weight:600;color:#d73027;">' + r.puan + '</td></tr>';
+        }).join('');
+
+        var infoModalHtml = '' +
+        '<div style="font-family:-apple-system,\'Segoe UI\',Arial,sans-serif;color:#1a2332;max-width:640px;">' +
+        '<h2 style="margin:0 0 14px 0;font-size:19px;">\u0130stanbul 15 Dakikal\u0131k \u015eehir Analizi \u2014 Metodoloji</h2>' +
+
+        '<h3 style="font-size:14px;margin:16px 0 8px 0;color:#2166ac;">Kategoriler ve A\u011f\u0131rl\u0131klar</h3>' +
+        '<table style="width:100%;border-collapse:collapse;font-size:12.5px;">' +
+        '<tr style="background:#f1f3f5;"><th style="text-align:left;padding:5px 8px;">Kategori</th><th style="padding:5px 8px;">A\u011f\u0131rl\u0131k</th><th style="padding:5px 8px;">S\u00fcre Cap\u0131</th></tr>' +
+        '<tr><td style="padding:4px 8px;">G\u0131da</td><td style="text-align:center;">0.18</td><td style="text-align:center;">20 dk</td></tr>' +
+        '<tr style="background:#f8f9fa;"><td style="padding:4px 8px;">Sa\u011fl\u0131k</td><td style="text-align:center;">0.18</td><td style="text-align:center;">20 dk</td></tr>' +
+        '<tr><td style="padding:4px 8px;">E\u011fitim</td><td style="text-align:center;">0.13</td><td style="text-align:center;">20 dk</td></tr>' +
+        '<tr style="background:#f8f9fa;"><td style="padding:4px 8px;">Metro/Rayl\u0131/Marmaray/Metrob\u00fcs</td><td style="text-align:center;">0.15</td><td style="text-align:center;">15 dk</td></tr>' +
+        '<tr><td style="padding:4px 8px;">Otob\u00fcs Dura\u011f\u0131</td><td style="text-align:center;">0.06</td><td style="text-align:center;">25 dk</td></tr>' +
+        '<tr style="background:#f8f9fa;"><td style="padding:4px 8px;">Ye\u015fil Alan</td><td style="text-align:center;">0.13</td><td style="text-align:center;">25 dk</td></tr>' +
+        '<tr><td style="padding:4px 8px;">G\u00fcnl\u00fck Hizmet (Banka/PTT/ATM)</td><td style="text-align:center;">0.05</td><td style="text-align:center;">25 dk</td></tr>' +
+        '<tr style="background:#f8f9fa;"><td style="padding:4px 8px;">Sosyal/K\u00fclt\u00fcrel</td><td style="text-align:center;">0.12</td><td style="text-align:center;">25 dk</td></tr>' +
+        '</table>' +
+
+        '<h3 style="font-size:14px;margin:16px 0 8px 0;color:#2166ac;">Y\u00f6ntem</h3>' +
+        '<p style="font-size:12.5px;line-height:1.6;margin:0 0 6px 0;">' +
+        'Puan = <code>max(0, 100 \u00d7 (1 - s\u00fcre/cap))</code>, kategori a\u011f\u0131rl\u0131klar\u0131na g\u00f6re toplanm\u0131\u015ft\u0131r. ' +
+        'S\u00fcreler, her mahalle i\u00e7in alan bazl\u0131 \u00f6rnekleme noktalar\u0131ndan ger\u00e7ek y\u00fcr\u00fcme a\u011f\u0131 (QGIS Network Analysis, Dijkstra) \u00fczerinden hesaplanm\u0131\u015ft\u0131r (5 km/saat y\u00fcr\u00fcme h\u0131z\u0131). Veri kayna\u011f\u0131: OpenStreetMap (Overpass API).' +
+        '</p>' +
+
+        '<h3 style="font-size:14px;margin:16px 0 8px 0;color:#2166ac;">\u00d6nemli Bulgu: Mahalle Say\u0131s\u0131 vs N\u00fcfus</h3>' +
+        '<div style="display:flex;gap:12px;margin-bottom:10px;">' +
+        '<div style="flex:1;background:#fdf1f0;border-radius:8px;padding:10px;text-align:center;">' +
+        '<div style="font-size:22px;font-weight:700;color:#d73027;">%' + rankingData.kirmizi_mahalle_yuzde + '</div>' +
+        '<div style="font-size:11px;color:#555;">Mahalle say\u0131s\u0131na g\u00f6re<br>"30+ Dakikal\u0131k"</div></div>' +
+        '<div style="flex:1;background:#f0f7ec;border-radius:8px;padding:10px;text-align:center;">' +
+        '<div style="font-size:22px;font-weight:700;color:#1a9850;">%' + rankingData.kirmizi_nufus_yuzde + '</div>' +
+        '<div style="font-size:11px;color:#555;">N\u00fcfusa g\u00f6re<br>"30+ Dakikal\u0131k"</div></div>' +
+        '</div>' +
+        '<p style="font-size:11.5px;color:#666;margin:0 0 16px 0;">Haritada k\u0131rm\u0131z\u0131 mahalleler co\u011frafi olarak b\u00fcy\u00fck ama seyrek n\u00fcfuslu k\u0131rsal/banliy\u00f6 b\u00f6lgelerdir; \u0130stanbullular\u0131n b\u00fcy\u00fck \u00e7o\u011funlu\u011fu daha iyi hizmet alan mahallelerde ya\u015f\u0131yor. (N\u00fcfus verisi: 2014 T\u00dc\u0130K ADNKS, yakla\u015f\u0131k de\u011ferdir.)</p>' +
+
+        '<h3 style="font-size:14px;margin:16px 0 8px 0;color:#1a9850;">En Eri\u015filebilir 20 Mahalle</h3>' +
+        '<table style="width:100%;border-collapse:collapse;font-size:12px;"><tr style="background:#f1f3f5;"><th>#</th><th style="text-align:left;">Mahalle</th><th style="text-align:left;">\u0130l\u00e7e</th><th>Puan</th></tr>' + enIyiListesi + '</table>' +
+
+        '<h3 style="font-size:14px;margin:16px 0 8px 0;color:#d73027;">En Az Eri\u015filebilir 20 Mahalle</h3>' +
+        '<table style="width:100%;border-collapse:collapse;font-size:12px;"><tr style="background:#f1f3f5;"><th>#</th><th style="text-align:left;">Mahalle</th><th style="text-align:left;">\u0130l\u00e7e</th><th>Puan</th></tr>' + enKotuListesi + '</table>' +
+        '</div>';
+
+        var infoOverlay = document.createElement('div');
+        infoOverlay.id = 'infoOverlay';
+        infoOverlay.style.cssText = 'display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.45);z-index:5000;';
+        var infoBox = document.createElement('div');
+        infoBox.style.cssText = 'position:absolute;top:4%;left:50%;transform:translateX(-50%);background:#fff;border-radius:14px;padding:22px 26px;max-height:88vh;overflow-y:auto;box-shadow:0 10px 40px rgba(0,0,0,0.3);';
+        infoBox.innerHTML = infoModalHtml + '<div style="text-align:right;margin-top:14px;"><button id="infoCloseBtn" style="background:#eee;border:none;padding:7px 16px;border-radius:8px;cursor:pointer;font-size:13px;">Kapat</button></div>';
+        infoOverlay.appendChild(infoBox);
+        document.body.appendChild(infoOverlay);
+
+        document.getElementById('infoPanelBtn').onclick = function() { infoOverlay.style.display = 'block'; };
+        document.getElementById('infoCloseBtn').onclick = function() { infoOverlay.style.display = 'none'; };
+        infoOverlay.onclick = function(e) { if (e.target === infoOverlay) infoOverlay.style.display = 'none'; };
+
+        // Katman kontrolu (ac/kapa)
+        var ulasimKatmanlari = {
+            "\u{1F5FA} \u0130l\u00e7e S\u0131n\u0131rlar\u0131": layer_ilce_sinirlari,
+            "\u{1F3F7} \u0130l\u00e7e \u0130simleri": layer_ilce_etiketleri,
+            "\u{1F687} Metro Hatti": layer_metro_hatlari,
+            "\u{1F687} Metro Duraklari": layer_metro_duraklari,
+            "\u{1F686} Marmaray Hatti": layer_marmaray_hatti,
+            "\u{1F686} Marmaray Duraklari": layer_marmaray_duraklari,
+            "\u{1F68C} Metrobus Duraklari": layer_metrobus_duraklari,
+            "\u{1F68F} Otobus Duraklari": layer_otobus_duraklari
+        };
+        L.control.layers(null, ulasimKatmanlari, {collapsed: false, position: 'topright'}).addTo(map);
+
+        setBounds();
+        map.addControl(new L.Control.Search({
+            layer: layer_istanbul_15dk_web_0,
+            initial: false,
+            hideMarkerOnCollapse: true,
+            propertyName: 'Mahalle'}));
+        if (typeof url === 'undefined') {
+            document.getElementsByClassName('search-button')[0].className += ' fa fa-binoculars';
+        } else {
+            document.getElementsByClassName('search-button')[1].className += ' fa fa-binoculars';
+        }
+        var mapDiv = document.getElementById('map');
+        var row = document.createElement('div');
+        row.className="row";
+        row.id="all";
+        row.style.height = "100%";
+        var col1 = document.createElement('div');
+        col1.className="col9";
+        col1.id = "mapWindow";
+        col1.style.height = "99%";
+        col1.style.width = "80%";
+        col1.style.display = "inline-block";
+        var col2 = document.createElement('div');
+        col2.className="col3";
+        col2.id = "menu";
+        col2.style.display = "inline-block";
+        mapDiv.parentNode.insertBefore(row, mapDiv);
+        document.getElementById("all").appendChild(col1);
+        document.getElementById("all").appendChild(col2);
+        col1.appendChild(mapDiv)
+        var Filters = {"Ilce": "str","Grup_Puan": "str","Metro_Grup": "str"};
+        function filterFunc() {
+          map.eachLayer(function(lyr){
+          if ("options" in lyr && "dataVar" in lyr["options"]){
+            features = this[lyr["options"]["dataVar"]].features.slice(0);
+            try{
+              for (key in Filters){
+                keyS = key.replace(/[^a-zA-Z0-9_]/g, "")
+                if (Filters[key] == "str" || Filters[key] == "bool"){
+                  var selection = [];
+                  var options = document.getElementById("sel_" + keyS).options
+                  for (var i=0; i < options.length; i++) {
+                    if (options[i].selected) selection.push(options[i].value);
+                  }
+                    try{
+                      if (key in features[0].properties){
+                        for (i = features.length - 1;
+                          i >= 0; --i){
+                          if (selection.indexOf(
+                          features[i].properties[key])<0
+                          && selection.length>0) {
+                          features.splice(i,1);
+                          }
+                        }
+                      }
+                    } catch(err){
+                  }
+                }
+                if (Filters[key] == "int"){
+                  sliderVals =  document.getElementById(
+                    "div_" + keyS).noUiSlider.get();
+                  try{
+                    if (key in features[0].properties){
+                    for (i = features.length - 1; i >= 0; --i){
+                      if (parseInt(features[i].properties[key])
+                          < sliderVals[0]
+                          || parseInt(features[i].properties[key])
+                          > sliderVals[1]){
+                            features.splice(i,1);
+                          }
+                        }
+                      }
+                    } catch(err){
+                    }
+                  }
+                if (Filters[key] == "real"){
+                  sliderVals =  document.getElementById(
+                    "div_" + keyS).noUiSlider.get();
+                  try{
+                    if (key in features[0].properties){
+                    for (i = features.length - 1; i >= 0; --i){
+                      if (features[i].properties[key]
+                          < sliderVals[0]
+                          || features[i].properties[key]
+                          > sliderVals[1]){
+                            features.splice(i,1);
+                          }
+                        }
+                      }
+                    } catch(err){
+                    }
+                  }
+                if (Filters[key] == "date"
+                  || Filters[key] == "datetime"
+                  || Filters[key] == "time"){
+                  try{
+                    if (key in features[0].properties){
+                      HTMLkey = key.replace(/[&\/\\#,+()$~%.'":*?<>{} ]/g, '');
+                      startdate = document.getElementById("dat_" +
+                        HTMLkey + "_date1").value.replace(" ", "T");
+                      enddate = document.getElementById("dat_" +
+                        HTMLkey + "_date2").value.replace(" ", "T");
+                      for (i = features.length - 1; i >= 0; --i){
+                        if (features[i].properties[key] < startdate
+                          || features[i].properties[key] > enddate){
+                          features.splice(i,1);
+                        }
+                      }
+                    }
+                  } catch(err){
+                  }
+                }
+              }
+            } catch(err){
+            }
+          this[lyr["options"]["layerName"]].clearLayers();
+          this[lyr["options"]["layerName"]].addData(features);
+          }
+          })
+        }
+            document.getElementById("menu").appendChild(
+                document.createElement("div"));
+            var div_Ilce = document.createElement('div');
+            div_Ilce.id = "div_Ilce";
+            div_Ilce.className= "filterselect";
+            document.getElementById("menu").appendChild(div_Ilce);
+            sel_Ilce = document.createElement('select');
+            sel_Ilce.multiple = true;
+            sel_Ilce.size = 10;
+            sel_Ilce.id = "sel_Ilce";
+            var Ilce_options_str = "<option value='' unselected></option>";
+            sel_Ilce.onchange = function(){filterFunc()};
+            Ilce_options_str  += '<option value="Adalar">Adalar</option>';
+            Ilce_options_str  += '<option value="Arnavutköy">Arnavutköy</option>';
+            Ilce_options_str  += '<option value="Ataşehir">Ataşehir</option>';
+            Ilce_options_str  += '<option value="Avcılar">Avcılar</option>';
+            Ilce_options_str  += '<option value="Bahçelievler">Bahçelievler</option>';
+            Ilce_options_str  += '<option value="Bakırköy">Bakırköy</option>';
+            Ilce_options_str  += '<option value="Bayrampaşa">Bayrampaşa</option>';
+            Ilce_options_str  += '<option value="Bağcılar">Bağcılar</option>';
+            Ilce_options_str  += '<option value="Başakşehir">Başakşehir</option>';
+            Ilce_options_str  += '<option value="Beykoz">Beykoz</option>';
+            Ilce_options_str  += '<option value="Beylikdüzü">Beylikdüzü</option>';
+            Ilce_options_str  += '<option value="Beyoğlu">Beyoğlu</option>';
+            Ilce_options_str  += '<option value="Beşiktaş">Beşiktaş</option>';
+            Ilce_options_str  += '<option value="Büyükçekmece">Büyükçekmece</option>';
+            Ilce_options_str  += '<option value="Esenler">Esenler</option>';
+            Ilce_options_str  += '<option value="Esenyurt">Esenyurt</option>';
+            Ilce_options_str  += '<option value="Eyüpsultan">Eyüpsultan</option>';
+            Ilce_options_str  += '<option value="Fatih">Fatih</option>';
+            Ilce_options_str  += '<option value="Gaziosmanpaşa">Gaziosmanpaşa</option>';
+            Ilce_options_str  += '<option value="Güngören">Güngören</option>';
+            Ilce_options_str  += '<option value="Kadıköy">Kadıköy</option>';
+            Ilce_options_str  += '<option value="Kartal">Kartal</option>';
+            Ilce_options_str  += '<option value="Kâğıthane">Kâğıthane</option>';
+            Ilce_options_str  += '<option value="Küçükçekmece">Küçükçekmece</option>';
+            Ilce_options_str  += '<option value="Maltepe">Maltepe</option>';
+            Ilce_options_str  += '<option value="Pendik">Pendik</option>';
+            Ilce_options_str  += '<option value="Sancaktepe">Sancaktepe</option>';
+            Ilce_options_str  += '<option value="Sarıyer">Sarıyer</option>';
+            Ilce_options_str  += '<option value="Silivri">Silivri</option>';
+            Ilce_options_str  += '<option value="Sultanbeyli">Sultanbeyli</option>';
+            Ilce_options_str  += '<option value="Sultangazi">Sultangazi</option>';
+            Ilce_options_str  += '<option value="Tuzla">Tuzla</option>';
+            Ilce_options_str  += '<option value="Zeytinburnu">Zeytinburnu</option>';
+            Ilce_options_str  += '<option value="Çatalca">Çatalca</option>';
+            Ilce_options_str  += '<option value="Çekmeköy">Çekmeköy</option>';
+            Ilce_options_str  += '<option value="Ümraniye">Ümraniye</option>';
+            Ilce_options_str  += '<option value="Üsküdar">Üsküdar</option>';
+            Ilce_options_str  += '<option value="Şile">Şile</option>';
+            Ilce_options_str  += '<option value="Şişli">Şişli</option>';
+            sel_Ilce.innerHTML = Ilce_options_str;
+            div_Ilce.appendChild(sel_Ilce);
+            var lab_Ilce = document.createElement('div');
+            lab_Ilce.innerHTML = 'Ilce';
+            lab_Ilce.className = 'filterlabel';
+            div_Ilce.appendChild(lab_Ilce);
+            var reset_Ilce = document.createElement('div');
+            reset_Ilce.innerHTML = 'clear filter';
+            reset_Ilce.className = 'filterlabel';
+            reset_Ilce.onclick = function() {
+                var options = document.getElementById("sel_Ilce").options;
+                for (var i=0; i < options.length; i++) {
+                    options[i].selected = false;
+                }
+                filterFunc();
+            };
+            div_Ilce.appendChild(reset_Ilce);
+            document.getElementById("menu").appendChild(
+                document.createElement("div"));
+            var div_Grup_Puan = document.createElement('div');
+            div_Grup_Puan.id = "div_Grup_Puan";
+            div_Grup_Puan.className= "filterselect";
+            document.getElementById("menu").appendChild(div_Grup_Puan);
+            sel_Grup_Puan = document.createElement('select');
+            sel_Grup_Puan.multiple = true;
+            sel_Grup_Puan.size = 4;
+            sel_Grup_Puan.id = "sel_Grup_Puan";
+            var Grup_Puan_options_str = "<option value='' unselected></option>";
+            sel_Grup_Puan.onchange = function(){filterFunc()};
+            Grup_Puan_options_str  += '<option value="15 Dakikalık Mahalle">15 Dakikalık Mahalle</option>';
+            Grup_Puan_options_str  += '<option value="20 Dakikalık Mahalle">20 Dakikalık Mahalle</option>';
+            Grup_Puan_options_str  += '<option value="30 Dakikalık Mahalle">30 Dakikalık Mahalle</option>';
+            Grup_Puan_options_str  += '<option value="30+ Dakikalık Mahalle">30+ Dakikalık Mahalle</option>';
+            sel_Grup_Puan.innerHTML = Grup_Puan_options_str;
+            div_Grup_Puan.appendChild(sel_Grup_Puan);
+            var lab_Grup_Puan = document.createElement('div');
+            lab_Grup_Puan.innerHTML = 'Grup_Puan';
+            lab_Grup_Puan.className = 'filterlabel';
+            div_Grup_Puan.appendChild(lab_Grup_Puan);
+            var reset_Grup_Puan = document.createElement('div');
+            reset_Grup_Puan.innerHTML = 'clear filter';
+            reset_Grup_Puan.className = 'filterlabel';
+            reset_Grup_Puan.onclick = function() {
+                var options = document.getElementById("sel_Grup_Puan").options;
+                for (var i=0; i < options.length; i++) {
+                    options[i].selected = false;
+                }
+                filterFunc();
+            };
+            div_Grup_Puan.appendChild(reset_Grup_Puan);
+            document.getElementById("menu").appendChild(
+                document.createElement("div"));
+            var div_Metro_Grup = document.createElement('div');
+            div_Metro_Grup.id = "div_Metro_Grup";
+            div_Metro_Grup.className= "filterselect";
+            document.getElementById("menu").appendChild(div_Metro_Grup);
+            sel_Metro_Grup = document.createElement('select');
+            sel_Metro_Grup.multiple = true;
+            sel_Metro_Grup.size = 2;
+            sel_Metro_Grup.id = "sel_Metro_Grup";
+            var Metro_Grup_options_str = "<option value='' unselected></option>";
+            sel_Metro_Grup.onchange = function(){filterFunc()};
+            Metro_Grup_options_str  += '<option value="Metroya Uzak (>15dk)">Metroya Uzak (>15dk)</option>';
+            Metro_Grup_options_str  += '<option value="Metroya Yakın (≤15dk)">Metroya Yakın (≤15dk)</option>';
+            sel_Metro_Grup.innerHTML = Metro_Grup_options_str;
+            div_Metro_Grup.appendChild(sel_Metro_Grup);
+            var lab_Metro_Grup = document.createElement('div');
+            lab_Metro_Grup.innerHTML = 'Metro_Grup';
+            lab_Metro_Grup.className = 'filterlabel';
+            div_Metro_Grup.appendChild(lab_Metro_Grup);
+            var reset_Metro_Grup = document.createElement('div');
+            reset_Metro_Grup.innerHTML = 'clear filter';
+            reset_Metro_Grup.className = 'filterlabel';
+            reset_Metro_Grup.onclick = function() {
+                var options = document.getElementById("sel_Metro_Grup").options;
+                for (var i=0; i < options.length; i++) {
+                    options[i].selected = false;
+                }
+                filterFunc();
+            };
+            div_Metro_Grup.appendChild(reset_Metro_Grup);
+            </script>        
+    </body>
+</html>

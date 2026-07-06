@@ -1,0 +1,1541 @@
+{
+  "Ayvansaray Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 1.367143859702816,
+      "poi_saglik": 2.9015404407566305,
+      "poi_egitim": 3.9777277887009936,
+      "yuksek_kapasite": 7.582570114426813,
+      "poi_otobus_duragi": 5.625823569638646,
+      "poi_yesil_alan": 3.9563348378421326,
+      "poi_gunluk_hizmet": 9.322519815988574,
+      "poi_sosyal_kulturel": 1.3702216291385543
+    },
+    "scores": {
+      "poi_gida": 93.16428070148592,
+      "poi_saglik": 85.49229779621686,
+      "poi_egitim": 80.11136105649503,
+      "yuksek_kapasite": 49.44953257048791,
+      "poi_otobus_duragi": 77.49670572144541,
+      "poi_yesil_alan": 84.17466064863147,
+      "poi_gunluk_hizmet": 62.70992073604571,
+      "poi_sosyal_kulturel": 94.51911348344578
+    },
+    "composite": 80.06038883492863,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.625823569638646
+  },
+  "Balat Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 3.650262930966288,
+      "poi_saglik": 4.392946563388549,
+      "poi_egitim": 0.4695632479234381,
+      "yuksek_kapasite": 8.070266914362946,
+      "poi_otobus_duragi": 4.738644349379328,
+      "poi_yesil_alan": 5.273964063492645,
+      "poi_gunluk_hizmet": 4.7727435242572005,
+      "poi_sosyal_kulturel": 2.3303385161201304
+    },
+    "scores": {
+      "poi_gida": 81.74868534516855,
+      "poi_saglik": 78.03526718305726,
+      "poi_egitim": 97.6521837603828,
+      "yuksek_kapasite": 46.1982205709137,
+      "poi_otobus_duragi": 81.04542260248269,
+      "poi_yesil_alan": 78.90414374602942,
+      "poi_gunluk_hizmet": 80.9090259029712,
+      "poi_sosyal_kulturel": 90.67864593551947
+    },
+    "composite": 78.43278128011114,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.738644349379328
+  },
+  "Derviş Ali Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 0.5932678655990097,
+      "poi_saglik": 2.032776898179245,
+      "poi_egitim": 2.4011789612515857,
+      "yuksek_kapasite": 9.95377417529672,
+      "poi_otobus_duragi": 3.8020805871049097,
+      "poi_yesil_alan": 0.6209088091722994,
+      "poi_gunluk_hizmet": 5.439117032946926,
+      "poi_sosyal_kulturel": 1.3547669366334196
+    },
+    "scores": {
+      "poi_gida": 97.03366067200496,
+      "poi_saglik": 89.83611550910378,
+      "poi_egitim": 87.99410519374207,
+      "yuksek_kapasite": 33.641505498021864,
+      "poi_otobus_duragi": 84.79167765158036,
+      "poi_yesil_alan": 97.5163647633108,
+      "poi_gunluk_hizmet": 78.2435318682123,
+      "poi_sosyal_kulturel": 94.58093225346632
+    },
+    "composite": 83.14853575464112,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.8020805871049097
+  },
+  "Atikali Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 1.8477887763017375,
+      "poi_saglik": 2.5189657093130524,
+      "poi_egitim": 3.5393741995764496,
+      "yuksek_kapasite": 15.051111776135038,
+      "poi_otobus_duragi": 3.7397779076261464,
+      "poi_yesil_alan": 6.18011442238152,
+      "poi_gunluk_hizmet": 4.109037262747643,
+      "poi_sosyal_kulturel": 3.9920683646016237
+    },
+    "scores": {
+      "poi_gida": 90.76105611849131,
+      "poi_saglik": 87.40517145343473,
+      "poi_egitim": 82.30312900211776,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 85.04088836949542,
+      "poi_yesil_alan": 75.27954231047393,
+      "poi_gunluk_hizmet": 83.56385094900942,
+      "poi_sosyal_kulturel": 84.0317265415935
+    },
+    "composite": 71.92012126819502,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.7397779076261464
+  },
+  "Yavuz Sultan Selim Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 0.8099177913094905,
+      "poi_saglik": 1.3289277191804685,
+      "poi_egitim": 1.225820918973691,
+      "yuksek_kapasite": 4.636177612320906,
+      "poi_otobus_duragi": 1.2258483776775728,
+      "poi_yesil_alan": 3.7714564093667904,
+      "poi_gunluk_hizmet": 0.5531708079959876,
+      "poi_sosyal_kulturel": 1.6343948002757844
+    },
+    "scores": {
+      "poi_gida": 95.95041104345255,
+      "poi_saglik": 93.35536140409766,
+      "poi_egitim": 93.87089540513155,
+      "yuksek_kapasite": 69.09214925119396,
+      "poi_otobus_duragi": 95.0966064892897,
+      "poi_yesil_alan": 84.91417436253283,
+      "poi_gunluk_hizmet": 97.78731676801605,
+      "poi_sosyal_kulturel": 93.46242079889686
+    },
+    "composite": 89.4915732216603,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 1.3289277191804685
+  },
+  "Karagümrük Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 2.413541259521812,
+      "poi_saglik": 1.8840930020115827,
+      "poi_egitim": 3.067772803708336,
+      "yuksek_kapasite": 6.831899173317687,
+      "poi_otobus_duragi": 5.983143220251268,
+      "poi_yesil_alan": 0.2742131627189068,
+      "poi_gunluk_hizmet": 4.8549407749463285,
+      "poi_sosyal_kulturel": 0.7482684184897385
+    },
+    "scores": {
+      "poi_gida": 87.93229370239094,
+      "poi_saglik": 90.57953498994209,
+      "poi_egitim": 84.66113598145833,
+      "yuksek_kapasite": 54.45400551121542,
+      "poi_otobus_duragi": 76.06742711899493,
+      "poi_yesil_alan": 98.90314734912438,
+      "poi_gunluk_hizmet": 80.58023690021469,
+      "poi_sosyal_kulturel": 97.00692632604104
+    },
+    "composite": 84.39747545555336,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.983143220251268
+  },
+  "Hırka-i Şerif Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 1.1405685715330436,
+      "poi_saglik": 2.0245834711610633,
+      "poi_egitim": 2.465716528450779,
+      "yuksek_kapasite": 10.665945044566547,
+      "poi_otobus_duragi": 5.179347973981196,
+      "poi_yesil_alan": 4.550753988583905,
+      "poi_gunluk_hizmet": 5.335637453702672,
+      "poi_sosyal_kulturel": 4.707347320498729
+    },
+    "scores": {
+      "poi_gida": 94.29715714233478,
+      "poi_saglik": 89.87708264419469,
+      "poi_egitim": 87.67141735774611,
+      "yuksek_kapasite": 28.893699702889684,
+      "poi_otobus_duragi": 79.28260810407521,
+      "poi_yesil_alan": 81.79698404566437,
+      "poi_gunluk_hizmet": 78.65745018518932,
+      "poi_sosyal_kulturel": 81.1706107180051
+    },
+    "composite": 77.94661258111671,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.179347973981196
+  },
+  "Topkapı Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 2.600453426371127,
+      "poi_saglik": 3.2830736875554374,
+      "poi_egitim": 3.02235932961919,
+      "yuksek_kapasite": 4.9079616662349865,
+      "poi_otobus_duragi": 3.798674201936216,
+      "poi_yesil_alan": 5.944835797355533,
+      "poi_gunluk_hizmet": 4.2768759294065735,
+      "poi_sosyal_kulturel": 2.9661574567213225
+    },
+    "scores": {
+      "poi_gida": 86.99773286814437,
+      "poi_saglik": 83.58463156222281,
+      "poi_egitim": 84.88820335190405,
+      "yuksek_kapasite": 67.28025555843342,
+      "poi_otobus_duragi": 84.80530319225514,
+      "poi_yesil_alan": 76.22065681057786,
+      "poi_gunluk_hizmet": 82.89249628237371,
+      "poi_sosyal_kulturel": 88.13537017311471
+    },
+    "composite": 81.55020317878152,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.798674201936216
+  },
+  "Şehremini Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 1.5317018890986824,
+      "poi_saglik": 2.2343334083077173,
+      "poi_egitim": 1.950890031836319,
+      "yuksek_kapasite": 5.137339110886418,
+      "poi_otobus_duragi": 3.9366596433689334,
+      "poi_yesil_alan": 3.8251024591630762,
+      "poi_gunluk_hizmet": 1.6732396669336786,
+      "poi_sosyal_kulturel": 1.894160597918291
+    },
+    "scores": {
+      "poi_gida": 92.34149055450659,
+      "poi_saglik": 88.8283329584614,
+      "poi_egitim": 90.24554984081841,
+      "yuksek_kapasite": 65.75107259409054,
+      "poi_otobus_duragi": 84.25336142652426,
+      "poi_yesil_alan": 84.6995901633477,
+      "poi_gunluk_hizmet": 93.30704133226529,
+      "poi_sosyal_kulturel": 92.42335760832684
+    },
+    "composite": 86.02745398719335,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.9366596433689334
+  },
+  "Mevlanakapı Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 1.9093960014973088,
+      "poi_saglik": 1.8708151630325551,
+      "poi_egitim": 2.3075130559790993,
+      "yuksek_kapasite": 10.253676698892377,
+      "poi_otobus_duragi": 5.877181741154977,
+      "poi_yesil_alan": 1.982254556155457,
+      "poi_gunluk_hizmet": 5.451479320816259,
+      "poi_sosyal_kulturel": 3.181369498994704
+    },
+    "scores": {
+      "poi_gida": 90.45301999251345,
+      "poi_saglik": 90.64592418483723,
+      "poi_egitim": 88.4624347201045,
+      "yuksek_kapasite": 31.64215534071748,
+      "poi_otobus_duragi": 76.49127303538009,
+      "poi_yesil_alan": 92.07098177537817,
+      "poi_gunluk_hizmet": 78.19408271673495,
+      "poi_sosyal_kulturel": 87.27452200402118
+    },
+    "composite": 79.78560055588558,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.877181741154977
+  },
+  "Seyyid Ömer Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 0.5755245088741405,
+      "poi_saglik": 1.0163514104218918,
+      "poi_egitim": 1.4374056801933643,
+      "yuksek_kapasite": 11.207800812179848,
+      "poi_otobus_duragi": 5.547908178565557,
+      "poi_yesil_alan": 1.9022379863391359,
+      "poi_gunluk_hizmet": 3.9699840196033955,
+      "poi_sosyal_kulturel": 2.641544291729322
+    },
+    "scores": {
+      "poi_gida": 97.12237745562929,
+      "poi_saglik": 94.91824294789055,
+      "poi_egitim": 92.81297159903318,
+      "yuksek_kapasite": 25.28132791880101,
+      "poi_otobus_duragi": 77.80836728573777,
+      "poi_yesil_alan": 92.39104805464345,
+      "poi_gunluk_hizmet": 84.12006392158642,
+      "poi_sosyal_kulturel": 89.43382283308271
+    },
+    "composite": 82.0425973886252,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.547908178565557
+  },
+  "Silivrikapı Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 0.5645000762676597,
+      "poi_saglik": 1.9298196143007087,
+      "poi_egitim": 1.9728257377861054,
+      "yuksek_kapasite": 13.764748724562283,
+      "poi_otobus_duragi": 4.861474061457634,
+      "poi_yesil_alan": 4.476399416117631,
+      "poi_gunluk_hizmet": 4.552157252907676,
+      "poi_sosyal_kulturel": 1.6239236383043385
+    },
+    "scores": {
+      "poi_gida": 97.1774996186617,
+      "poi_saglik": 90.35090192849646,
+      "poi_egitim": 90.13587131106947,
+      "yuksek_kapasite": 8.235008502918117,
+      "poi_otobus_duragi": 80.55410375416947,
+      "poi_yesil_alan": 82.09440233552947,
+      "poi_gunluk_hizmet": 81.7913709883693,
+      "poi_sosyal_kulturel": 93.50430544678264
+    },
+    "composite": 77.5236305562666,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.861474061457634
+  },
+  "Sümbül Efendi Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 1.68925064407964,
+      "poi_saglik": 3.288717351318496,
+      "poi_egitim": 4.859397185210667,
+      "yuksek_kapasite": 12.014244008501823,
+      "poi_otobus_duragi": 7.943593074606833,
+      "poi_yesil_alan": 4.508056816663427,
+      "poi_gunluk_hizmet": 5.312552622524324,
+      "poi_sosyal_kulturel": 4.177294258580498
+    },
+    "scores": {
+      "poi_gida": 91.5537467796018,
+      "poi_saglik": 83.55641324340752,
+      "poi_egitim": 75.70301407394666,
+      "yuksek_kapasite": 19.905039943321178,
+      "poi_otobus_duragi": 68.22562770157268,
+      "poi_yesil_alan": 81.9677727333463,
+      "poi_gunluk_hizmet": 78.7497895099027,
+      "poi_sosyal_kulturel": 83.290822965678
+    },
+    "composite": 73.02871297405879,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.943593074606833
+  },
+  "Koca Mustafapaşa Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 1.5644825708550456,
+      "poi_saglik": 2.252158829140728,
+      "poi_egitim": 3.078934726100036,
+      "yuksek_kapasite": 4.824819937913951,
+      "poi_otobus_duragi": 1.598191486383426,
+      "poi_yesil_alan": 1.4737358140574068,
+      "poi_gunluk_hizmet": 2.8152014406379466,
+      "poi_sosyal_kulturel": 2.359283722352857
+    },
+    "scores": {
+      "poi_gida": 92.17758714572477,
+      "poi_saglik": 88.73920585429636,
+      "poi_egitim": 84.60532636949982,
+      "yuksek_kapasite": 67.83453374724033,
+      "poi_otobus_duragi": 93.60723405446629,
+      "poi_yesil_alan": 94.10505674377038,
+      "poi_gunluk_hizmet": 88.73919423744822,
+      "poi_sosyal_kulturel": 90.56286511058858
+    },
+    "composite": 86.89349017522599,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.078934726100036
+  },
+  "Yedikule Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_yesil_alan": 3.188270356062587,
+      "poi_gida": 1.6282991299037308,
+      "poi_saglik": 4.53476297664746,
+      "poi_egitim": 5.415609544399742,
+      "yuksek_kapasite": 6.457445614551787,
+      "poi_otobus_duragi": 4.700671985146475,
+      "poi_gunluk_hizmet": 4.931286934700176,
+      "poi_sosyal_kulturel": 2.9276673996048035
+    },
+    "scores": {
+      "poi_gida": 91.85850435048135,
+      "poi_saglik": 77.3261851167627,
+      "poi_egitim": 72.92195227800129,
+      "yuksek_kapasite": 56.95036256965476,
+      "poi_otobus_duragi": 81.19731205941409,
+      "poi_yesil_alan": 87.24691857574966,
+      "poi_gunluk_hizmet": 80.27485226119929,
+      "poi_sosyal_kulturel": 88.28933040158078
+    },
+    "composite": 79.29805268535426,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.415609544399742
+  },
+  "Cerrahpaşa Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 5.893079606334201,
+      "poi_saglik": 4.913250008893873,
+      "poi_egitim": 7.218466652176687,
+      "yuksek_kapasite": 7.218469308691451,
+      "poi_otobus_duragi": 4.974413531063875,
+      "poi_yesil_alan": 4.422586882591269,
+      "poi_gunluk_hizmet": 8.246896374736908,
+      "poi_sosyal_kulturel": 6.00346264278008
+    },
+    "scores": {
+      "poi_gida": 70.53460196832899,
+      "poi_saglik": 75.43374995553064,
+      "poi_egitim": 63.907666739116564,
+      "yuksek_kapasite": 51.876871275390336,
+      "poi_otobus_duragi": 80.10234587574449,
+      "poi_yesil_alan": 82.30965246963493,
+      "poi_gunluk_hizmet": 67.01241450105238,
+      "poi_sosyal_kulturel": 75.98614942887968
+    },
+    "composite": 70.33918494380383,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.218466652176687
+  },
+  "Haseki Sultan Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 1.7061392424184414,
+      "poi_saglik": 1.2257630863328155,
+      "poi_egitim": 5.083563088660414,
+      "yuksek_kapasite": 3.5037164333974142,
+      "poi_otobus_duragi": 3.6621745327313127,
+      "poi_yesil_alan": 2.764999294507855,
+      "poi_gunluk_hizmet": 3.5399845720760554,
+      "poi_sosyal_kulturel": 1.1297653558353158
+    },
+    "scores": {
+      "poi_gida": 91.46930378790779,
+      "poi_saglik": 93.87118456833592,
+      "poi_egitim": 74.58218455669792,
+      "yuksek_kapasite": 76.64189044401724,
+      "poi_otobus_duragi": 85.35130186907475,
+      "poi_yesil_alan": 88.94000282196858,
+      "poi_gunluk_hizmet": 85.84006171169578,
+      "poi_sosyal_kulturel": 95.48093857665873
+    },
+    "composite": 86.98624965688141,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.083563088660414
+  },
+  "Molla Gürani Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 0.7785016885715457,
+      "poi_saglik": 0.8467068359388167,
+      "poi_egitim": 0.5275808752872747,
+      "yuksek_kapasite": 3.272514708746551,
+      "poi_otobus_duragi": 2.850209773145379,
+      "poi_yesil_alan": 6.192154193541311,
+      "poi_gunluk_hizmet": 1.5166409875521136,
+      "poi_sosyal_kulturel": 0.6374954417269948
+    },
+    "scores": {
+      "poi_gida": 96.10749155714227,
+      "poi_saglik": 95.76646582030591,
+      "poi_egitim": 97.36209562356363,
+      "yuksek_kapasite": 78.183235275023,
+      "poi_otobus_duragi": 88.59916090741848,
+      "poi_yesil_alan": 75.23138322583476,
+      "poi_gunluk_hizmet": 93.93343604979154,
+      "poi_sosyal_kulturel": 97.45001823309202
+    },
+    "composite": 90.40857351452165,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 2.850209773145379
+  },
+  "Akşemsettin Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 0.5462634379042114,
+      "poi_saglik": 0.5079165439311374,
+      "poi_egitim": 0.519083217637157,
+      "yuksek_kapasite": 6.615232872169629,
+      "poi_otobus_duragi": 1.3417277141101784,
+      "poi_yesil_alan": 3.2740486539613216,
+      "poi_gunluk_hizmet": 0.12628110472808413,
+      "poi_sosyal_kulturel": 0.2125631485571285
+    },
+    "scores": {
+      "poi_gida": 97.26868281047895,
+      "poi_saglik": 97.46041728034432,
+      "poi_egitim": 97.40458391181421,
+      "yuksek_kapasite": 55.89844751886914,
+      "poi_otobus_duragi": 94.63308914355929,
+      "poi_yesil_alan": 86.90380538415472,
+      "poi_gunluk_hizmet": 99.49487558108765,
+      "poi_sosyal_kulturel": 99.14974740577148
+    },
+    "composite": 89.94679456901504,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 1.3417277141101784
+  },
+  "Ali Kuşçu Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 0.46202729076452836,
+      "poi_saglik": 0.0787435754552505,
+      "poi_egitim": 0.5932906459431492,
+      "yuksek_kapasite": 13.193593397894782,
+      "poi_otobus_duragi": 0.41940467243915536,
+      "poi_yesil_alan": 1.3514745700747282,
+      "poi_gunluk_hizmet": 1.0204751827276999,
+      "poi_sosyal_kulturel": 0.1247168237277629
+    },
+    "scores": {
+      "poi_gida": 97.68986354617736,
+      "poi_saglik": 99.60628212272374,
+      "poi_egitim": 97.03354677028425,
+      "yuksek_kapasite": 12.042710680701452,
+      "poi_otobus_duragi": 98.32238131024337,
+      "poi_yesil_alan": 94.59410171970109,
+      "poi_gunluk_hizmet": 95.9180992690892,
+      "poi_sosyal_kulturel": 99.50113270508895
+    },
+    "composite": 84.86669089288525,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 0.5932906459431492
+  },
+  "Cibali Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 0.436450713235778,
+      "poi_saglik": 2.3161295682397687,
+      "poi_egitim": 4.393010921007715,
+      "yuksek_kapasite": 5.577130573634268,
+      "poi_otobus_duragi": 4.274424510728319,
+      "poi_yesil_alan": 6.780061707984323,
+      "poi_gunluk_hizmet": 2.288958813898783,
+      "poi_sosyal_kulturel": 2.192485876034022
+    },
+    "scores": {
+      "poi_gida": 97.8177464338211,
+      "poi_saglik": 88.41935215880116,
+      "poi_egitim": 78.03494539496143,
+      "yuksek_kapasite": 62.81912950910489,
+      "poi_otobus_duragi": 82.90230195708672,
+      "poi_yesil_alan": 72.8797531680627,
+      "poi_gunluk_hizmet": 90.84416474440486,
+      "poi_sosyal_kulturel": 91.2300564958639
+    },
+    "composite": 83.02841112037999,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.393010921007715
+  },
+  "Zeyrek Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 1.4057256514424892,
+      "poi_saglik": 1.645310791392827,
+      "poi_egitim": 2.288476883269101,
+      "yuksek_kapasite": 12.645775456145092,
+      "poi_otobus_duragi": 5.156864832798805,
+      "poi_yesil_alan": 4.515652446984183,
+      "poi_gunluk_hizmet": 4.379826750522419,
+      "poi_sosyal_kulturel": 1.416532271409712
+    },
+    "scores": {
+      "poi_gida": 92.97137174278755,
+      "poi_saglik": 91.77344604303586,
+      "poi_egitim": 88.5576155836545,
+      "yuksek_kapasite": 15.694830292366058,
+      "poi_otobus_duragi": 79.37254066880477,
+      "poi_yesil_alan": 81.93739021206326,
+      "poi_gunluk_hizmet": 82.48069299791032,
+      "poi_sosyal_kulturel": 94.33387091436116
+    },
+    "composite": 77.97909409849358,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.156864832798805
+  },
+  "İskenderpaşa Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 0.6239308364275981,
+      "poi_saglik": 0.9734011221855472,
+      "poi_egitim": 3.318637320057761,
+      "yuksek_kapasite": 5.53708717096405,
+      "poi_otobus_duragi": 4.640493043208624,
+      "poi_yesil_alan": 2.978463403510026,
+      "poi_gunluk_hizmet": 2.980517612197855,
+      "poi_sosyal_kulturel": 1.990689622405659
+    },
+    "scores": {
+      "poi_gida": 96.88034581786201,
+      "poi_saglik": 95.13299438907227,
+      "poi_egitim": 83.40681339971118,
+      "yuksek_kapasite": 63.08608552690633,
+      "poi_otobus_duragi": 81.4380278271655,
+      "poi_yesil_alan": 88.08614638595989,
+      "poi_gunluk_hizmet": 88.07792955120858,
+      "poi_sosyal_kulturel": 92.03724151037737
+    },
+    "composite": 86.654045966857,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.640493043208624
+  },
+  "Aksaray Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 7.588284793936037,
+      "poi_saglik": 8.943703639337684,
+      "poi_egitim": 15.325301212969867,
+      "yuksek_kapasite": 10.715198857296308,
+      "poi_otobus_duragi": 6.436325648058836,
+      "poi_yesil_alan": 6.351070419658601,
+      "poi_gunluk_hizmet": 9.385361898099477,
+      "poi_sosyal_kulturel": 7.216060591015022
+    },
+    "scores": {
+      "poi_gida": 62.05857603031981,
+      "poi_saglik": 55.281481803311586,
+      "poi_egitim": 23.37349393515067,
+      "yuksek_kapasite": 28.565340951357953,
+      "poi_otobus_duragi": 74.25469740776465,
+      "poi_yesil_alan": 74.5957183213656,
+      "poi_gunluk_hizmet": 62.4585524076021,
+      "poi_sosyal_kulturel": 71.13575763593991
+    },
+    "composite": 54.25650952726323,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 15.325301212969867
+  },
+  "Katip Kasım Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 1.0582958277414407,
+      "poi_saglik": 4.693925843739765,
+      "poi_egitim": 11.907808540883499,
+      "yuksek_kapasite": 5.0327151005414255,
+      "poi_otobus_duragi": 2.0976116567514236,
+      "poi_yesil_alan": 3.361578866927833,
+      "poi_gunluk_hizmet": 0.7207178941673291,
+      "poi_sosyal_kulturel": 1.4233642448437305
+    },
+    "scores": {
+      "poi_gida": 94.7085208612928,
+      "poi_saglik": 76.53037078130117,
+      "poi_egitim": 40.4609572955825,
+      "yuksek_kapasite": 66.4485659963905,
+      "poi_otobus_duragi": 91.6095533729943,
+      "poi_yesil_alan": 86.55368453228867,
+      "poi_gunluk_hizmet": 97.11712842333068,
+      "poi_sosyal_kulturel": 94.30654302062507
+    },
+    "composite": 78.97140361876994,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 11.907808540883499
+  },
+  "Mesihpaşa Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 0.8187762719198121,
+      "poi_saglik": 1.543361405623401,
+      "poi_egitim": 6.412929214541819,
+      "yuksek_kapasite": 3.9190498816051176,
+      "poi_otobus_duragi": 0.9914432324468792,
+      "poi_yesil_alan": 4.4589120383930485,
+      "poi_gunluk_hizmet": 1.3752189828176613,
+      "poi_sosyal_kulturel": 1.5346551066269276
+    },
+    "scores": {
+      "poi_gida": 95.90611864040093,
+      "poi_saglik": 92.283192971883,
+      "poi_egitim": 67.9353539272909,
+      "yuksek_kapasite": 73.87300078929921,
+      "poi_otobus_duragi": 96.03422707021248,
+      "poi_yesil_alan": 82.1643518464278,
+      "poi_gunluk_hizmet": 94.49912406872936,
+      "poi_sosyal_kulturel": 93.86137957349229
+    },
+    "composite": 86.21836333565771,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.412929214541819
+  },
+  "Kemalpaşa Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 3.1253811048071887,
+      "poi_saglik": 1.6102445747598495,
+      "poi_egitim": 3.5493663574188155,
+      "yuksek_kapasite": 4.398866295258328,
+      "poi_otobus_duragi": 1.8320287514401639,
+      "poi_yesil_alan": 1.5567250070806788,
+      "poi_gunluk_hizmet": 0.6304596399790174,
+      "poi_sosyal_kulturel": 0.4036608021152023
+    },
+    "scores": {
+      "poi_gida": 84.37309447596407,
+      "poi_saglik": 91.94877712620075,
+      "poi_egitim": 82.25316821290592,
+      "yuksek_kapasite": 70.67422469827783,
+      "poi_otobus_duragi": 92.67188499423935,
+      "poi_yesil_alan": 93.77309997167728,
+      "poi_gunluk_hizmet": 97.47816144008394,
+      "poi_sosyal_kulturel": 98.3853567915392
+    },
+    "composite": 87.46294944377041,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.5493663574188155
+  },
+  "Kalenderhane Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 4.354229996428905,
+      "poi_saglik": 2.433458722678027,
+      "poi_egitim": 3.5030232511582318,
+      "yuksek_kapasite": 4.089240288816955,
+      "poi_otobus_duragi": 2.1640108297484906,
+      "poi_yesil_alan": 2.0396097366324586,
+      "poi_gunluk_hizmet": 2.9725695463299693,
+      "poi_sosyal_kulturel": 1.615350406842168
+    },
+    "scores": {
+      "poi_gida": 78.22885001785548,
+      "poi_saglik": 87.83270638660986,
+      "poi_egitim": 82.48488374420884,
+      "yuksek_kapasite": 72.73839807455363,
+      "poi_otobus_duragi": 91.34395668100603,
+      "poi_yesil_alan": 91.84156105347017,
+      "poi_gunluk_hizmet": 88.10972181468011,
+      "poi_sosyal_kulturel": 93.53859837263133
+    },
+    "composite": 84.5750329839952,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.354229996428905
+  },
+  "Molla Hüsrev Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 1.8851787590106408,
+      "poi_saglik": 0.010831836922597381,
+      "poi_egitim": 1.4632998309538088,
+      "yuksek_kapasite": 6.383174455784638,
+      "poi_otobus_duragi": 4.803139827453141,
+      "poi_yesil_alan": 4.006390349240978,
+      "poi_gunluk_hizmet": 2.1599586358196348,
+      "poi_sosyal_kulturel": 0.6512236156616126
+    },
+    "scores": {
+      "poi_gida": 90.57410620494679,
+      "poi_saglik": 99.94584081538702,
+      "poi_egitim": 92.68350084523095,
+      "yuksek_kapasite": 57.445503628102415,
+      "poi_otobus_duragi": 80.78744069018744,
+      "poi_yesil_alan": 83.97443860303608,
+      "poi_gunluk_hizmet": 91.36016545672146,
+      "poi_sosyal_kulturel": 97.39510553735356
+    },
+    "composite": 86.9786155148799,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.803139827453141
+  },
+  "Hacı Kadın Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 0.5144260768907202,
+      "poi_saglik": 4.388826808408699,
+      "poi_egitim": 3.6566778872436467,
+      "yuksek_kapasite": 8.381260113068524,
+      "poi_otobus_duragi": 3.549983124758293,
+      "poi_yesil_alan": 5.813114942773408,
+      "poi_gunluk_hizmet": 0.6145793313477044,
+      "poi_sosyal_kulturel": 2.1070687721376786
+    },
+    "scores": {
+      "poi_gida": 97.4278696155464,
+      "poi_saglik": 78.0558659579565,
+      "poi_egitim": 81.71661056378177,
+      "yuksek_kapasite": 44.12493257954318,
+      "poi_otobus_duragi": 85.80006750096683,
+      "poi_yesil_alan": 76.74754022890636,
+      "poi_gunluk_hizmet": 97.54168267460919,
+      "poi_sosyal_kulturel": 91.57172491144928
+    },
+    "composite": 79.81984706637384,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.388826808408699
+  },
+  "Hoca Gıyasettin Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 1.3073355491568444,
+      "poi_saglik": 4.802153928312434,
+      "poi_egitim": 4.652716861094124,
+      "yuksek_kapasite": 7.224787396643166,
+      "poi_otobus_duragi": 5.325559927394946,
+      "poi_yesil_alan": 2.418277919497872,
+      "poi_gunluk_hizmet": 3.456340317259642,
+      "poi_sosyal_kulturel": 2.227544933265235
+    },
+    "scores": {
+      "poi_gida": 93.46332225421577,
+      "poi_saglik": 75.98923035843784,
+      "poi_egitim": 76.73641569452938,
+      "yuksek_kapasite": 51.83475068904555,
+      "poi_otobus_duragi": 78.69776029042022,
+      "poi_yesil_alan": 90.32688832200851,
+      "poi_gunluk_hizmet": 86.17463873096143,
+      "poi_sosyal_kulturel": 91.08982026693906
+    },
+    "composite": 79.95627758179037,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.325559927394946
+  },
+  "Yavuz Sinan Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 1.1307766449733656,
+      "poi_saglik": 6.181209154121523,
+      "poi_egitim": 8.262071410419862,
+      "yuksek_kapasite": 5.571387942343977,
+      "poi_otobus_duragi": 4.050441703622111,
+      "poi_yesil_alan": 4.8153842191890295,
+      "poi_gunluk_hizmet": 4.162924758777558,
+      "poi_sosyal_kulturel": 1.7254107225828366
+    },
+    "scores": {
+      "poi_gida": 94.34611677513317,
+      "poi_saglik": 69.09395422939238,
+      "poi_egitim": 58.68964294790069,
+      "yuksek_kapasite": 62.85741371770682,
+      "poi_otobus_duragi": 83.79823318551156,
+      "poi_yesil_alan": 80.73846312324389,
+      "poi_gunluk_hizmet": 83.34830096488976,
+      "poi_sosyal_kulturel": 93.09835710966865
+    },
+    "composite": 77.34059052025484,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.262071410419862
+  },
+  "Demirtaş Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 2.4639570066758822,
+      "poi_saglik": 5.833788495347443,
+      "poi_egitim": 4.913719262078497,
+      "yuksek_kapasite": 5.173049807846179,
+      "poi_otobus_duragi": 3.2738223385979577,
+      "poi_yesil_alan": 3.8300825582691713,
+      "poi_gunluk_hizmet": 2.1895207255615574,
+      "poi_sosyal_kulturel": 0.0977178302533129
+    },
+    "scores": {
+      "poi_gida": 87.68021496662058,
+      "poi_saglik": 70.83105752326279,
+      "poi_egitim": 75.4314036896075,
+      "yuksek_kapasite": 65.51300128102547,
+      "poi_otobus_duragi": 86.90471064560816,
+      "poi_yesil_alan": 84.67966976692331,
+      "poi_gunluk_hizmet": 91.24191709775377,
+      "poi_sosyal_kulturel": 99.60912867898675
+    },
+    "composite": 80.90289272478442,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.833788495347443
+  },
+  "Sarıdemir Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 2.15362741459443,
+      "poi_saglik": 5.760647144792706,
+      "poi_egitim": 8.578772082502885,
+      "yuksek_kapasite": 3.472144880181441,
+      "poi_otobus_duragi": 0.0898434757607108,
+      "poi_yesil_alan": 1.2335777417748781,
+      "poi_gunluk_hizmet": 2.5627469836888315,
+      "poi_sosyal_kulturel": 2.807604077294237
+    },
+    "scores": {
+      "poi_gida": 89.23186292702785,
+      "poi_saglik": 71.19676427603648,
+      "poi_egitim": 57.10613958748557,
+      "yuksek_kapasite": 76.85236746545706,
+      "poi_otobus_duragi": 99.64062609695715,
+      "poi_yesil_alan": 95.0656890329005,
+      "poi_gunluk_hizmet": 89.74901206524467,
+      "poi_sosyal_kulturel": 88.76958369082305
+    },
+    "composite": 81.30558394899876,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.578772082502885
+  },
+  "Süleymaniye Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 6.52101538595423,
+      "poi_saglik": 5.916777260907213,
+      "poi_egitim": 5.440161488644898,
+      "yuksek_kapasite": 7.751410871187715,
+      "poi_otobus_duragi": 8.557319588884406,
+      "poi_yesil_alan": 0.2999374127895786,
+      "poi_gunluk_hizmet": 5.566052723107714,
+      "poi_sosyal_kulturel": 2.8604768625605246
+    },
+    "scores": {
+      "poi_gida": 67.39492307022886,
+      "poi_saglik": 70.41611369546393,
+      "poi_egitim": 72.79919255677552,
+      "yuksek_kapasite": 48.323927525415236,
+      "poi_otobus_duragi": 65.77072164446238,
+      "poi_yesil_alan": 98.80025034884169,
+      "poi_gunluk_hizmet": 77.73578910756915,
+      "poi_sosyal_kulturel": 88.5580925497579
+    },
+    "composite": 72.82250718438438,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.751410871187715
+  },
+  "Balabanağa Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 0.9422071466749831,
+      "poi_saglik": 0.01695007345047535,
+      "poi_egitim": 1.9379949921612163,
+      "yuksek_kapasite": 1.470467659158834,
+      "poi_otobus_duragi": 2.833036942091976,
+      "poi_yesil_alan": 0.18773802161836842,
+      "poi_gunluk_hizmet": 1.748765513497095,
+      "poi_sosyal_kulturel": 1.0409301608988266
+    },
+    "scores": {
+      "poi_gida": 95.28896426662509,
+      "poi_saglik": 99.91524963274763,
+      "poi_egitim": 90.31002503919392,
+      "yuksek_kapasite": 90.19688227227444,
+      "poi_otobus_duragi": 88.6678522316321,
+      "poi_yesil_alan": 99.24904791352652,
+      "poi_gunluk_hizmet": 93.00493794601162,
+      "poi_sosyal_kulturel": 95.8362793564047
+    },
+    "composite": 94.77964188054898,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 1.9379949921612163
+  },
+  "Nişanca Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 1.1413927007451856,
+      "poi_saglik": 2.952632673261125,
+      "poi_egitim": 10.581402731834249,
+      "yuksek_kapasite": 7.902344224773175,
+      "poi_otobus_duragi": 4.323623564376083,
+      "poi_yesil_alan": 5.598809284670647,
+      "poi_gunluk_hizmet": 2.4338511124151108,
+      "poi_sosyal_kulturel": 5.018714028320558
+    },
+    "scores": {
+      "poi_gida": 94.29303649627407,
+      "poi_saglik": 85.23683663369437,
+      "poi_egitim": 47.09298634082876,
+      "yuksek_kapasite": 47.317705168178826,
+      "poi_otobus_duragi": 82.70550574249566,
+      "poi_yesil_alan": 77.60476286131741,
+      "poi_gunluk_hizmet": 90.26459555033955,
+      "poi_sosyal_kulturel": 79.92514388671776
+    },
+    "composite": 74.690317723373,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 10.581402731834249
+  },
+  "Tahtakale Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 1.2355268660099419,
+      "poi_saglik": 2.2313188824855503,
+      "poi_egitim": 6.404563897789727,
+      "yuksek_kapasite": 6.598083197497101,
+      "poi_otobus_duragi": 4.207591524331864,
+      "poi_yesil_alan": 3.722080827416694,
+      "poi_gunluk_hizmet": 1.1151614583755602,
+      "poi_sosyal_kulturel": 1.7128365525977476
+    },
+    "scores": {
+      "poi_gida": 93.82236566995029,
+      "poi_saglik": 88.84340558757225,
+      "poi_egitim": 67.97718051105137,
+      "yuksek_kapasite": 56.01277868335266,
+      "poi_otobus_duragi": 83.16963390267254,
+      "poi_yesil_alan": 85.11167669033323,
+      "poi_gunluk_hizmet": 95.53935416649776,
+      "poi_sosyal_kulturel": 93.14865378960901
+    },
+    "composite": 82.12829126227527,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.404563897789727
+  },
+  "Rüstempaşa Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 0.46938445297651504,
+      "poi_saglik": 2.526556631811054,
+      "poi_egitim": 7.52140548881965,
+      "yuksek_kapasite": 2.976501383550132,
+      "poi_otobus_duragi": 1.7567415611363022,
+      "poi_yesil_alan": 2.2146577170915536,
+      "poi_gunluk_hizmet": 0.3508058128194316,
+      "poi_sosyal_kulturel": 0.824893802163334
+    },
+    "scores": {
+      "poi_gida": 97.65307773511742,
+      "poi_saglik": 87.36721684094474,
+      "poi_egitim": 62.39297255590175,
+      "yuksek_kapasite": 80.15665744299912,
+      "poi_otobus_duragi": 92.9730337554548,
+      "poi_yesil_alan": 91.14136913163378,
+      "poi_gunluk_hizmet": 98.59677674872228,
+      "poi_sosyal_kulturel": 96.70042479134666
+    },
+    "composite": 87.39888789724567,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.52140548881965
+  },
+  "Mercan Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 0.5832789852681469,
+      "poi_saglik": 3.9201622476204365,
+      "poi_egitim": 5.158579827603391,
+      "yuksek_kapasite": 7.648878871446505,
+      "poi_otobus_duragi": 7.648504303145084,
+      "poi_yesil_alan": 2.477793458287212,
+      "poi_gunluk_hizmet": 0.6455079602941609,
+      "poi_sosyal_kulturel": 2.0724296139868836
+    },
+    "scores": {
+      "poi_gida": 97.08360507365926,
+      "poi_saglik": 80.39918876189782,
+      "poi_egitim": 74.20710086198305,
+      "yuksek_kapasite": 49.00747419035664,
+      "poi_otobus_duragi": 69.40598278741966,
+      "poi_yesil_alan": 90.08882616685115,
+      "poi_gunluk_hizmet": 97.41796815882336,
+      "poi_sosyal_kulturel": 91.71028154405246
+    },
+    "composite": 80.69698569317485,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.648504303145084
+  },
+  "Taya Hatun Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 1.2806976796689005,
+      "poi_saglik": 2.7844858355586486,
+      "poi_egitim": 4.168673334212607,
+      "yuksek_kapasite": 6.573376092676584,
+      "poi_otobus_duragi": 8.647755187528908,
+      "poi_yesil_alan": 5.095469231117858,
+      "poi_gunluk_hizmet": 1.712763294040057,
+      "poi_sosyal_kulturel": 1.399247282731646
+    },
+    "scores": {
+      "poi_gida": 93.5965116016555,
+      "poi_saglik": 86.07757082220675,
+      "poi_egitim": 79.15663332893696,
+      "yuksek_kapasite": 56.17749271548944,
+      "poi_otobus_duragi": 65.40897924988437,
+      "poi_yesil_alan": 79.61812307552857,
+      "poi_gunluk_hizmet": 93.14894682383978,
+      "poi_sosyal_kulturel": 94.40301086907341
+    },
+    "composite": 81.319024476673,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.573376092676584
+  },
+  "Beyazıt Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 4.355775980243298,
+      "poi_saglik": 3.0001180479513567,
+      "poi_egitim": 6.448711142655682,
+      "yuksek_kapasite": 3.1125490381425,
+      "poi_otobus_duragi": 8.386199547530705,
+      "poi_yesil_alan": 6.007082375974395,
+      "poi_gunluk_hizmet": 1.0039363492600692,
+      "poi_sosyal_kulturel": 0.7327359561939507
+    },
+    "scores": {
+      "poi_gida": 78.22112009878352,
+      "poi_saglik": 84.99940976024321,
+      "poi_egitim": 67.75644428672159,
+      "yuksek_kapasite": 79.24967307905,
+      "poi_otobus_duragi": 66.45520180987718,
+      "poi_yesil_alan": 75.97167049610242,
+      "poi_gunluk_hizmet": 95.98425460295972,
+      "poi_sosyal_kulturel": 97.0690561752242
+    },
+    "composite": 80.38661283801696,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.448711142655682
+  },
+  "Mimar Kemalettin Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 2.275272939750655,
+      "poi_saglik": 3.071354867178933,
+      "poi_egitim": 6.178503960685638,
+      "yuksek_kapasite": 3.4994454536245674,
+      "poi_otobus_duragi": 2.423315559957062,
+      "poi_yesil_alan": 1.544680387407042,
+      "poi_gunluk_hizmet": 0.5477259913139346,
+      "poi_sosyal_kulturel": 1.5329786380676091
+    },
+    "scores": {
+      "poi_gida": 88.62363530124672,
+      "poi_saglik": 84.64322566410533,
+      "poi_egitim": 69.10748019657181,
+      "yuksek_kapasite": 76.67036364250288,
+      "poi_otobus_duragi": 90.30673776017176,
+      "poi_yesil_alan": 93.82127845037184,
+      "poi_gunluk_hizmet": 97.80909603474426,
+      "poi_sosyal_kulturel": 93.86808544772957
+    },
+    "composite": 85.44235746531655,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.178503960685638
+  },
+  "Saraç İshak Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 1.8895076172554608,
+      "poi_saglik": 3.4906282887468314,
+      "poi_egitim": 7.557374136501295,
+      "yuksek_kapasite": 5.766107170437521,
+      "poi_otobus_duragi": 5.458630426996682,
+      "poi_yesil_alan": 7.028276826460008,
+      "poi_gunluk_hizmet": 0.38533032033546444,
+      "poi_sosyal_kulturel": 2.319060191296724
+    },
+    "scores": {
+      "poi_gida": 90.5524619137227,
+      "poi_saglik": 82.54685855626585,
+      "poi_egitim": 62.21312931749352,
+      "yuksek_kapasite": 61.55928553041653,
+      "poi_otobus_duragi": 78.16547829201326,
+      "poi_yesil_alan": 71.88689269415998,
+      "poi_gunluk_hizmet": 98.45867871865815,
+      "poi_sosyal_kulturel": 90.7237592348131
+    },
+    "composite": 78.32448711730665,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.557374136501295
+  },
+  "Mimar Hayrettin Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 0.9314796364707897,
+      "poi_saglik": 2.814569709356459,
+      "poi_egitim": 5.748700121840433,
+      "yuksek_kapasite": 3.072586783543669,
+      "poi_otobus_duragi": 6.28930400126089,
+      "poi_yesil_alan": 5.47852099296807,
+      "poi_gunluk_hizmet": 2.531430807235689,
+      "poi_sosyal_kulturel": 0.7640778729926588
+    },
+    "scores": {
+      "poi_gida": 95.34260181764606,
+      "poi_saglik": 85.9271514532177,
+      "poi_egitim": 71.25649939079783,
+      "yuksek_kapasite": 79.51608810970887,
+      "poi_otobus_duragi": 74.84278399495643,
+      "poi_yesil_alan": 78.08591602812773,
+      "poi_gunluk_hizmet": 89.87427677105725,
+      "poi_sosyal_kulturel": 96.94368850802937
+    },
+    "composite": 84.58800630888591,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.748700121840433
+  },
+  "Muhsine Hatun Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 4.528494399136435,
+      "poi_saglik": 6.700048144925901,
+      "poi_egitim": 10.365222444680667,
+      "yuksek_kapasite": 0.8587975613746779,
+      "poi_otobus_duragi": 3.7830738862746514,
+      "poi_yesil_alan": 4.602971888801242,
+      "poi_gunluk_hizmet": 5.138862686418231,
+      "poi_sosyal_kulturel": 5.8325509642861135
+    },
+    "scores": {
+      "poi_gida": 77.35752800431783,
+      "poi_saglik": 66.4997592753705,
+      "poi_egitim": 48.17388777659667,
+      "yuksek_kapasite": 94.27468292416881,
+      "poi_otobus_duragi": 84.8677044549014,
+      "poi_yesil_alan": 81.58811244479503,
+      "poi_gunluk_hizmet": 79.44454925432709,
+      "poi_sosyal_kulturel": 76.66979614285555
+    },
+    "composite": 75.16923944490324,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 10.365222444680667
+  },
+  "Şehsuvar Bey Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 1.3469121167783935,
+      "poi_saglik": 1.4657765389791844,
+      "poi_egitim": 3.1163321091685057,
+      "yuksek_kapasite": 6.3900927741374804,
+      "poi_otobus_duragi": 3.465816449237507,
+      "poi_yesil_alan": 3.4145372026870877,
+      "poi_gunluk_hizmet": 1.8084600792934107,
+      "poi_sosyal_kulturel": 1.340715345091831
+    },
+    "scores": {
+      "poi_gida": 93.26543941610804,
+      "poi_saglik": 92.67111730510408,
+      "poi_egitim": 84.41833945415746,
+      "yuksek_kapasite": 57.39938150575013,
+      "poi_otobus_duragi": 86.13673420304997,
+      "poi_yesil_alan": 86.34185118925166,
+      "poi_gunluk_hizmet": 92.76615968282636,
+      "poi_sosyal_kulturel": 94.63713861963268
+    },
+    "composite": 85.44028089000412,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.465816449237507
+  },
+  "Emin Sinan Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 1.1560303979093114,
+      "poi_saglik": 1.7631027008009785,
+      "poi_egitim": 2.9117271140426157,
+      "yuksek_kapasite": 3.630134255126188,
+      "poi_otobus_duragi": 8.314890214269774,
+      "poi_yesil_alan": 3.447898061774936,
+      "poi_gunluk_hizmet": 2.0417370822137677,
+      "poi_sosyal_kulturel": 0.8034978902885437
+    },
+    "scores": {
+      "poi_gida": 94.21984801045345,
+      "poi_saglik": 91.18448649599512,
+      "poi_egitim": 85.44136442978692,
+      "yuksek_kapasite": 75.79910496582542,
+      "poi_otobus_duragi": 66.7404391429209,
+      "poi_yesil_alan": 86.20840775290026,
+      "poi_gunluk_hizmet": 91.83305167114493,
+      "poi_sosyal_kulturel": 96.78600843884583
+    },
+    "composite": 87.2675162845779,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.630134255126188
+  },
+  "Molla Fenari Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 3.0874872699064113,
+      "poi_saglik": 1.7477658210152878,
+      "poi_egitim": 2.817771912089015,
+      "yuksek_kapasite": 2.360664997809499,
+      "poi_otobus_duragi": 9.162941908688415,
+      "poi_yesil_alan": 5.3090094018710765,
+      "poi_gunluk_hizmet": 1.056806734017887,
+      "poi_sosyal_kulturel": 0.9174943229652565
+    },
+    "scores": {
+      "poi_gida": 84.56256365046795,
+      "poi_saglik": 91.26117089492357,
+      "poi_egitim": 85.91114043955493,
+      "yuksek_kapasite": 84.26223334793667,
+      "poi_otobus_duragi": 63.34823236524634,
+      "poi_yesil_alan": 78.7639623925157,
+      "poi_gunluk_hizmet": 95.77277306392845,
+      "poi_sosyal_kulturel": 96.33002270813897
+    },
+    "composite": 85.84450590861803,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.0874872699064113
+  },
+  "Hobyar Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 2.558086130173091,
+      "poi_saglik": 1.6432261900547325,
+      "poi_egitim": 3.1268623486320886,
+      "yuksek_kapasite": 2.947612680420546,
+      "poi_otobus_duragi": 4.093900799507902,
+      "poi_yesil_alan": 4.319732369590346,
+      "poi_gunluk_hizmet": 0.6626765216474663,
+      "poi_sosyal_kulturel": 0.22591983027981588
+    },
+    "scores": {
+      "poi_gida": 87.20956934913455,
+      "poi_saglik": 91.78386904972633,
+      "poi_egitim": 84.36568825683956,
+      "yuksek_kapasite": 80.34924879719637,
+      "poi_otobus_duragi": 83.62439680196839,
+      "poi_yesil_alan": 82.72107052163862,
+      "poi_gunluk_hizmet": 97.34929391341014,
+      "poi_sosyal_kulturel": 99.09632067888073
+    },
+    "composite": 87.76897185783088,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.1268623486320886
+  },
+  "Sultan Ahmet Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 2.134556374171069,
+      "poi_saglik": 7.5936192864165815,
+      "poi_egitim": 3.3894722450947747,
+      "yuksek_kapasite": 7.868142055135179,
+      "poi_otobus_duragi": 6.480180971946779,
+      "poi_yesil_alan": 4.208285742134255,
+      "poi_gunluk_hizmet": 2.2669321585167332,
+      "poi_sosyal_kulturel": 2.3171447221279777
+    },
+    "scores": {
+      "poi_gida": 89.32721812914465,
+      "poi_saglik": 62.03190356791709,
+      "poi_egitim": 83.05263877452613,
+      "yuksek_kapasite": 47.54571963243214,
+      "poi_otobus_duragi": 74.07927611221288,
+      "poi_yesil_alan": 83.16685703146298,
+      "poi_gunluk_hizmet": 90.93227136593308,
+      "poi_sosyal_kulturel": 90.73142111148809
+    },
+    "composite": 75.86417497352251,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.5936192864165815
+  },
+  "Küçük Ayasofya Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 1.4092716639386136,
+      "poi_saglik": 6.024857586456754,
+      "poi_egitim": 3.8162079283257,
+      "yuksek_kapasite": 9.711056468337157,
+      "poi_otobus_duragi": 2.9404436385228743,
+      "poi_yesil_alan": 1.6127352246060573,
+      "poi_gunluk_hizmet": 1.8773829901884356,
+      "poi_sosyal_kulturel": 0.6739977051358691
+    },
+    "scores": {
+      "poi_gida": 92.95364168030693,
+      "poi_saglik": 69.87571206771624,
+      "poi_egitim": 80.91896035837149,
+      "yuksek_kapasite": 35.25962354441895,
+      "poi_otobus_duragi": 88.2382254459085,
+      "poi_yesil_alan": 93.54905910157576,
+      "poi_gunluk_hizmet": 92.49046803924625,
+      "poi_sosyal_kulturel": 97.30400917945651
+    },
+    "composite": 78.87436776635175,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.024857586456754
+  },
+  "Binbirdirek Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 1.783935865152352,
+      "poi_saglik": 1.9883132692158425,
+      "poi_egitim": 3.4343762098560826,
+      "yuksek_kapasite": 3.18493249712764,
+      "poi_otobus_duragi": 5.936215704521434,
+      "poi_yesil_alan": 2.6684424102793267,
+      "poi_gunluk_hizmet": 1.3992093144436761,
+      "poi_sosyal_kulturel": 1.4535945053608872
+    },
+    "scores": {
+      "poi_gida": 91.08032067423824,
+      "poi_saglik": 90.05843365392079,
+      "poi_egitim": 82.82811895071958,
+      "yuksek_kapasite": 78.76711668581574,
+      "poi_otobus_duragi": 76.25513718191426,
+      "poi_yesil_alan": 89.3262303588827,
+      "poi_gunluk_hizmet": 94.4031627422253,
+      "poi_sosyal_kulturel": 94.18562197855645
+    },
+    "composite": 87.39784969764217,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.4343762098560826
+  },
+  "Alemdar Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 1.1544416070415204,
+      "poi_saglik": 0.9115000314610747,
+      "poi_egitim": 2.1117616920345457,
+      "yuksek_kapasite": 3.1726292089895107,
+      "poi_otobus_duragi": 4.385813858974714,
+      "poi_yesil_alan": 3.4333046033402277,
+      "poi_gunluk_hizmet": 0.7217141298235411,
+      "poi_sosyal_kulturel": 0.13822059388754743
+    },
+    "scores": {
+      "poi_gida": 94.2277919647924,
+      "poi_saglik": 95.44249984269463,
+      "poi_egitim": 89.44119153982727,
+      "yuksek_kapasite": 78.84913860673659,
+      "poi_otobus_duragi": 82.45674456410114,
+      "poi_yesil_alan": 86.26678158663908,
+      "poi_gunluk_hizmet": 97.11314348070583,
+      "poi_sosyal_kulturel": 99.44711762444982
+    },
+    "composite": 90.54677578561412,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.1726292089895107
+  },
+  "Hocapaşa Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 1.4840993175184702,
+      "poi_saglik": 3.709404136331989,
+      "poi_egitim": 6.458014745932619,
+      "yuksek_kapasite": 3.895734736547313,
+      "poi_otobus_duragi": 5.850959764351664,
+      "poi_yesil_alan": 7.814936142528485,
+      "poi_gunluk_hizmet": 3.223674677637339,
+      "poi_sosyal_kulturel": 0.4291028637807029
+    },
+    "scores": {
+      "poi_gida": 92.57950341240765,
+      "poi_saglik": 81.45297931834006,
+      "poi_egitim": 67.70992627033691,
+      "yuksek_kapasite": 74.02843508968458,
+      "poi_otobus_duragi": 76.59616094259334,
+      "poi_yesil_alan": 68.74025542988606,
+      "poi_gunluk_hizmet": 87.10530128945064,
+      "poi_sosyal_kulturel": 98.28358854487719
+    },
+    "composite": 80.91370112242966,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.458014745932619
+  },
+  "Cankurtaran Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 6.656698737074414,
+      "poi_saglik": 11.241909617297852,
+      "poi_egitim": 5.72677019237146,
+      "yuksek_kapasite": 7.242526284271588,
+      "poi_otobus_duragi": 5.725827784135835,
+      "poi_yesil_alan": 4.791324588077187,
+      "poi_gunluk_hizmet": 7.117137157145235,
+      "poi_sosyal_kulturel": 3.8705369888446217
+    },
+    "scores": {
+      "poi_gida": 66.71650631462794,
+      "poi_saglik": 43.79045191351074,
+      "poi_egitim": 71.3661490381427,
+      "yuksek_kapasite": 51.716491438189415,
+      "poi_otobus_duragi": 77.09668886345666,
+      "poi_yesil_alan": 80.83470164769125,
+      "poi_gunluk_hizmet": 71.53145137141905,
+      "poi_sosyal_kulturel": 84.5178520446215
+    },
+    "composite": 65.77935293168471,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 11.241909617297852
+  },
+  "Sururi Mahallesi": {
+    "ilce_adi": "Fatih",
+    "avg_times": {
+      "poi_gida": 2.836899764994503,
+      "poi_saglik": 4.262462851203157,
+      "poi_egitim": 3.227034022746829,
+      "yuksek_kapasite": 7.181842371287614,
+      "poi_otobus_duragi": 10.785204226263957,
+      "poi_yesil_alan": 8.548835345795942,
+      "poi_gunluk_hizmet": 2.4482479979671807,
+      "poi_sosyal_kulturel": 2.745109324179056
+    },
+    "scores": {
+      "poi_gida": 85.81550117502749,
+      "poi_saglik": 78.68768574398422,
+      "poi_egitim": 83.86482988626585,
+      "yuksek_kapasite": 52.121050858082576,
+      "poi_otobus_duragi": 56.85918309494418,
+      "poi_yesil_alan": 65.80465861681624,
+      "poi_gunluk_hizmet": 90.20700800813127,
+      "poi_sosyal_kulturel": 89.01956270328377
+    },
+    "composite": 75.49001369003243,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.181842371287614
+  }
+}

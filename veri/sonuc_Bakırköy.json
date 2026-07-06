@@ -1,0 +1,407 @@
+{
+  "Basınköy Mahallesi": {
+    "ilce_adi": "Bakırköy",
+    "avg_times": {
+      "poi_gida": 10.896023951063,
+      "poi_saglik": 10.690366546704505,
+      "poi_egitim": 8.679182732297106,
+      "yuksek_kapasite": 9.479856972581073,
+      "poi_otobus_duragi": 5.771771233785183,
+      "poi_yesil_alan": 6.096576122578152,
+      "poi_gunluk_hizmet": 14.332215601839339,
+      "poi_sosyal_kulturel": 8.14733603133835
+    },
+    "scores": {
+      "poi_gida": 45.519880244685,
+      "poi_saglik": 46.54816726647748,
+      "poi_egitim": 56.60408633851447,
+      "yuksek_kapasite": 36.80095351612618,
+      "poi_otobus_duragi": 76.91291506485926,
+      "poi_yesil_alan": 75.61369550968739,
+      "poi_gunluk_hizmet": 42.67113759264265,
+      "poi_sosyal_kulturel": 67.41065587464661
+    },
+    "composite": 54.11831370817569,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 10.896023951063
+  },
+  "Osmaniye Mahallesi": {
+    "ilce_adi": "Bakırköy",
+    "avg_times": {
+      "poi_gida": 5.977870756816057,
+      "poi_saglik": 6.379628876078812,
+      "poi_egitim": 9.207715236502938,
+      "yuksek_kapasite": 11.241433846154623,
+      "poi_otobus_duragi": 4.329046060557233,
+      "poi_yesil_alan": 4.44503706330833,
+      "poi_gunluk_hizmet": 7.121083198478832,
+      "poi_sosyal_kulturel": 10.07375113444852
+    },
+    "scores": {
+      "poi_gida": 70.11064621591972,
+      "poi_saglik": 68.10185561960594,
+      "poi_egitim": 53.96142381748531,
+      "yuksek_kapasite": 25.057107692302516,
+      "poi_otobus_duragi": 82.68381575777106,
+      "poi_yesil_alan": 82.21985174676668,
+      "poi_gunluk_hizmet": 71.51566720608467,
+      "poi_sosyal_kulturel": 59.70499546220592
+    },
+    "composite": 62.04179406882796,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.207715236502938
+  },
+  "Kartaltepe Mahallesi": {
+    "ilce_adi": "Bakırköy",
+    "avg_times": {
+      "poi_gida": 2.4756165227589753,
+      "poi_saglik": 2.866010314171298,
+      "poi_egitim": 4.01419231919043,
+      "yuksek_kapasite": 6.769942022223189,
+      "poi_otobus_duragi": 3.743266838462689,
+      "poi_yesil_alan": 1.9783344961906113,
+      "poi_gunluk_hizmet": 4.741548146494421,
+      "poi_sosyal_kulturel": 4.916657586056361
+    },
+    "scores": {
+      "poi_gida": 87.62191738620513,
+      "poi_saglik": 85.6699484291435,
+      "poi_egitim": 79.92903840404784,
+      "yuksek_kapasite": 54.86705318517874,
+      "poi_otobus_duragi": 85.02693264614925,
+      "poi_yesil_alan": 92.08666201523755,
+      "poi_gunluk_hizmet": 81.03380741402232,
+      "poi_sosyal_kulturel": 80.33336965577456
+    },
+    "composite": 80.57794556720968,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.01419231919043
+  },
+  "Zuhuratbaba Mahallesi": {
+    "ilce_adi": "Bakırköy",
+    "avg_times": {
+      "poi_gida": 7.880186988585943,
+      "poi_saglik": 3.4067117984235056,
+      "poi_egitim": 8.122353157772688,
+      "yuksek_kapasite": 14.336255602210496,
+      "poi_otobus_duragi": 6.923756077410208,
+      "poi_yesil_alan": 6.434777727413698,
+      "poi_gunluk_hizmet": 11.22930978334893,
+      "poi_sosyal_kulturel": 10.241869447890089
+    },
+    "scores": {
+      "poi_gida": 60.59906505707029,
+      "poi_saglik": 82.96644100788248,
+      "poi_egitim": 59.388234211136556,
+      "yuksek_kapasite": 4.424962651930031,
+      "poi_otobus_duragi": 72.30497569035916,
+      "poi_yesil_alan": 74.2608890903452,
+      "poi_gunluk_hizmet": 55.08276086660429,
+      "poi_sosyal_kulturel": 59.032522208439644
+    },
+    "composite": 58.05626076843815,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.122353157772688
+  },
+  "Yenimahalle Mahallesi": {
+    "ilce_adi": "Bakırköy",
+    "avg_times": {
+      "poi_gida": 1.0030125047472613,
+      "poi_saglik": 1.3697194601363207,
+      "poi_egitim": 4.385304879537311,
+      "yuksek_kapasite": 2.94035952923997,
+      "poi_otobus_duragi": 3.683251513401571,
+      "poi_yesil_alan": 2.5920439889962577,
+      "poi_gunluk_hizmet": 8.93596379233917,
+      "poi_sosyal_kulturel": 1.1999449314960986
+    },
+    "scores": {
+      "poi_gida": 94.9849374762637,
+      "poi_saglik": 93.1514026993184,
+      "poi_egitim": 78.07347560231345,
+      "yuksek_kapasite": 80.3976031384002,
+      "poi_otobus_duragi": 85.26699394639373,
+      "poi_yesil_alan": 89.63182404401498,
+      "poi_gunluk_hizmet": 64.25614483064332,
+      "poi_sosyal_kulturel": 95.2002202740156
+    },
+    "composite": 87.47872396758517,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.385304879537311
+  },
+  "Cevizlik Mahallesi": {
+    "ilce_adi": "Bakırköy",
+    "avg_times": {
+      "poi_gida": 1.301442432313117,
+      "poi_saglik": 3.080458199232684,
+      "poi_egitim": 3.370089245170111,
+      "yuksek_kapasite": 7.302189993614319,
+      "poi_otobus_duragi": 5.87214614531753,
+      "poi_yesil_alan": 5.731219113130124,
+      "poi_gunluk_hizmet": 1.7940670009060946,
+      "poi_sosyal_kulturel": 3.523222735503487
+    },
+    "scores": {
+      "poi_gida": 93.49278783843441,
+      "poi_saglik": 84.59770900383658,
+      "poi_egitim": 83.14955377414944,
+      "yuksek_kapasite": 51.318733375904536,
+      "poi_otobus_duragi": 76.51141541872988,
+      "poi_yesil_alan": 77.0751235474795,
+      "poi_gunluk_hizmet": 92.82373199637563,
+      "poi_sosyal_kulturel": 85.90710905798605
+    },
+    "composite": 80.12403210170712,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.87214614531753
+  },
+  "Sakızağacı Mahallesi": {
+    "ilce_adi": "Bakırköy",
+    "avg_times": {
+      "poi_gida": 0.507870136201006,
+      "poi_saglik": 2.6063782416482453,
+      "poi_egitim": 4.312135047381581,
+      "yuksek_kapasite": 6.49197369577619,
+      "poi_otobus_duragi": 3.837873854563831,
+      "poi_yesil_alan": 1.093143332271484,
+      "poi_gunluk_hizmet": 9.124390403859124,
+      "poi_sosyal_kulturel": 4.605304424275052
+    },
+    "scores": {
+      "poi_gida": 97.46064931899497,
+      "poi_saglik": 86.96810879175878,
+      "poi_egitim": 78.4393247630921,
+      "yuksek_kapasite": 56.72017536149207,
+      "poi_otobus_duragi": 84.64850458174467,
+      "poi_yesil_alan": 95.62742667091406,
+      "poi_gunluk_hizmet": 63.50243838456351,
+      "poi_sosyal_kulturel": 81.57878230289978
+    },
+    "composite": 82.37736652106112,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.312135047381581
+  },
+  "Zeytinlik Mahallesi": {
+    "ilce_adi": "Bakırköy",
+    "avg_times": {
+      "poi_gida": 1.2291361451238407,
+      "poi_saglik": 0.10104662263230506,
+      "poi_egitim": 3.4557810544016516,
+      "yuksek_kapasite": 7.720393858112456,
+      "poi_otobus_duragi": 3.545999028912371,
+      "poi_yesil_alan": 2.00199989743453,
+      "poi_gunluk_hizmet": 3.5043305514797214,
+      "poi_sosyal_kulturel": 1.454920339167702
+    },
+    "scores": {
+      "poi_gida": 93.8543192743808,
+      "poi_saglik": 99.49476688683848,
+      "poi_egitim": 82.72109472799174,
+      "yuksek_kapasite": 48.530707612583626,
+      "poi_otobus_duragi": 85.81600388435051,
+      "poi_yesil_alan": 91.99200041026188,
+      "poi_gunluk_hizmet": 85.98267779408111,
+      "poi_sosyal_kulturel": 94.1803186433292
+    },
+    "composite": 85.54487637884458,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.545999028912371
+  },
+  "Ataköy 1. Kısım Mahallesi": {
+    "ilce_adi": "Bakırköy",
+    "avg_times": {
+      "poi_gida": 9.92658468081262,
+      "poi_saglik": 12.07239337537452,
+      "poi_egitim": 14.384857381725286,
+      "yuksek_kapasite": 6.385664295070376,
+      "poi_otobus_duragi": 8.494753778742039,
+      "poi_yesil_alan": 8.110231071254251,
+      "poi_gunluk_hizmet": 16.28727283648233,
+      "poi_sosyal_kulturel": 9.291874836258696
+    },
+    "scores": {
+      "poi_gida": 50.3670765959369,
+      "poi_saglik": 39.63803312312739,
+      "poi_egitim": 28.075713091373565,
+      "yuksek_kapasite": 57.428904699530825,
+      "poi_otobus_duragi": 66.02098488503184,
+      "poi_yesil_alan": 67.559075714983,
+      "poi_gunluk_hizmet": 34.85090865407068,
+      "poi_sosyal_kulturel": 62.832500654965216
+    },
+    "composite": 50.49148260358882,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 14.384857381725286
+  },
+  "Ataköy 3-4-11. Kısım Mahallesi": {
+    "ilce_adi": "Bakırköy",
+    "avg_times": {
+      "poi_gida": 5.330982900206659,
+      "poi_saglik": 3.5372305001027406,
+      "poi_egitim": 6.264938590704799,
+      "yuksek_kapasite": 8.41623325460281,
+      "poi_otobus_duragi": 4.049388290768389,
+      "poi_yesil_alan": 2.2067633402406246,
+      "poi_gunluk_hizmet": 9.000464015291541,
+      "poi_sosyal_kulturel": 8.68158198898249
+    },
+    "scores": {
+      "poi_gida": 73.3450854989667,
+      "poi_saglik": 82.31384749948629,
+      "poi_egitim": 68.67530704647601,
+      "yuksek_kapasite": 43.891778302647936,
+      "poi_otobus_duragi": 83.80244683692644,
+      "poi_yesil_alan": 91.1729466390375,
+      "poi_gunluk_hizmet": 63.99814393883383,
+      "poi_sosyal_kulturel": 65.27367204407004
+    },
+    "composite": 71.44354231668116,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.264938590704799
+  },
+  "Ataköy 2-5-6. Kısım Mahallesi": {
+    "ilce_adi": "Bakırköy",
+    "avg_times": {
+      "poi_gida": 7.465621467275662,
+      "poi_saglik": 8.060691449049223,
+      "poi_egitim": 10.66017584607376,
+      "yuksek_kapasite": 9.677163137529794,
+      "poi_otobus_duragi": 3.785842824405735,
+      "poi_yesil_alan": 4.391127570929775,
+      "poi_gunluk_hizmet": 9.448695702069532,
+      "poi_sosyal_kulturel": 8.742883826354548
+    },
+    "scores": {
+      "poi_gida": 62.67189266362168,
+      "poi_saglik": 59.69654275475389,
+      "poi_egitim": 46.69912076963121,
+      "yuksek_kapasite": 35.48557908313471,
+      "poi_otobus_duragi": 84.85662870237705,
+      "poi_yesil_alan": 82.4354897162809,
+      "poi_gunluk_hizmet": 62.20521719172187,
+      "poi_sosyal_kulturel": 65.02846469458181
+    },
+    "composite": 60.14172894602491,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 10.66017584607376
+  },
+  "Ataköy 7-8-9-10. Kısım Mahallesi": {
+    "ilce_adi": "Bakırköy",
+    "avg_times": {
+      "poi_gida": 5.4852689117079265,
+      "poi_saglik": 5.4753194106825696,
+      "poi_egitim": 6.381965976883651,
+      "yuksek_kapasite": 8.320932519998717,
+      "poi_otobus_duragi": 4.187245770304693,
+      "poi_yesil_alan": 6.306501540192094,
+      "poi_gunluk_hizmet": 9.195803155379707,
+      "poi_sosyal_kulturel": 5.872557491009702
+    },
+    "scores": {
+      "poi_gida": 72.57365544146037,
+      "poi_saglik": 72.62340294658716,
+      "poi_egitim": 68.09017011558174,
+      "yuksek_kapasite": 44.52711653334188,
+      "poi_otobus_duragi": 83.25101691878123,
+      "poi_yesil_alan": 74.77399383923162,
+      "poi_gunluk_hizmet": 63.21678737848118,
+      "poi_sosyal_kulturel": 76.50977003596118
+    },
+    "composite": 68.72395209234185,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.381965976883651
+  },
+  "Yeşilköy Mahallesi": {
+    "ilce_adi": "Bakırköy",
+    "avg_times": {
+      "poi_gida": 24.172440329526232,
+      "poi_saglik": 26.678983404572506,
+      "poi_egitim": 37.95779995330864,
+      "yuksek_kapasite": 26.16178210334248,
+      "poi_otobus_duragi": 18.233666967019317,
+      "poi_yesil_alan": 36.16044335826497,
+      "poi_gunluk_hizmet": 24.605548690527808,
+      "poi_sosyal_kulturel": 15.446895469582984
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 27.065332131922727,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 1.577805237888763,
+      "poi_sosyal_kulturel": 38.212418121668065
+    },
+    "composite": 6.288300364409969,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 37.95779995330864
+  },
+  "Yeşilyurt Mahallesi": {
+    "ilce_adi": "Bakırköy",
+    "avg_times": {
+      "poi_gida": 11.976728992890296,
+      "poi_saglik": 11.842073534285149,
+      "poi_egitim": 9.009047363948715,
+      "yuksek_kapasite": 11.329348440640613,
+      "poi_otobus_duragi": 6.4870577788647,
+      "poi_yesil_alan": 11.211437085122354,
+      "poi_gunluk_hizmet": 10.968501151410678,
+      "poi_sosyal_kulturel": 10.880154971909372
+    },
+    "scores": {
+      "poi_gida": 40.11635503554852,
+      "poi_saglik": 40.78963232857426,
+      "poi_egitim": 54.95476318025643,
+      "yuksek_kapasite": 24.47101039572924,
+      "poi_otobus_duragi": 74.0517688845412,
+      "poi_yesil_alan": 55.15425165951058,
+      "poi_gunluk_hizmet": 56.1259953943573,
+      "poi_sosyal_kulturel": 56.479380112362506
+    },
+    "composite": 46.57483273034504,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 11.976728992890296
+  },
+  "Şenlikköy Mahallesi": {
+    "ilce_adi": "Bakırköy",
+    "avg_times": {
+      "poi_gida": 11.57421241432292,
+      "poi_saglik": 6.529022344550568,
+      "poi_egitim": 5.790004226219561,
+      "yuksek_kapasite": 8.819717899051945,
+      "poi_otobus_duragi": 3.550905648425488,
+      "poi_yesil_alan": 7.298881563588822,
+      "poi_gunluk_hizmet": 11.988482415201757,
+      "poi_sosyal_kulturel": 10.259745104364422
+    },
+    "scores": {
+      "poi_gida": 42.128937928385405,
+      "poi_saglik": 67.35488827724716,
+      "poi_egitim": 71.0499788689022,
+      "yuksek_kapasite": 41.20188067298704,
+      "poi_otobus_duragi": 85.79637740629803,
+      "poi_yesil_alan": 70.80447374564471,
+      "poi_gunluk_hizmet": 52.04607033919297,
+      "poi_sosyal_kulturel": 58.96101958254232
+    },
+    "composite": 59.15385816909563,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 11.57421241432292
+  }
+}

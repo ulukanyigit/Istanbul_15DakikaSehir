@@ -1,0 +1,17 @@
+{
+  "Kıyı (≤1.5km)": {
+    "ortalama": 64.2,
+    "medyan": 69.8,
+    "sayi": 294
+  },
+  "İç Kesim (>5km)": {
+    "ortalama": 30.7,
+    "medyan": 25.5,
+    "sayi": 359
+  },
+  "Kıyıya Yakın (1.5-5km)": {
+    "ortalama": 50.8,
+    "medyan": 63.9,
+    "sayi": 309
+  }
+}

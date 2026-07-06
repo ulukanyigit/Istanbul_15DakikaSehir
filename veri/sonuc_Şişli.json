@@ -1,0 +1,677 @@
+{
+  "Harbiye Mahallesi": {
+    "ilce_adi": "Şişli",
+    "avg_times": {
+      "poi_gida": 6.302697333293776,
+      "poi_saglik": 4.732878217628708,
+      "poi_egitim": 5.6682273271752095,
+      "yuksek_kapasite": 17.19741570720602,
+      "poi_otobus_duragi": 5.148035440236884,
+      "poi_yesil_alan": 4.010071490039296,
+      "poi_gunluk_hizmet": 6.046107960146326,
+      "poi_sosyal_kulturel": 3.3854908956231506
+    },
+    "scores": {
+      "poi_gida": 68.48651333353112,
+      "poi_saglik": 76.33560891185645,
+      "poi_egitim": 71.65886336412395,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 79.40785823905246,
+      "poi_yesil_alan": 83.95971403984281,
+      "poi_gunluk_hizmet": 75.8155681594147,
+      "poi_sosyal_kulturel": 86.4580364175074
+    },
+    "composite": 65.22861133910021,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.302697333293776
+  },
+  "İnönü Mahallesi": {
+    "ilce_adi": "Şişli",
+    "avg_times": {
+      "poi_gida": 2.30605802660293,
+      "poi_saglik": 2.285223962887198,
+      "poi_egitim": 1.957158069307328,
+      "yuksek_kapasite": 11.888790209983387,
+      "poi_otobus_duragi": 3.1972289713136974,
+      "poi_yesil_alan": 5.032260480538294,
+      "poi_gunluk_hizmet": 1.959691525778779,
+      "poi_sosyal_kulturel": 2.431607144595573
+    },
+    "scores": {
+      "poi_gida": 88.46970986698534,
+      "poi_saglik": 88.57388018556401,
+      "poi_egitim": 90.21420965346336,
+      "yuksek_kapasite": 20.74139860011075,
+      "poi_otobus_duragi": 87.2110841147452,
+      "poi_yesil_alan": 79.87095807784684,
+      "poi_gunluk_hizmet": 92.16123389688488,
+      "poi_sosyal_kulturel": 90.2735714216177
+    },
+    "composite": 77.7636831168689,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.1972289713136974
+  },
+  "Ergenekon Mahallesi": {
+    "ilce_adi": "Şişli",
+    "avg_times": {
+      "poi_gida": 1.5218825582487248,
+      "poi_saglik": 0.9987942691009918,
+      "poi_egitim": 3.616834950443072,
+      "yuksek_kapasite": 10.821666078175939,
+      "poi_otobus_duragi": 2.060854953267916,
+      "poi_yesil_alan": 9.448671736117456,
+      "poi_gunluk_hizmet": 4.079935592993816,
+      "poi_sosyal_kulturel": 2.4804390562906553
+    },
+    "scores": {
+      "poi_gida": 92.39058720875639,
+      "poi_saglik": 95.00602865449504,
+      "poi_egitim": 81.91582524778465,
+      "yuksek_kapasite": 27.855559478827075,
+      "poi_otobus_duragi": 91.75658018692833,
+      "poi_yesil_alan": 62.205313055530176,
+      "poi_gunluk_hizmet": 83.68025762802473,
+      "poi_sosyal_kulturel": 90.07824377483738
+    },
+    "composite": 77.14426970223766,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.616834950443072
+  },
+  "Eskişehir Mahallesi": {
+    "ilce_adi": "Şişli",
+    "avg_times": {
+      "poi_gida": 2.2208941080884723,
+      "poi_saglik": 2.2889430466657252,
+      "poi_egitim": 5.734883338788646,
+      "yuksek_kapasite": 15.166714770441715,
+      "poi_otobus_duragi": 2.732667420117196,
+      "poi_yesil_alan": 1.7252973430563474,
+      "poi_gunluk_hizmet": 3.6896006579021665,
+      "poi_sosyal_kulturel": 4.896922613940157
+    },
+    "scores": {
+      "poi_gida": 88.89552945955764,
+      "poi_saglik": 88.55528476667138,
+      "poi_egitim": 71.32558330605677,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 89.06933031953122,
+      "poi_yesil_alan": 93.09881062777461,
+      "poi_gunluk_hizmet": 85.24159736839133,
+      "poi_sosyal_kulturel": 80.41230954423936
+    },
+    "composite": 72.57203460501947,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.734883338788646
+  },
+  "Bozkurt Mahallesi": {
+    "ilce_adi": "Şişli",
+    "avg_times": {
+      "poi_gida": 2.2331996943412293,
+      "poi_saglik": 3.696296868792668,
+      "poi_egitim": 7.137932723073044,
+      "yuksek_kapasite": 8.837582656245866,
+      "poi_otobus_duragi": 3.304237720725945,
+      "poi_yesil_alan": 5.377325638994253,
+      "poi_gunluk_hizmet": 4.560963751504586,
+      "poi_sosyal_kulturel": 1.925595961617923
+    },
+    "scores": {
+      "poi_gida": 88.83400152829385,
+      "poi_saglik": 81.51851565603666,
+      "poi_egitim": 64.31033638463478,
+      "yuksek_kapasite": 41.08278229169423,
+      "poi_otobus_duragi": 86.78304911709623,
+      "poi_yesil_alan": 78.490697444023,
+      "poi_gunluk_hizmet": 81.75614499398166,
+      "poi_sosyal_kulturel": 92.29761615352831
+    },
+    "composite": 75.76050896980739,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.137932723073044
+  },
+  "Feriköy Mahallesi": {
+    "ilce_adi": "Şişli",
+    "avg_times": {
+      "poi_gida": 1.1629373967293521,
+      "poi_saglik": 2.0338590194072843,
+      "poi_egitim": 4.160624835175955,
+      "yuksek_kapasite": 14.140145785033454,
+      "poi_otobus_duragi": 2.9819951323474885,
+      "poi_yesil_alan": 2.4000177510971636,
+      "poi_gunluk_hizmet": 6.016960789148321,
+      "poi_sosyal_kulturel": 2.2729372466719457
+    },
+    "scores": {
+      "poi_gida": 94.18531301635325,
+      "poi_saglik": 89.83070490296357,
+      "poi_egitim": 79.19687582412023,
+      "yuksek_kapasite": 5.732361433110311,
+      "poi_otobus_duragi": 88.07201947061006,
+      "poi_yesil_alan": 90.39992899561135,
+      "poi_gunluk_hizmet": 75.93215684340672,
+      "poi_sosyal_kulturel": 90.90825101331221
+    },
+    "composite": 76.02024119901309,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.160624835175955
+  },
+  "Mahmut Şevket Paşa Mahallesi": {
+    "ilce_adi": "Şişli",
+    "avg_times": {
+      "poi_gida": 2.2184410769475496,
+      "poi_saglik": 7.187963980531044,
+      "poi_egitim": 7.782873087635818,
+      "yuksek_kapasite": 12.35985322272678,
+      "poi_otobus_duragi": 4.497616774849458,
+      "poi_yesil_alan": 4.54203069343892,
+      "poi_gunluk_hizmet": 4.531862497553098,
+      "poi_sosyal_kulturel": 8.624971569605965
+    },
+    "scores": {
+      "poi_gida": 88.90779461526225,
+      "poi_saglik": 64.06018009734478,
+      "poi_egitim": 61.08563456182091,
+      "yuksek_kapasite": 17.600978515154797,
+      "poi_otobus_duragi": 82.00953290060217,
+      "poi_yesil_alan": 81.83187722624432,
+      "poi_gunluk_hizmet": 81.87255000978762,
+      "poi_sosyal_kulturel": 65.50011372157614
+    },
+    "composite": 65.62787187910561,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.782873087635818
+  },
+  "Halil Rıfat Paşa Mahallesi": {
+    "ilce_adi": "Şişli",
+    "avg_times": {
+      "poi_gida": 2.044978108031375,
+      "poi_saglik": 6.296721348854654,
+      "poi_egitim": 9.793641535608796,
+      "yuksek_kapasite": 16.774596985515267,
+      "poi_otobus_duragi": 1.3452376929564986,
+      "poi_yesil_alan": 2.858399996983849,
+      "poi_gunluk_hizmet": 4.797638258757611,
+      "poi_sosyal_kulturel": 4.595669389389676
+    },
+    "scores": {
+      "poi_gida": 89.77510945984312,
+      "poi_saglik": 68.51639325572673,
+      "poi_egitim": 51.031792321956026,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 94.619049228174,
+      "poi_yesil_alan": 88.5664000120646,
+      "poi_gunluk_hizmet": 80.80944696496955,
+      "poi_sosyal_kulturel": 81.61732244244129
+    },
+    "composite": 66.15192948725712,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.793641535608796
+  },
+  "Kaptanpaşa Mahallesi": {
+    "ilce_adi": "Şişli",
+    "avg_times": {
+      "poi_gida": 7.303788181011854,
+      "poi_saglik": 1.0424842125975018,
+      "poi_egitim": 7.121708734034634,
+      "yuksek_kapasite": 6.764220537016767,
+      "poi_otobus_duragi": 3.8867474527940042,
+      "poi_yesil_alan": 8.274164305696353,
+      "poi_gunluk_hizmet": 9.493957048772012,
+      "poi_sosyal_kulturel": 13.374738007459058
+    },
+    "scores": {
+      "poi_gida": 63.481059094940726,
+      "poi_saglik": 94.7875789370125,
+      "poi_egitim": 64.39145632982684,
+      "yuksek_kapasite": 54.90519641988823,
+      "poi_otobus_duragi": 84.45301018882398,
+      "poi_yesil_alan": 66.90334277721459,
+      "poi_gunluk_hizmet": 62.02417180491195,
+      "poi_sosyal_kulturel": 46.50104797016377
+    },
+    "composite": 67.54097315064489,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.303788181011854
+  },
+  "Halide Edip Adıvar Mahallesi": {
+    "ilce_adi": "Şişli",
+    "avg_times": {
+      "poi_gida": 1.1076410170147513,
+      "poi_saglik": 6.938839959586754,
+      "poi_egitim": 4.139948486376018,
+      "yuksek_kapasite": 9.230368384950363,
+      "poi_otobus_duragi": 3.492904418494578,
+      "poi_yesil_alan": 3.7784943765102144,
+      "poi_gunluk_hizmet": 6.286783100616406,
+      "poi_sosyal_kulturel": 12.447112386070033
+    },
+    "scores": {
+      "poi_gida": 94.46179491492624,
+      "poi_saglik": 65.30580020206624,
+      "poi_egitim": 79.30025756811992,
+      "yuksek_kapasite": 38.464210766997574,
+      "poi_otobus_duragi": 86.02838232602168,
+      "poi_yesil_alan": 84.88602249395915,
+      "poi_gunluk_hizmet": 74.85286759753438,
+      "poi_sosyal_kulturel": 50.211550455719866
+    },
+    "composite": 70.80174751830296,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.938839959586754
+  },
+  "Paşa Mahallesi": {
+    "ilce_adi": "Şişli",
+    "avg_times": {
+      "poi_gida": 4.409564387488384,
+      "poi_saglik": 6.826915206037592,
+      "poi_egitim": 4.5602663933826335,
+      "yuksek_kapasite": 23.131544813681877,
+      "poi_otobus_duragi": 5.397259650391954,
+      "poi_yesil_alan": 5.088616766176473,
+      "poi_gunluk_hizmet": 12.77429571093311,
+      "poi_sosyal_kulturel": 9.763757327591849
+    },
+    "scores": {
+      "poi_gida": 77.95217806255808,
+      "poi_saglik": 65.86542396981204,
+      "poi_egitim": 77.19866803308683,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 78.41096139843219,
+      "poi_yesil_alan": 79.6455329352941,
+      "poi_gunluk_hizmet": 48.90281715626757,
+      "poi_sosyal_kulturel": 60.944970689632605
+    },
+    "composite": 60.74010951619137,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.826915206037592
+  },
+  "Duatepe Mahallesi": {
+    "ilce_adi": "Şişli",
+    "avg_times": {
+      "poi_gida": 2.417615888435903,
+      "poi_saglik": 1.3454811755202194,
+      "poi_egitim": 2.239642273372595,
+      "yuksek_kapasite": 10.538244376462067,
+      "poi_otobus_duragi": 1.5630577292463657,
+      "poi_yesil_alan": 3.8015884266864495,
+      "poi_gunluk_hizmet": 2.778532217516153,
+      "poi_sosyal_kulturel": 3.377262417077598
+    },
+    "scores": {
+      "poi_gida": 87.9119205578205,
+      "poi_saglik": 93.2725941223989,
+      "poi_egitim": 88.80178863313702,
+      "yuksek_kapasite": 29.74503749025288,
+      "poi_otobus_duragi": 93.74776908301455,
+      "poi_yesil_alan": 84.7936462932542,
+      "poi_gunluk_hizmet": 88.8858711299354,
+      "poi_sosyal_kulturel": 86.4909503316896
+    },
+    "composite": 80.09044854768868,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 2.417615888435903
+  },
+  "Yayla Mahallesi": {
+    "ilce_adi": "Şişli",
+    "avg_times": {
+      "poi_gida": 1.9264429169337625,
+      "poi_saglik": 3.9884563206425656,
+      "poi_egitim": 5.853452670241407,
+      "yuksek_kapasite": 19.21093459427181,
+      "poi_otobus_duragi": 2.5895287976988293,
+      "poi_yesil_alan": 4.776836325691014,
+      "poi_gunluk_hizmet": 6.137200438747621,
+      "poi_sosyal_kulturel": 6.77505856674427
+    },
+    "scores": {
+      "poi_gida": 90.3677854153312,
+      "poi_saglik": 80.05771839678717,
+      "poi_egitim": 70.73273664879297,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 89.64188480920468,
+      "poi_yesil_alan": 80.89265469723594,
+      "poi_gunluk_hizmet": 75.45119824500952,
+      "poi_sosyal_kulturel": 72.89976573302293
+    },
+    "composite": 68.28693644993056,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.853452670241407
+  },
+  "İzzetpaşa Mahallesi": {
+    "ilce_adi": "Şişli",
+    "avg_times": {
+      "poi_gida": 1.231041449480241,
+      "poi_saglik": 2.694702177324389,
+      "poi_egitim": 2.778203922209577,
+      "yuksek_kapasite": 7.206974991305573,
+      "poi_otobus_duragi": 2.0944077535031176,
+      "poi_yesil_alan": 2.537718655481452,
+      "poi_gunluk_hizmet": 5.463377045089162,
+      "poi_sosyal_kulturel": 4.469664387077114
+    },
+    "scores": {
+      "poi_gida": 93.84479275259879,
+      "poi_saglik": 86.52648911337806,
+      "poi_egitim": 86.10898038895212,
+      "yuksek_kapasite": 51.95350005796284,
+      "poi_otobus_duragi": 91.62236898598752,
+      "poi_yesil_alan": 89.84912537807419,
+      "poi_gunluk_hizmet": 78.14649181964334,
+      "poi_sosyal_kulturel": 82.12134245169153
+    },
+    "composite": 82.39363731862808,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 2.778203922209577
+  },
+  "Merkez Mahallesi": {
+    "ilce_adi": "Şişli",
+    "avg_times": {
+      "poi_gida": 3.6823987906056725,
+      "poi_saglik": 1.9415386089473181,
+      "poi_egitim": 7.468799852837395,
+      "yuksek_kapasite": 6.076644405698467,
+      "poi_otobus_duragi": 1.3786054356870647,
+      "poi_yesil_alan": 3.2572730683318376,
+      "poi_gunluk_hizmet": 3.536991987980971,
+      "poi_sosyal_kulturel": 3.167881364355097
+    },
+    "scores": {
+      "poi_gida": 81.58800604697164,
+      "poi_saglik": 90.29230695526341,
+      "poi_egitim": 62.65600073581302,
+      "yuksek_kapasite": 59.489037295343564,
+      "poi_otobus_duragi": 94.48557825725175,
+      "poi_yesil_alan": 86.97090772667265,
+      "poi_gunluk_hizmet": 85.85203204807613,
+      "poi_sosyal_kulturel": 87.32847454257961
+    },
+    "composite": 79.75446327777544,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.468799852837395
+  },
+  "Cumhuriyet Mahallesi": {
+    "ilce_adi": "Şişli",
+    "avg_times": {
+      "poi_gida": 1.2911910567245883,
+      "poi_saglik": 1.2099563870147498,
+      "poi_egitim": 2.5278160306403774,
+      "yuksek_kapasite": 8.639445970735737,
+      "poi_otobus_duragi": 3.6269533550433763,
+      "poi_yesil_alan": 4.3087368226144145,
+      "poi_gunluk_hizmet": 1.4512563270204408,
+      "poi_sosyal_kulturel": 0.5715801932004324
+    },
+    "scores": {
+      "poi_gida": 93.54404471637706,
+      "poi_saglik": 93.95021806492625,
+      "poi_egitim": 87.36091984679811,
+      "yuksek_kapasite": 42.40369352842842,
+      "poi_otobus_duragi": 85.4921865798265,
+      "poi_yesil_alan": 82.76505270954235,
+      "poi_gunluk_hizmet": 94.19497469191823,
+      "poi_sosyal_kulturel": 97.71367922719827
+    },
+    "composite": 83.79081919887241,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.6269533550433763
+  },
+  "19 Mayıs Mahallesi": {
+    "ilce_adi": "Şişli",
+    "avg_times": {
+      "poi_gida": 3.4073076768572723,
+      "poi_saglik": 2.139102933896309,
+      "poi_egitim": 4.775808719046932,
+      "yuksek_kapasite": 9.238382046913852,
+      "poi_otobus_duragi": 2.8120991632039125,
+      "poi_yesil_alan": 2.3820794227742503,
+      "poi_gunluk_hizmet": 4.790488582020188,
+      "poi_sosyal_kulturel": 4.314464035036398
+    },
+    "scores": {
+      "poi_gida": 82.96346161571364,
+      "poi_saglik": 89.30448533051846,
+      "poi_egitim": 76.12095640476534,
+      "yuksek_kapasite": 38.41078635390765,
+      "poi_otobus_duragi": 88.75160334718434,
+      "poi_yesil_alan": 90.471682308903,
+      "poi_gunluk_hizmet": 80.83804567191925,
+      "poi_sosyal_kulturel": 82.74214385985441
+    },
+    "composite": 77.72294718379436,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.775808719046932
+  },
+  "Halaskargazi Mahallesi": {
+    "ilce_adi": "Şişli",
+    "avg_times": {
+      "poi_gida": 1.6090123399378582,
+      "poi_saglik": 1.6348283364745984,
+      "poi_egitim": 0.2011818351408998,
+      "yuksek_kapasite": 6.210320068832291,
+      "poi_otobus_duragi": 2.164028797331064,
+      "poi_yesil_alan": 3.6649667228413048,
+      "poi_gunluk_hizmet": 2.2148020521230465,
+      "poi_sosyal_kulturel": 0.6642293097917424
+    },
+    "scores": {
+      "poi_gida": 91.9549383003107,
+      "poi_saglik": 91.82585831762701,
+      "poi_egitim": 98.9940908242955,
+      "yuksek_kapasite": 58.59786620778473,
+      "poi_otobus_duragi": 91.34388481067575,
+      "poi_yesil_alan": 85.34013310863477,
+      "poi_gunluk_hizmet": 91.14079179150781,
+      "poi_sosyal_kulturel": 97.34308276083303
+    },
+    "composite": 87.55251504319332,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 2.164028797331064
+  },
+  "Meşrutiyet Mahallesi": {
+    "ilce_adi": "Şişli",
+    "avg_times": {
+      "poi_gida": 3.177732320315607,
+      "poi_saglik": 2.0008656956879216,
+      "poi_egitim": 2.5881442255911282,
+      "yuksek_kapasite": 9.157879119009314,
+      "poi_otobus_duragi": 4.880887061785867,
+      "poi_yesil_alan": 6.043065544320419,
+      "poi_gunluk_hizmet": 3.9226301241795243,
+      "poi_sosyal_kulturel": 3.722992502216774
+    },
+    "scores": {
+      "poi_gida": 84.11133839842196,
+      "poi_saglik": 89.9956715215604,
+      "poi_egitim": 87.05927887204436,
+      "yuksek_kapasite": 38.94747253993791,
+      "poi_otobus_duragi": 80.47645175285653,
+      "poi_yesil_alan": 75.82773782271832,
+      "poi_gunluk_hizmet": 84.3094795032819,
+      "poi_sosyal_kulturel": 85.10802999113291
+    },
+    "composite": 77.6137195161781,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.880887061785867
+  },
+  "Teşvikiye Mahallesi": {
+    "ilce_adi": "Şişli",
+    "avg_times": {
+      "poi_gida": 1.5407381014646213,
+      "poi_saglik": 0.6744028233382298,
+      "poi_egitim": 1.1825889549750102,
+      "yuksek_kapasite": 11.64772452545936,
+      "poi_otobus_duragi": 4.407153363433951,
+      "poi_yesil_alan": 3.7062921856881195,
+      "poi_gunluk_hizmet": 1.7202882708229654,
+      "poi_sosyal_kulturel": 0.8359249395969764
+    },
+    "scores": {
+      "poi_gida": 92.2963094926769,
+      "poi_saglik": 96.62798588330885,
+      "poi_egitim": 94.08705522512494,
+      "yuksek_kapasite": 22.34850316360427,
+      "poi_otobus_duragi": 82.37138654626419,
+      "poi_yesil_alan": 85.17483125724752,
+      "poi_gunluk_hizmet": 93.11884691670814,
+      "poi_sosyal_kulturel": 96.65630024161209
+    },
+    "composite": 81.8596754525312,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.407153363433951
+  },
+  "Fulya Mahallesi": {
+    "ilce_adi": "Şişli",
+    "avg_times": {
+      "poi_gida": 1.4729261747634292,
+      "poi_saglik": 2.1743480803349584,
+      "poi_egitim": 3.5087760291918215,
+      "yuksek_kapasite": 6.826636803724297,
+      "poi_otobus_duragi": 2.5839396689431213,
+      "poi_yesil_alan": 4.917295722138837,
+      "poi_gunluk_hizmet": 4.644125518859429,
+      "poi_sosyal_kulturel": 3.728850022436925
+    },
+    "scores": {
+      "poi_gida": 92.63536912618285,
+      "poi_saglik": 89.12825959832522,
+      "poi_egitim": 82.45611985404089,
+      "yuksek_kapasite": 54.48908797517136,
+      "poi_otobus_duragi": 89.66424132422752,
+      "poi_yesil_alan": 80.33081711144465,
+      "poi_gunluk_hizmet": 81.42349792456228,
+      "poi_sosyal_kulturel": 85.08459991025231
+    },
+    "composite": 81.71429953711231,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.5087760291918215
+  },
+  "Esentepe Mahallesi": {
+    "ilce_adi": "Şişli",
+    "avg_times": {
+      "poi_gida": 4.4023549390498085,
+      "poi_saglik": 4.394221982426383,
+      "poi_egitim": 7.475956258271902,
+      "yuksek_kapasite": 5.7244365704342846,
+      "poi_otobus_duragi": 4.475258785923746,
+      "poi_yesil_alan": 5.217015421636375,
+      "poi_gunluk_hizmet": 4.022909166724099,
+      "poi_sosyal_kulturel": 4.716548128232285
+    },
+    "scores": {
+      "poi_gida": 77.98822530475096,
+      "poi_saglik": 78.02889008786809,
+      "poi_egitim": 62.62021870864049,
+      "yuksek_kapasite": 61.83708953043811,
+      "poi_otobus_duragi": 82.09896485630502,
+      "poi_yesil_alan": 79.1319383134545,
+      "poi_gunluk_hizmet": 83.90836333310361,
+      "poi_sosyal_kulturel": 81.13380748707087
+    },
+    "composite": 74.64383756959148,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.475956258271902
+  },
+  "Mecidiyeköy Mahallesi": {
+    "ilce_adi": "Şişli",
+    "avg_times": {
+      "poi_gida": 2.181171201834999,
+      "poi_saglik": 0.97763640536528,
+      "poi_egitim": 3.309210729348275,
+      "yuksek_kapasite": 9.260087891064178,
+      "poi_otobus_duragi": 2.2354929695500694,
+      "poi_yesil_alan": 3.180509729957581,
+      "poi_gunluk_hizmet": 4.553169366732323,
+      "poi_sosyal_kulturel": 3.050905315871782
+    },
+    "scores": {
+      "poi_gida": 89.094143990825,
+      "poi_saglik": 95.1118179731736,
+      "poi_egitim": 83.45394635325863,
+      "yuksek_kapasite": 38.26608072623882,
+      "poi_otobus_duragi": 91.05802812179972,
+      "poi_yesil_alan": 87.27796108016967,
+      "poi_gunluk_hizmet": 81.78732253307071,
+      "poi_sosyal_kulturel": 87.79637873651286
+    },
+    "composite": 81.18054649114431,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.309210729348275
+  },
+  "Gülbahar Mahallesi": {
+    "ilce_adi": "Şişli",
+    "avg_times": {
+      "poi_gida": 1.6202429223117556,
+      "poi_saglik": 1.8612951101647008,
+      "poi_egitim": 3.4500013821088498,
+      "yuksek_kapasite": 15.070526736726196,
+      "poi_otobus_duragi": 3.396352687655161,
+      "poi_yesil_alan": 1.4950075823193212,
+      "poi_gunluk_hizmet": 4.556267798883079,
+      "poi_sosyal_kulturel": 3.4803286005370673
+    },
+    "scores": {
+      "poi_gida": 91.89878538844121,
+      "poi_saglik": 90.6935244491765,
+      "poi_egitim": 82.74999308945576,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 86.41458924937936,
+      "poi_yesil_alan": 94.01996967072272,
+      "poi_gunluk_hizmet": 81.77492880446768,
+      "poi_sosyal_kulturel": 86.07868559785173
+    },
+    "composite": 75.44977499652273,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.4500013821088498
+  },
+  "Kuştepe Mahallesi": {
+    "ilce_adi": "Şişli",
+    "avg_times": {
+      "poi_gida": 1.6753258473464727,
+      "poi_saglik": 4.374057278945107,
+      "poi_egitim": 3.474824754386134,
+      "yuksek_kapasite": 7.1917898229851875,
+      "poi_otobus_duragi": 2.7874929430743123,
+      "poi_yesil_alan": 4.964555410933568,
+      "poi_gunluk_hizmet": 6.7639008038284585,
+      "poi_sosyal_kulturel": 6.167119133928276
+    },
+    "scores": {
+      "poi_gida": 91.62337076326763,
+      "poi_saglik": 78.12971360527446,
+      "poi_egitim": 82.62587622806933,
+      "yuksek_kapasite": 52.05473451343208,
+      "poi_otobus_duragi": 88.85002822770275,
+      "poi_yesil_alan": 80.14177835626572,
+      "poi_gunluk_hizmet": 72.94439678468616,
+      "poi_sosyal_kulturel": 75.3315234642869
+    },
+    "composite": 77.54156480792685,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.374057278945107
+  }
+}

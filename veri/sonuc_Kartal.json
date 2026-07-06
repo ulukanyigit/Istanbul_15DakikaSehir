@@ -1,0 +1,542 @@
+{
+  "Orhantepe Mahallesi": {
+    "ilce_adi": "Kartal",
+    "avg_times": {
+      "poi_gida": 8.641183641162442,
+      "poi_saglik": 4.29913491610753,
+      "poi_egitim": 6.9419617733588135,
+      "yuksek_kapasite": 12.702852816447495,
+      "poi_otobus_duragi": 5.248759157892102,
+      "poi_yesil_alan": 6.477198563549262,
+      "poi_gunluk_hizmet": 10.667176676582377,
+      "poi_sosyal_kulturel": 10.918515732153004
+    },
+    "scores": {
+      "poi_gida": 56.79408179418779,
+      "poi_saglik": 78.50432541946235,
+      "poi_egitim": 65.29019113320594,
+      "yuksek_kapasite": 15.314314557016706,
+      "poi_otobus_duragi": 79.00496336843159,
+      "poi_yesil_alan": 74.09120574580295,
+      "poi_gunluk_hizmet": 57.33129329367049,
+      "poi_sosyal_kulturel": 56.325937071387976
+    },
+    "composite": 59.136416991636665,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.641183641162442
+  },
+  "Kordonboyu Mahallesi": {
+    "ilce_adi": "Kartal",
+    "avg_times": {
+      "poi_gida": 8.19464278413153,
+      "poi_saglik": 9.011995593518419,
+      "poi_egitim": 12.585570328500514,
+      "yuksek_kapasite": 11.937840939894874,
+      "poi_otobus_duragi": 1.9819747015066065,
+      "poi_yesil_alan": 4.507833420914572,
+      "poi_gunluk_hizmet": 9.297439584805366,
+      "poi_sosyal_kulturel": 6.976513569341773
+    },
+    "scores": {
+      "poi_gida": 59.02678607934235,
+      "poi_saglik": 54.94002203240791,
+      "poi_egitim": 37.072148357497426,
+      "yuksek_kapasite": 20.414393734034174,
+      "poi_otobus_duragi": 92.07210119397358,
+      "poi_yesil_alan": 81.96866631634171,
+      "poi_gunluk_hizmet": 62.81024166077853,
+      "poi_sosyal_kulturel": 72.0939457226329
+    },
+    "composite": 56.36760206921255,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 12.585570328500514
+  },
+  "Atalar Mahallesi": {
+    "ilce_adi": "Kartal",
+    "avg_times": {
+      "poi_gida": 1.5955695492758646,
+      "poi_saglik": 3.1010103710691133,
+      "poi_egitim": 2.4112086872354626,
+      "yuksek_kapasite": 11.354585085428448,
+      "poi_otobus_duragi": 2.764392303148445,
+      "poi_yesil_alan": 2.740314120568088,
+      "poi_gunluk_hizmet": 6.502037522167795,
+      "poi_sosyal_kulturel": 3.2876117631928317
+    },
+    "scores": {
+      "poi_gida": 92.02215225362067,
+      "poi_saglik": 84.49494814465443,
+      "poi_egitim": 87.9439565638227,
+      "yuksek_kapasite": 24.30276609714368,
+      "poi_otobus_duragi": 88.94243078740622,
+      "poi_yesil_alan": 89.03874351772765,
+      "poi_gunluk_hizmet": 73.99184991132883,
+      "poi_sosyal_kulturel": 86.84955294722867
+    },
+    "composite": 77.88432869334088,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.1010103710691133
+  },
+  "Cevizli Mahallesi": {
+    "ilce_adi": "Kartal",
+    "avg_times": {
+      "poi_gida": 6.283917910107747,
+      "poi_saglik": 5.549544046132859,
+      "poi_egitim": 6.666791928554613,
+      "yuksek_kapasite": 11.459480234385714,
+      "poi_otobus_duragi": 4.094330960636219,
+      "poi_yesil_alan": 5.122093400044483,
+      "poi_gunluk_hizmet": 7.8996598117123,
+      "poi_sosyal_kulturel": 7.7202365256480485
+    },
+    "scores": {
+      "poi_gida": 68.58041044946125,
+      "poi_saglik": 72.2522797693357,
+      "poi_egitim": 66.66604035722695,
+      "yuksek_kapasite": 23.603465104095246,
+      "poi_otobus_duragi": 83.62267615745512,
+      "poi_yesil_alan": 79.51162639982206,
+      "poi_gunluk_hizmet": 68.4013607531508,
+      "poi_sosyal_kulturel": 69.1190538974078
+    },
+    "composite": 64.62521575820789,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.666791928554613
+  },
+  "Yakacık Çarşı Mahallesi": {
+    "ilce_adi": "Kartal",
+    "avg_times": {
+      "poi_gida": 18.565975689541766,
+      "poi_saglik": 19.623520281492368,
+      "poi_egitim": 15.141632288010786,
+      "yuksek_kapasite": 43.73072692588289,
+      "poi_otobus_duragi": 11.018297196461507,
+      "poi_yesil_alan": 16.779663096351246,
+      "poi_gunluk_hizmet": 19.91758236792547,
+      "poi_sosyal_kulturel": 18.26743230427801
+    },
+    "scores": {
+      "poi_gida": 7.170121552291175,
+      "poi_saglik": 1.8823985925381592,
+      "poi_egitim": 24.291838559946065,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 55.92681121415397,
+      "poi_yesil_alan": 32.881347614595015,
+      "poi_gunluk_hizmet": 20.329670528298127,
+      "poi_sosyal_kulturel": 26.930270782887956
+    },
+    "composite": 16.66569252197032,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 19.623520281492368
+  },
+  "Petrol İş Mahallesi": {
+    "ilce_adi": "Kartal",
+    "avg_times": {
+      "poi_gida": 2.556306298646141,
+      "poi_saglik": 2.924521338786435,
+      "poi_egitim": 3.8465593523840544,
+      "yuksek_kapasite": 9.014206202685948,
+      "poi_otobus_duragi": 2.0322265060963325,
+      "poi_yesil_alan": 3.0546061763965198,
+      "poi_gunluk_hizmet": 3.453114625587374,
+      "poi_sosyal_kulturel": 3.91372625413769
+    },
+    "scores": {
+      "poi_gida": 87.2184685067693,
+      "poi_saglik": 85.37739330606783,
+      "poi_egitim": 80.76720323807973,
+      "yuksek_kapasite": 39.90529198209368,
+      "poi_otobus_duragi": 91.87109397561467,
+      "poi_yesil_alan": 87.78157529441393,
+      "poi_gunluk_hizmet": 86.1875414976505,
+      "poi_sosyal_kulturel": 84.34509498344924
+    },
+    "composite": 78.90744424428222,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.8465593523840544
+  },
+  "Esentepe Mahallesi": {
+    "ilce_adi": "Kartal",
+    "avg_times": {
+      "poi_gida": 5.255785276223975,
+      "poi_saglik": 5.055655618940703,
+      "poi_egitim": 5.631427770307683,
+      "yuksek_kapasite": 14.741844146539714,
+      "poi_otobus_duragi": 2.49994800315385,
+      "poi_yesil_alan": 5.402479455135103,
+      "poi_gunluk_hizmet": 9.098439954162393,
+      "poi_sosyal_kulturel": 10.243305459054591
+    },
+    "scores": {
+      "poi_gida": 73.72107361888013,
+      "poi_saglik": 74.72172190529649,
+      "poi_egitim": 71.8428611484616,
+      "yuksek_kapasite": 1.7210390230685713,
+      "poi_otobus_duragi": 90.0002079873846,
+      "poi_yesil_alan": 78.39008217945958,
+      "poi_gunluk_hizmet": 63.60624018335044,
+      "poi_sosyal_kulturel": 59.026778163781636
+    },
+    "composite": 62.171679548506226,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.631427770307683
+  },
+  "Yukarı Mahallesi": {
+    "ilce_adi": "Kartal",
+    "avg_times": {
+      "poi_gida": 1.9081638793033564,
+      "poi_saglik": 2.05508041555623,
+      "poi_egitim": 4.582545138547958,
+      "yuksek_kapasite": 10.285669468276987,
+      "poi_otobus_duragi": 4.024083757321248,
+      "poi_yesil_alan": 3.306517730850238,
+      "poi_gunluk_hizmet": 4.165592908967276,
+      "poi_sosyal_kulturel": 2.1567534783439526
+    },
+    "scores": {
+      "poi_gida": 90.45918060348322,
+      "poi_saglik": 89.72459792221885,
+      "poi_egitim": 77.08727430726022,
+      "yuksek_kapasite": 31.428870211486746,
+      "poi_otobus_duragi": 83.90366497071501,
+      "poi_yesil_alan": 86.77392907659905,
+      "poi_gunluk_hizmet": 83.3376283641309,
+      "poi_sosyal_kulturel": 91.37298608662418
+    },
+    "composite": 78.61522675309543,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.582545138547958
+  },
+  "Karlıktepe Mahallesi": {
+    "ilce_adi": "Kartal",
+    "avg_times": {
+      "poi_gida": 2.1517980185082553,
+      "poi_saglik": 3.3251043547146866,
+      "poi_egitim": 4.616477201734028,
+      "yuksek_kapasite": 14.51729136990941,
+      "poi_otobus_duragi": 2.509544507405883,
+      "poi_yesil_alan": 3.914242678784125,
+      "poi_gunluk_hizmet": 4.7256013835358015,
+      "poi_sosyal_kulturel": 6.376504149627222
+    },
+    "scores": {
+      "poi_gida": 89.24100990745872,
+      "poi_saglik": 83.37447822642656,
+      "poi_egitim": 76.91761399132986,
+      "yuksek_kapasite": 3.2180575339372686,
+      "poi_otobus_duragi": 89.96182197037646,
+      "poi_yesil_alan": 84.3430292848635,
+      "poi_gunluk_hizmet": 81.09759446585679,
+      "poi_sosyal_kulturel": 74.49398340149112
+    },
+    "composite": 70.90924716978944,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.616477201734028
+  },
+  "Çavuşoğlu Mahallesi": {
+    "ilce_adi": "Kartal",
+    "avg_times": {
+      "poi_gida": 5.830757531932408,
+      "poi_saglik": 6.090488617491194,
+      "poi_egitim": 5.117845885348633,
+      "yuksek_kapasite": 9.619832163169423,
+      "poi_otobus_duragi": 3.0492521333704774,
+      "poi_yesil_alan": 4.507420176487089,
+      "poi_gunluk_hizmet": 12.228113177202465,
+      "poi_sosyal_kulturel": 8.69224688995923
+    },
+    "scores": {
+      "poi_gida": 70.84621234033797,
+      "poi_saglik": 69.54755691254402,
+      "poi_egitim": 74.41077057325684,
+      "yuksek_kapasite": 35.86778557887052,
+      "poi_otobus_duragi": 87.8029914665181,
+      "poi_yesil_alan": 81.97031929405163,
+      "poi_gunluk_hizmet": 51.08754729119014,
+      "poi_sosyal_kulturel": 65.23101244016307
+    },
+    "composite": 66.6308663304696,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.090488617491194
+  },
+  "Yunus Mahallesi": {
+    "ilce_adi": "Kartal",
+    "avg_times": {
+      "poi_gida": 5.425118994621572,
+      "poi_saglik": 6.052376123337434,
+      "poi_egitim": 4.936154401328713,
+      "yuksek_kapasite": 17.49238034330854,
+      "poi_otobus_duragi": 2.004328694223802,
+      "poi_yesil_alan": 5.740002610682177,
+      "poi_gunluk_hizmet": 15.970920375751348,
+      "poi_sosyal_kulturel": 11.066113526987078
+    },
+    "scores": {
+      "poi_gida": 72.87440502689215,
+      "poi_saglik": 69.73811938331282,
+      "poi_egitim": 75.31922799335644,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 91.98268522310478,
+      "poi_yesil_alan": 77.0399895572713,
+      "poi_gunluk_hizmet": 36.1163184969946,
+      "poi_sosyal_kulturel": 55.7355458920517
+    },
+    "composite": 59.48999522070072,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.052376123337434
+  },
+  "Topselvi Mahalesi": {
+    "ilce_adi": "Kartal",
+    "avg_times": {
+      "poi_gida": 5.464741417508606,
+      "poi_saglik": 6.380366351760777,
+      "poi_egitim": 3.3019472736197573,
+      "yuksek_kapasite": 18.708937956193182,
+      "poi_otobus_duragi": 2.998541743047908,
+      "poi_yesil_alan": 5.462819672799779,
+      "poi_gunluk_hizmet": 15.38375871512245,
+      "poi_sosyal_kulturel": 12.742984382961783
+    },
+    "scores": {
+      "poi_gida": 72.67629291245696,
+      "poi_saglik": 68.0981682411961,
+      "poi_egitim": 83.49026363190121,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 88.00583302780836,
+      "poi_yesil_alan": 78.14872130880089,
+      "poi_gunluk_hizmet": 38.4649651395102,
+      "poi_sosyal_kulturel": 49.02806246815287
+    },
+    "composite": 59.43943678477118,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.380366351760777
+  },
+  "Yalı Mahallesi": {
+    "ilce_adi": "Kartal",
+    "avg_times": {
+      "poi_gida": 3.5133598022396644,
+      "poi_saglik": 3.5104289424474273,
+      "poi_egitim": 3.80468054403599,
+      "yuksek_kapasite": 14.062181627249464,
+      "poi_otobus_duragi": 3.5753515907301043,
+      "poi_yesil_alan": 3.089598333841396,
+      "poi_gunluk_hizmet": 6.570148836182957,
+      "poi_sosyal_kulturel": 6.322314786478611
+    },
+    "scores": {
+      "poi_gida": 82.43320098880169,
+      "poi_saglik": 82.44785528776286,
+      "poi_egitim": 80.97659727982006,
+      "yuksek_kapasite": 6.252122485003575,
+      "poi_otobus_duragi": 85.69859363707958,
+      "poi_yesil_alan": 87.64160666463442,
+      "poi_gunluk_hizmet": 73.71940465526818,
+      "poi_sosyal_kulturel": 74.71074085408556
+    },
+    "composite": 70.32994976878969,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.80468054403599
+  },
+  "Cumhuriyet Mahallesi": {
+    "ilce_adi": "Kartal",
+    "avg_times": {
+      "poi_gida": 3.687069696921495,
+      "poi_saglik": 5.518112727200481,
+      "poi_egitim": 2.5312790295026333,
+      "yuksek_kapasite": 11.213770830570024,
+      "poi_otobus_duragi": 2.7531659658088943,
+      "poi_yesil_alan": 2.4824366488069436,
+      "poi_gunluk_hizmet": 3.5732726190987805,
+      "poi_sosyal_kulturel": 4.334001659884731
+    },
+    "scores": {
+      "poi_gida": 81.56465151539253,
+      "poi_saglik": 72.4094363639976,
+      "poi_egitim": 87.34360485248683,
+      "yuksek_kapasite": 25.241527796199847,
+      "poi_otobus_duragi": 88.98733613676441,
+      "poi_yesil_alan": 90.07025340477223,
+      "poi_gunluk_hizmet": 85.70690952360488,
+      "poi_sosyal_kulturel": 82.66399336046108
+    },
+    "composite": 74.10963140880531,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.518112727200481
+  },
+  "Orta Mahallesi": {
+    "ilce_adi": "Kartal",
+    "avg_times": {
+      "poi_gida": 3.881242552841791,
+      "poi_saglik": 4.7666497991271015,
+      "poi_egitim": 4.486711189223625,
+      "yuksek_kapasite": 16.152539743045438,
+      "poi_otobus_duragi": 2.900504003054557,
+      "poi_yesil_alan": 3.5857702633962987,
+      "poi_gunluk_hizmet": 5.254021084603634,
+      "poi_sosyal_kulturel": 4.58383638944682
+    },
+    "scores": {
+      "poi_gida": 80.59378723579104,
+      "poi_saglik": 76.1667510043645,
+      "poi_egitim": 77.56644405388188,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 88.39798398778177,
+      "poi_yesil_alan": 85.6569189464148,
+      "poi_gunluk_hizmet": 78.98391566158547,
+      "poi_sosyal_kulturel": 81.66465444221271
+    },
+    "composite": 68.48876742867827,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.7666497991271015
+  },
+  "Soğanlık Yeni Mahallesi": {
+    "ilce_adi": "Kartal",
+    "avg_times": {
+      "poi_gida": 8.542773846431537,
+      "poi_saglik": 9.968813505121464,
+      "poi_egitim": 10.547973493618755,
+      "yuksek_kapasite": 13.15225353116675,
+      "poi_otobus_duragi": 5.943921853130574,
+      "poi_yesil_alan": 10.072919648083985,
+      "poi_gunluk_hizmet": 12.821872185377316,
+      "poi_sosyal_kulturel": 11.96427179262815
+    },
+    "scores": {
+      "poi_gida": 57.286130767842316,
+      "poi_saglik": 50.155932474392685,
+      "poi_egitim": 47.260132531906216,
+      "yuksek_kapasite": 12.31830979222167,
+      "poi_otobus_duragi": 76.2243125874777,
+      "poi_yesil_alan": 59.708321407664066,
+      "poi_gunluk_hizmet": 48.71251125849073,
+      "poi_sosyal_kulturel": 52.1429128294874
+    },
+    "composite": 48.35945072229137,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 10.547973493618755
+  },
+  "Gümüşpınar Mahallesi": {
+    "ilce_adi": "Kartal",
+    "avg_times": {
+      "poi_gida": 4.3650999805330315,
+      "poi_saglik": 5.498109064164093,
+      "poi_egitim": 5.471397849495332,
+      "yuksek_kapasite": 25.977128788422117,
+      "poi_otobus_duragi": 2.017996490386176,
+      "poi_yesil_alan": 4.240059223426655,
+      "poi_gunluk_hizmet": 5.2607123190614145,
+      "poi_sosyal_kulturel": 5.850739185112083
+    },
+    "scores": {
+      "poi_gida": 78.17450009733484,
+      "poi_saglik": 72.50945467917953,
+      "poi_egitim": 72.64301075252334,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 91.9280140384553,
+      "poi_yesil_alan": 83.03976310629338,
+      "poi_gunluk_hizmet": 78.95715072375434,
+      "poi_sosyal_kulturel": 76.59704325955167
+    },
+    "composite": 66.01705603106,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.498109064164093
+  },
+  "Hürriyet Mahallesi": {
+    "ilce_adi": "Kartal",
+    "avg_times": {
+      "poi_gida": 3.345360481624059,
+      "poi_saglik": 7.088899660324225,
+      "poi_egitim": 5.173271750334658,
+      "yuksek_kapasite": 21.38576654159014,
+      "poi_otobus_duragi": 2.3299609638095964,
+      "poi_yesil_alan": 5.346672865049361,
+      "poi_gunluk_hizmet": 9.20004187399485,
+      "poi_sosyal_kulturel": 8.466265991479707
+    },
+    "scores": {
+      "poi_gida": 83.2731975918797,
+      "poi_saglik": 64.55550169837888,
+      "poi_egitim": 74.13364124832671,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 90.68015614476161,
+      "poi_yesil_alan": 78.61330853980255,
+      "poi_gunluk_hizmet": 63.19983250402059,
+      "poi_sosyal_kulturel": 66.13493603408116
+    },
+    "composite": 63.003262662679816,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.088899660324225
+  },
+  "Uğur Mumcu Mahallesi": {
+    "ilce_adi": "Kartal",
+    "avg_times": {
+      "poi_gida": 3.2906840482408044,
+      "poi_saglik": 5.0767158928278375,
+      "poi_egitim": 3.292026122019054,
+      "yuksek_kapasite": 49.5731235906089,
+      "poi_otobus_duragi": 2.9241052492156423,
+      "poi_yesil_alan": 2.428707162747857,
+      "poi_gunluk_hizmet": 6.112545514977371,
+      "poi_sosyal_kulturel": 6.188831989082684
+    },
+    "scores": {
+      "poi_gida": 83.54657975879599,
+      "poi_saglik": 74.61642053586081,
+      "poi_egitim": 83.53986938990474,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 88.30357900313743,
+      "poi_yesil_alan": 90.28517134900858,
+      "poi_gunluk_hizmet": 75.54981794009052,
+      "poi_sosyal_kulturel": 75.24467204366927
+    },
+    "composite": 69.17166163153004,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.0767158928278375
+  },
+  "Yakacık Yeni Mahallesi": {
+    "ilce_adi": "Kartal",
+    "avg_times": {
+      "poi_gida": 22.32547994798802,
+      "poi_saglik": 24.673947515626814,
+      "poi_egitim": 20.571218676517223,
+      "yuksek_kapasite": 47.42474360451125,
+      "poi_otobus_duragi": 15.936923271262257,
+      "poi_yesil_alan": 18.970838448182093,
+      "poi_gunluk_hizmet": 23.962263535139517,
+      "poi_sosyal_kulturel": 19.97325975991091
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 36.25230691495097,
+      "poi_yesil_alan": 24.11664620727163,
+      "poi_gunluk_hizmet": 4.150945859441935,
+      "poi_sosyal_kulturel": 20.106960960356357
+    },
+    "composite": 7.93068503005723,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 24.673947515626814
+  }
+}

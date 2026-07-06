@@ -1,0 +1,3850 @@
+{
+  "Adalar__Burgazada Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.132
+  },
+  "Adalar__Heybeliada Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.193
+  },
+  "Adalar__Nizam Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.35
+  },
+  "Arnavutköy__Yunus Emre Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.338
+  },
+  "Arnavutköy__Atatürk Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.433
+  },
+  "Arnavutköy__Anadolu Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.229
+  },
+  "Arnavutköy__Hicret Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.452
+  },
+  "Arnavutköy__Bolluca Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.249
+  },
+  "Arnavutköy__Mavigöl Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.416
+  },
+  "Arnavutköy__Şamlar Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.106
+  },
+  "Arnavutköy__Yassıören Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Arnavutköy__Yeşilbayır Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.315
+  },
+  "Arnavutköy__Balaban Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Arnavutköy__Terkos Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.168
+  },
+  "Arnavutköy__Karaburun Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.019
+  },
+  "Arnavutköy__Arnavutköy Merkez Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.165
+  },
+  "Arnavutköy__Mustafa Kemal Paşa Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.448
+  },
+  "Arnavutköy__Nene hatun Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.463
+  },
+  "Arnavutköy__Boğazköy İstiklal Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.288
+  },
+  "Arnavutköy__Durusu Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.626
+  },
+  "Arnavutköy__Hacımaşlı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.122
+  },
+  "Arnavutköy__Ömerli Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.407
+  },
+  "Arnavutköy__Deliklikaya Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.373
+  },
+  "Arnavutköy__Taşoluk Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.545
+  },
+  "Arnavutköy__Hastane Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.385
+  },
+  "Arnavutköy__Hadımköy Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.467
+  },
+  "Arnavutköy__Sazlıbosna Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.196
+  },
+  "Arnavutköy__Boyalık Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.26
+  },
+  "Arnavutköy__Karlıbayır Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.507
+  },
+  "Arnavutköy__İslambey Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.451
+  },
+  "Arnavutköy__Yavuz Selim Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.448
+  },
+  "Arnavutköy__Mareşal Fevzi Çakmak Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.39
+  },
+  "Arnavutköy__Mehmet Akif Ersoy Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.443
+  },
+  "Arnavutköy__Fatih Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.467
+  },
+  "Arnavutköy__Adnan Menderes Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.546
+  },
+  "Arnavutköy__İmrahor Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Arnavutköy__Baklalı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.318
+  },
+  "Arnavutköy__Çilingir Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.332
+  },
+  "Arnavutköy__Haraççı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.37
+  },
+  "Arnavutköy__Dursunköy Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.276
+  },
+  "Arnavutköy__Yeniköy Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Arnavutköy__Tayakadın Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.064
+  },
+  "Ataşehir__İçerenköy Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.167
+  },
+  "Ataşehir__Küçükbakkalköy Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.197
+  },
+  "Ataşehir__Ferhatpaşa Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.486
+  },
+  "Ataşehir__Fetih Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.465
+  },
+  "Ataşehir__Kayışdağı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.302
+  },
+  "Ataşehir__Yenişehir Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.377
+  },
+  "Ataşehir__İnönü Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.347
+  },
+  "Ataşehir__Örnek Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.256
+  },
+  "Ataşehir__Esatpaşa Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.471
+  },
+  "Ataşehir__Yenisahra Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.262
+  },
+  "Ataşehir__Aşıkveysel Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.47
+  },
+  "Ataşehir__Mustafa Kemal Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.44
+  },
+  "Ataşehir__Barbaros Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.216
+  },
+  "Ataşehir__Atatürk Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.298
+  },
+  "Ataşehir__Mevlana Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.184
+  },
+  "Ataşehir__Mimar Sinan Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.294
+  },
+  "Ataşehir__Yeni Çamlıca Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.293
+  },
+  "Avcılar__Firuzköy Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.275
+  },
+  "Avcılar__Ambarlı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.413
+  },
+  "Avcılar__Tahtakale Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.402
+  },
+  "Avcılar__Denizköşkler Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.279
+  },
+  "Avcılar__Gümüşpala Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.329
+  },
+  "Avcılar__Yeşilkent Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.433
+  },
+  "Avcılar__Üniversite Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.149
+  },
+  "Avcılar__Mustafa Kemal Paşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.195
+  },
+  "Avcılar__Merkez Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.158
+  },
+  "Avcılar__Cihangir Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.206
+  },
+  "Bahçelievler__Bahçelievler Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.137
+  },
+  "Bahçelievler__Siyavuşpaşa Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.299
+  },
+  "Bahçelievler__Soğanlı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.262
+  },
+  "Bahçelievler__Cumhuriyet Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.197
+  },
+  "Bahçelievler__Kocasinan Merkez Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.393
+  },
+  "Bahçelievler__Şirinevler Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.216
+  },
+  "Bahçelievler__Hürriyet Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.268
+  },
+  "Bahçelievler__Zafer Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.412
+  },
+  "Bahçelievler__Yenibosna Merkez Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.26
+  },
+  "Bahçelievler__Çobançeşme Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.176
+  },
+  "Bahçelievler__Fevzi Çakmak Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.206
+  },
+  "Bakırköy__Basınköy Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.156
+  },
+  "Bakırköy__Osmaniye Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.186
+  },
+  "Bakırköy__Kartaltepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.113
+  },
+  "Bakırköy__Zuhuratbaba Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.238
+  },
+  "Bakırköy__Yenimahalle Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.106
+  },
+  "Bakırköy__Cevizlik Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.134
+  },
+  "Bakırköy__Sakızağacı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.143
+  },
+  "Bakırköy__Zeytinlik Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.158
+  },
+  "Bakırköy__Ataköy 1. Kısım Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.151
+  },
+  "Bakırköy__Ataköy 3-4-11. Kısım Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.148
+  },
+  "Bakırköy__Ataköy 2-5-6. Kısım Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.164
+  },
+  "Bakırköy__Ataköy 7-8-9-10. Kısım Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.117
+  },
+  "Bakırköy__Yeşilköy Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.35
+  },
+  "Bakırköy__Yeşilyurt Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.148
+  },
+  "Bakırköy__Şenlikköy Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.155
+  },
+  "Bayrampaşa__Vatan Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.191
+  },
+  "Bayrampaşa__Orta Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.093
+  },
+  "Bayrampaşa__Yenidoğan Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.107
+  },
+  "Bayrampaşa__Terazidere Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.183
+  },
+  "Bayrampaşa__Altıntepsi Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.103
+  },
+  "Bayrampaşa__İsmet Paşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.093
+  },
+  "Bayrampaşa__Muratpaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.178
+  },
+  "Bayrampaşa__Kartaltepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.195
+  },
+  "Bayrampaşa__Cevatpaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.083
+  },
+  "Bayrampaşa__Yıldırım Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.196
+  },
+  "Bayrampaşa__Kocatepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.181
+  },
+  "Bağcılar__Güneşli Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.267
+  },
+  "Bağcılar__Bağlar Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.191
+  },
+  "Bağcılar__Yenigün Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.152
+  },
+  "Bağcılar__Merkez Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.114
+  },
+  "Bağcılar__Yıldıztepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.116
+  },
+  "Bağcılar__100. Yıl Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.157
+  },
+  "Bağcılar__Mahmutbey Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.237
+  },
+  "Bağcılar__Göztepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.236
+  },
+  "Bağcılar__Fatih Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.201
+  },
+  "Bağcılar__Demirkapı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.262
+  },
+  "Bağcılar__Kemalpaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.211
+  },
+  "Bağcılar__Fevzi Çakmak Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.367
+  },
+  "Bağcılar__15 Temmuz Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.196
+  },
+  "Bağcılar__Yenimahalle Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.138
+  },
+  "Bağcılar__Yavuz Selim Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.179
+  },
+  "Bağcılar__Kirazlı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.107
+  },
+  "Bağcılar__İnönü Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.127
+  },
+  "Bağcılar__Kâzım Karabekir Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.088
+  },
+  "Bağcılar__Sancaktepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.159
+  },
+  "Bağcılar__Çınar Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.077
+  },
+  "Bağcılar__Barbaros Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.199
+  },
+  "Bağcılar__Hürriyet Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.347
+  },
+  "Başakşehir__Malkoçoğlu Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.17
+  },
+  "Başakşehir__Başak Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.222
+  },
+  "Başakşehir__Ziya Gökalp Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.367
+  },
+  "Başakşehir__Başakşehir Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.319
+  },
+  "Başakşehir__Güvercintepe Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.473
+  },
+  "Başakşehir__İkitelli OSB Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.259
+  },
+  "Başakşehir__Altınşehir Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.464
+  },
+  "Başakşehir__Kayabaşı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.414
+  },
+  "Başakşehir__Şahintepe Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.457
+  },
+  "Başakşehir__Bahçeşehir 2. Kısım Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.443
+  },
+  "Başakşehir__Bahçeşehir 1. Kısım Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.526
+  },
+  "Beykoz__Göksu Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.523
+  },
+  "Beykoz__İshaklı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.141
+  },
+  "Beykoz__Kılıçlı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Beykoz__Bozhane Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Beykoz__Polonezköy Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.157
+  },
+  "Beykoz__Cumhuriyetköy Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.357
+  },
+  "Beykoz__Öğümce Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.072
+  },
+  "Beykoz__Göllü Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Beykoz__Paşamandıra Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.257
+  },
+  "Beykoz__Riva Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.154
+  },
+  "Beykoz__Alibahadır Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.299
+  },
+  "Beykoz__Görele Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.466
+  },
+  "Beykoz__Mahmutşevketpaşa Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.266
+  },
+  "Beykoz__Anadolufeneri Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.343
+  },
+  "Beykoz__Kaynarca Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.443
+  },
+  "Beykoz__Poyrazköy Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.286
+  },
+  "Beykoz__Anadolu Kavağı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.362
+  },
+  "Beykoz__Tokatköy Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.375
+  },
+  "Beykoz__Akbaba Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.389
+  },
+  "Beykoz__Merkez Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.352
+  },
+  "Beykoz__Elmalı Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.503
+  },
+  "Beykoz__Zerzavatçı Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.52
+  },
+  "Beykoz__Örnekköy Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.517
+  },
+  "Beykoz__Dereseki Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.454
+  },
+  "Beykoz__Ortaçeşme Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.45
+  },
+  "Beykoz__Çamlıbahçe Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.436
+  },
+  "Beykoz__Yalıköy Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.405
+  },
+  "Beykoz__Gümüşsuyu Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.412
+  },
+  "Beykoz__İncirköy Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.443
+  },
+  "Beykoz__Acarlar Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.356
+  },
+  "Beykoz__Paşabahçe Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.454
+  },
+  "Beykoz__Soğuksu Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.416
+  },
+  "Beykoz__Göztepe Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.391
+  },
+  "Beykoz__Yeni Mahalle Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.498
+  },
+  "Beykoz__Baklacı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.347
+  },
+  "Beykoz__Fatih Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.391
+  },
+  "Beykoz__Rüzgarlıbahçe Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.338
+  },
+  "Beykoz__Anadolu Hisarı Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.451
+  },
+  "Beykoz__Kanlıca Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.454
+  },
+  "Beykoz__Çubuklu Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.433
+  },
+  "Beykoz__Çiğdem Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.422
+  },
+  "Beykoz__Kavacık Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.428
+  },
+  "Beykoz__Yavuz Selim Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.34
+  },
+  "Beykoz__Çengeldere Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.455
+  },
+  "Beykoz__Çavuşbaşı Çiftlik Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.478
+  },
+  "Beylikdüzü__Gürpınar Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.484
+  },
+  "Beylikdüzü__Yakuplu Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.315
+  },
+  "Beylikdüzü__Marmara Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.421
+  },
+  "Beylikdüzü__Adnan Kahveci Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.456
+  },
+  "Beylikdüzü__Dereağzı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.401
+  },
+  "Beylikdüzü__Büyükşehir Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.192
+  },
+  "Beylikdüzü__Cumhuriyet Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.229
+  },
+  "Beylikdüzü__Barış Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.395
+  },
+  "Beylikdüzü__Sahil Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.457
+  },
+  "Beylikdüzü__Kavaklı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.433
+  },
+  "Beylikdüzü__Beylikdüzü Organize Sanayi Bölgesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.286
+  },
+  "Beyoğlu__Bereketzade Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.136
+  },
+  "Beyoğlu__Emekyemez Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.128
+  },
+  "Beyoğlu__Kemankeş Karamustafa Paşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.104
+  },
+  "Beyoğlu__Arap Cami Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.117
+  },
+  "Beyoğlu__Şahkulu Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.091
+  },
+  "Beyoğlu__Hacımimi Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.067
+  },
+  "Beyoğlu__Müeyyedzade Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.09
+  },
+  "Beyoğlu__Kılıçali Paşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.131
+  },
+  "Beyoğlu__Firuzağa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.104
+  },
+  "Beyoğlu__Tomtom Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.085
+  },
+  "Beyoğlu__Asmalı Mescit Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.054
+  },
+  "Beyoğlu__Evliya Çelebi Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.084
+  },
+  "Beyoğlu__Bedrettin Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.345
+  },
+  "Beyoğlu__Katip Mustafa Çelebi Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.084
+  },
+  "Beyoğlu__Cihangir Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.144
+  },
+  "Beyoğlu__Gümüşsuyu Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.132
+  },
+  "Beyoğlu__Ömer Avni Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.159
+  },
+  "Beyoğlu__Pürtelaş Hasan Efendi Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.05
+  },
+  "Beyoğlu__Yenişehir Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.232
+  },
+  "Beyoğlu__Bostan Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.165
+  },
+  "Beyoğlu__Kalyoncu Kulluğu Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.134
+  },
+  "Beyoğlu__Çukur Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.12
+  },
+  "Beyoğlu__Bülbül Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.155
+  },
+  "Beyoğlu__Kocatepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.161
+  },
+  "Beyoğlu__Şehit Muhtar Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.111
+  },
+  "Beyoğlu__Hüseyinağa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.09
+  },
+  "Beyoğlu__Kamer Hatun Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.105
+  },
+  "Beyoğlu__Yahya Kahya Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.211
+  },
+  "Beyoğlu__Çatma Mescit Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.115
+  },
+  "Beyoğlu__Kuloğlu Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.062
+  },
+  "Beyoğlu__Kadı Mehmet Efendi Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.317
+  },
+  "Beyoğlu__Camiikebir Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.391
+  },
+  "Beyoğlu__Küçük Piyale Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.293
+  },
+  "Beyoğlu__İstiklal Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.302
+  },
+  "Beyoğlu__Hacıahmet Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.313
+  },
+  "Beyoğlu__Sururi Mehmet Efendi Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.154
+  },
+  "Beyoğlu__Kaptanpaşa Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.456
+  },
+  "Beyoğlu__Keçeci Piri Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.417
+  },
+  "Beyoğlu__Kulaksız Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.435
+  },
+  "Beyoğlu__Sütlüce Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.225
+  },
+  "Beyoğlu__Halıcıoğlu Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.158
+  },
+  "Beyoğlu__Piri Paşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.239
+  },
+  "Beyoğlu__Örnektepe Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.267
+  },
+  "Beyoğlu__Fetihtepe Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.322
+  },
+  "Beyoğlu__Piyalepaşa Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.334
+  },
+  "Beşiktaş__Vişnezade Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.295
+  },
+  "Beşiktaş__Muradiye Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.358
+  },
+  "Beşiktaş__Türkali Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.337
+  },
+  "Beşiktaş__Sinanpaşa Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.428
+  },
+  "Beşiktaş__Cihannüma Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.246
+  },
+  "Beşiktaş__Abbasağa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.22
+  },
+  "Beşiktaş__Gayrettepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.134
+  },
+  "Beşiktaş__Balmumcu Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.138
+  },
+  "Beşiktaş__Dikilitaş Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.189
+  },
+  "Beşiktaş__Yıldız Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.331
+  },
+  "Beşiktaş__Mecidiye Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.329
+  },
+  "Beşiktaş__Ortaköy Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.456
+  },
+  "Beşiktaş__Levazım Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.418
+  },
+  "Beşiktaş__Ulus Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.441
+  },
+  "Beşiktaş__Nisbetiye Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.254
+  },
+  "Beşiktaş__Kültür Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.241
+  },
+  "Beşiktaş__Arnavutköy Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.482
+  },
+  "Beşiktaş__Kuruçeşme Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.437
+  },
+  "Beşiktaş__Konaklar Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.292
+  },
+  "Beşiktaş__Levent Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.21
+  },
+  "Beşiktaş__Akat Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.2
+  },
+  "Beşiktaş__Bebek Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.243
+  },
+  "Beşiktaş__Etiler Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.179
+  },
+  "Büyükçekmece__Ahmediye Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.346
+  },
+  "Büyükçekmece__Celaliye Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.125
+  },
+  "Büyükçekmece__Kamiloba Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.111
+  },
+  "Büyükçekmece__Kumburgaz Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.405
+  },
+  "Büyükçekmece__Yenimahalle Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.454
+  },
+  "Büyükçekmece__Bahçelievler Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.336
+  },
+  "Büyükçekmece__Türkoba Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.447
+  },
+  "Büyükçekmece__Güzelce Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.399
+  },
+  "Büyükçekmece__Mimarsinan Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.394
+  },
+  "Büyükçekmece__Murat Çesme Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.424
+  },
+  "Büyükçekmece__Sinanoba Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.417
+  },
+  "Büyükçekmece__Mimaroba Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.456
+  },
+  "Büyükçekmece__Ekinoba Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.455
+  },
+  "Büyükçekmece__Ulus Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.36
+  },
+  "Büyükçekmece__Hürriyet Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.364
+  },
+  "Büyükçekmece__Karaağaç Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.24
+  },
+  "Büyükçekmece__Alkent 2000 Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.255
+  },
+  "Büyükçekmece__Çakmaklı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.356
+  },
+  "Büyükçekmece__19 Mayıs Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.209
+  },
+  "Büyükçekmece__Dizdariye Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.394
+  },
+  "Büyükçekmece__Pınartepe Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.383
+  },
+  "Büyükçekmece__Fatih Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.434
+  },
+  "Büyükçekmece__Cumhuriyet Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.204
+  },
+  "Büyükçekmece__Atatürk Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.425
+  },
+  "Esenler__Çifte Havuzlar Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.432
+  },
+  "Esenler__Davutpaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.157
+  },
+  "Esenler__Namık Kemal Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.058
+  },
+  "Esenler__Yavuz Selim Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.084
+  },
+  "Esenler__Fevzi Çakmak Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.177
+  },
+  "Esenler__Mimar Sinan Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.076
+  },
+  "Esenler__Nine Hatun Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.172
+  },
+  "Esenler__Menderes Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.043
+  },
+  "Esenler__Fatih Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.189
+  },
+  "Esenler__Kazım Karabekir Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.196
+  },
+  "Esenler__Tuna Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.305
+  },
+  "Esenler__Kemer Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.332
+  },
+  "Esenler__Birlik Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.382
+  },
+  "Esenler__Atışalanı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.423
+  },
+  "Esenler__Turgut Reis Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.208
+  },
+  "Esenler__Oruçreis Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.109
+  },
+  "Esenler__15 Temmuz Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.247
+  },
+  "Esenyurt__Akşemseddin Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.418
+  },
+  "Esenyurt__Aşık Veysel Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.464
+  },
+  "Esenyurt__Esenkent Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.44
+  },
+  "Esenyurt__Ardıçlı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.449
+  },
+  "Esenyurt__Akçaburgaz Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.371
+  },
+  "Esenyurt__Orhan Gazi Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.378
+  },
+  "Esenyurt__Koza Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.413
+  },
+  "Esenyurt__Osmangazi Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.378
+  },
+  "Esenyurt__Süleymaniye Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.483
+  },
+  "Esenyurt__Yenikent Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.453
+  },
+  "Esenyurt__Gökevler Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.185
+  },
+  "Esenyurt__Atatürk Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.433
+  },
+  "Esenyurt__Yunus Emre Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.448
+  },
+  "Esenyurt__İncirtepe Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.435
+  },
+  "Esenyurt__Sultaniye Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.457
+  },
+  "Esenyurt__Balıkyolu Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.485
+  },
+  "Esenyurt__İnönü Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.463
+  },
+  "Esenyurt__Zafer Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.377
+  },
+  "Esenyurt__Namık Kemal Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.161
+  },
+  "Esenyurt__Turgut Özal Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.102
+  },
+  "Esenyurt__Saadetdere Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.282
+  },
+  "Esenyurt__Örnek Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.474
+  },
+  "Esenyurt__Çınar Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.481
+  },
+  "Esenyurt__Selahaddin Eyyubi Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.412
+  },
+  "Esenyurt__Mevlana Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.112
+  },
+  "Esenyurt__Cumhuriyet Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.219
+  },
+  "Esenyurt__Piri Reis Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.305
+  },
+  "Esenyurt__Barbaros Hayrettin Paşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.141
+  },
+  "Esenyurt__Güzelyurt Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.185
+  },
+  "Esenyurt__Pınar Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.452
+  },
+  "Esenyurt__Battalgazi Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.43
+  },
+  "Esenyurt__Şehitler Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.485
+  },
+  "Esenyurt__Necip Fazıl Kısakürek Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.489
+  },
+  "Esenyurt__Hürriyet Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.416
+  },
+  "Esenyurt__İstiklal Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.445
+  },
+  "Esenyurt__Mehterçeşme Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.329
+  },
+  "Esenyurt__Yeşilkent Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.432
+  },
+  "Esenyurt__Merkez Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.464
+  },
+  "Esenyurt__Üçevler Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.451
+  },
+  "Esenyurt__Fatih Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.453
+  },
+  "Esenyurt__Talatpaşa Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.457
+  },
+  "Esenyurt__Akevler Mahallesi 7 sokak": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.467
+  },
+  "Esenyurt__Mehmet Akif Ersoy Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.297
+  },
+  "Eyüpsultan__Emniyettepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.211
+  },
+  "Eyüpsultan__Güzeltepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.178
+  },
+  "Eyüpsultan__Alibeyköy Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.098
+  },
+  "Eyüpsultan__Defterdar Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.129
+  },
+  "Eyüpsultan__Nişancı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.065
+  },
+  "Eyüpsultan__Merkez Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.109
+  },
+  "Eyüpsultan__Silahtarağa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.19
+  },
+  "Eyüpsultan__İslambey Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.155
+  },
+  "Eyüpsultan__Düğmeciler Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.083
+  },
+  "Eyüpsultan__Rami Cuma Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.211
+  },
+  "Eyüpsultan__Topçular Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.098
+  },
+  "Eyüpsultan__Rami Yeni Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.162
+  },
+  "Eyüpsultan__Sakarya Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.183
+  },
+  "Eyüpsultan__Esentepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.173
+  },
+  "Eyüpsultan__Karadolap Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.195
+  },
+  "Eyüpsultan__Yeşilpınar Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.229
+  },
+  "Eyüpsultan__Çırçır Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.151
+  },
+  "Eyüpsultan__Akşemsettin Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.146
+  },
+  "Eyüpsultan__Mimar Sinan Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.384
+  },
+  "Eyüpsultan__Mithatpaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.168
+  },
+  "Eyüpsultan__Göktürk Merkez Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.206
+  },
+  "Eyüpsultan__Pirinççi Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.16
+  },
+  "Eyüpsultan__Işıklar Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.285
+  },
+  "Eyüpsultan__İhsaniye Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.366
+  },
+  "Eyüpsultan__Odayeri Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.118
+  },
+  "Eyüpsultan__Çiftalan Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.202
+  },
+  "Eyüpsultan__Ağaçlı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.286
+  },
+  "Eyüpsultan__Akpınar Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.088
+  },
+  "Eyüpsultan__5. Levent Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.4
+  },
+  "Fatih__Ayvansaray Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.154
+  },
+  "Fatih__Balat Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.15
+  },
+  "Fatih__Derviş Ali Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.21
+  },
+  "Fatih__Atikali Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.302
+  },
+  "Fatih__Yavuz Sultan Selim Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.094
+  },
+  "Fatih__Karagümrük Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.141
+  },
+  "Fatih__Hırka-i Şerif Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.205
+  },
+  "Fatih__Topkapı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.069
+  },
+  "Fatih__Şehremini Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.091
+  },
+  "Fatih__Mevlanakapı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.202
+  },
+  "Fatih__Seyyid Ömer Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.236
+  },
+  "Fatih__Silivrikapı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.288
+  },
+  "Fatih__Sümbül Efendi Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.224
+  },
+  "Fatih__Koca Mustafapaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.085
+  },
+  "Fatih__Yedikule Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.11
+  },
+  "Fatih__Cerrahpaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.099
+  },
+  "Fatih__Haseki Sultan Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.076
+  },
+  "Fatih__Molla Gürani Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.089
+  },
+  "Fatih__Akşemsettin Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.147
+  },
+  "Fatih__Ali Kuşçu Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.303
+  },
+  "Fatih__Cibali Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.114
+  },
+  "Fatih__Zeyrek Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.259
+  },
+  "Fatih__İskenderpaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.107
+  },
+  "Fatih__Aksaray Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.2
+  },
+  "Fatih__Katip Kasım Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.194
+  },
+  "Fatih__Mesihpaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.11
+  },
+  "Fatih__Kemalpaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.093
+  },
+  "Fatih__Kalenderhane Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.073
+  },
+  "Fatih__Molla Hüsrev Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.134
+  },
+  "Fatih__Hacı Kadın Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.172
+  },
+  "Fatih__Hoca Gıyasettin Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.135
+  },
+  "Fatih__Yavuz Sinan Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.133
+  },
+  "Fatih__Demirtaş Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.113
+  },
+  "Fatih__Sarıdemir Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.141
+  },
+  "Fatih__Süleymaniye Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.152
+  },
+  "Fatih__Balabanağa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.042
+  },
+  "Fatih__Nişanca Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.183
+  },
+  "Fatih__Tahtakale Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.14
+  },
+  "Fatih__Rüstempaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.121
+  },
+  "Fatih__Mercan Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.166
+  },
+  "Fatih__Taya Hatun Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.14
+  },
+  "Fatih__Beyazıt Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.115
+  },
+  "Fatih__Mimar Kemalettin Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.097
+  },
+  "Fatih__Saraç İshak Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.136
+  },
+  "Fatih__Mimar Hayrettin Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.095
+  },
+  "Fatih__Muhsine Hatun Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.137
+  },
+  "Fatih__Şehsuvar Bey Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.122
+  },
+  "Fatih__Emin Sinan Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.101
+  },
+  "Fatih__Molla Fenari Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.106
+  },
+  "Fatih__Hobyar Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.07
+  },
+  "Fatih__Sultan Ahmet Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.156
+  },
+  "Fatih__Küçük Ayasofya Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.206
+  },
+  "Fatih__Binbirdirek Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.07
+  },
+  "Fatih__Alemdar Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.074
+  },
+  "Fatih__Hocapaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.111
+  },
+  "Fatih__Cankurtaran Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.141
+  },
+  "Fatih__Sururi Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.15
+  },
+  "Gaziosmanpaşa__Yıldıztabya Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.379
+  },
+  "Gaziosmanpaşa__Pazariçi Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.269
+  },
+  "Gaziosmanpaşa__Karlıtepe Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.36
+  },
+  "Gaziosmanpaşa__Yenidoğan Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.388
+  },
+  "Gaziosmanpaşa__Sarıgöl Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.292
+  },
+  "Gaziosmanpaşa__Merkez Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.117
+  },
+  "Gaziosmanpaşa__Bağlarbaşı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.319
+  },
+  "Gaziosmanpaşa__Karadeniz Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.124
+  },
+  "Gaziosmanpaşa__Barbaros Hayrettin Paşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.153
+  },
+  "Gaziosmanpaşa__Yeni Mahalle Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.191
+  },
+  "Gaziosmanpaşa__Hürriyet Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.085
+  },
+  "Gaziosmanpaşa__Şemsipaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.18
+  },
+  "Gaziosmanpaşa__Karayolları Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.18
+  },
+  "Gaziosmanpaşa__Mevlana Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.141
+  },
+  "Gaziosmanpaşa__Fevzi Çakmak Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.326
+  },
+  "Gaziosmanpaşa__Kazım Karabekir Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.285
+  },
+  "Güngören__Haznedar Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.107
+  },
+  "Güngören__Abdurrahman Nafiz Gürman Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.116
+  },
+  "Güngören__Mehmet Nesih Özmen Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.191
+  },
+  "Güngören__Tozkoparan Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.23
+  },
+  "Güngören__Sanayi Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.193
+  },
+  "Güngören__Gençosman Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.228
+  },
+  "Güngören__Güven Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.107
+  },
+  "Güngören__Mareşal Çakmak Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.13
+  },
+  "Güngören__Akıncılar Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.086
+  },
+  "Güngören__Güneştepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.07
+  },
+  "Güngören__Merkez Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.121
+  },
+  "Kadıköy__Kozyatağı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.158
+  },
+  "Kadıköy__Bostancı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.138
+  },
+  "Kadıköy__Suadiye Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.162
+  },
+  "Kadıköy__Rasimpaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.177
+  },
+  "Kadıköy__Osmanağa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.081
+  },
+  "Kadıköy__Caferağa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.11
+  },
+  "Kadıköy__Koşuyolu Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.22
+  },
+  "Kadıköy__Hasanpaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.132
+  },
+  "Kadıköy__Acıbadem Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.11
+  },
+  "Kadıköy__Zühtüpaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.147
+  },
+  "Kadıköy__Eğitim Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.152
+  },
+  "Kadıköy__Fikirtepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.092
+  },
+  "Kadıköy__Feneryolu Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.173
+  },
+  "Kadıköy__Fenerbahçe Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.286
+  },
+  "Kadıköy__Dumlupınar Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.12
+  },
+  "Kadıköy__Göztepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.159
+  },
+  "Kadıköy__Merdivenköy Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.228
+  },
+  "Kadıköy__Caddebostan Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.235
+  },
+  "Kadıköy__Sahrayıcedit Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.24
+  },
+  "Kadıköy__19 Mayıs Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.189
+  },
+  "Kadıköy__Erenköy Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.133
+  },
+  "Kartal__Orhantepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.206
+  },
+  "Kartal__Kordonboyu Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.233
+  },
+  "Kartal__Atalar Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.225
+  },
+  "Kartal__Cevizli Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.183
+  },
+  "Kartal__Yakacık Çarşı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.31
+  },
+  "Kartal__Petrol İş Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.167
+  },
+  "Kartal__Esentepe Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.269
+  },
+  "Kartal__Yukarı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.199
+  },
+  "Kartal__Karlıktepe Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.286
+  },
+  "Kartal__Çavuşoğlu Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.167
+  },
+  "Kartal__Yunus Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.343
+  },
+  "Kartal__Topselvi Mahalesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.37
+  },
+  "Kartal__Yalı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.269
+  },
+  "Kartal__Cumhuriyet Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.215
+  },
+  "Kartal__Orta Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.317
+  },
+  "Kartal__Soğanlık Yeni Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.18
+  },
+  "Kartal__Gümüşpınar Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.461
+  },
+  "Kartal__Hürriyet Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.425
+  },
+  "Kartal__Uğur Mumcu Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.469
+  },
+  "Kartal__Yakacık Yeni Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.28
+  },
+  "Kâğıthane__Çağlayan Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.164
+  },
+  "Kâğıthane__Yeşilce Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.146
+  },
+  "Kâğıthane__Mehmet Akif Ersoy Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.28
+  },
+  "Kâğıthane__Talatpaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.157
+  },
+  "Kâğıthane__Merkez Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.155
+  },
+  "Kâğıthane__Gürsel Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.148
+  },
+  "Kâğıthane__Nurtepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.222
+  },
+  "Kâğıthane__Hamidiye Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.435
+  },
+  "Kâğıthane__Seyrantepe Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.307
+  },
+  "Kâğıthane__Sultan Selim Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.262
+  },
+  "Kâğıthane__Şirintepe Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.435
+  },
+  "Kâğıthane__Emniyetevleri Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.124
+  },
+  "Kâğıthane__Çeliktepe Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.273
+  },
+  "Kâğıthane__Ortabayır Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.29
+  },
+  "Kâğıthane__Telsizler Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.427
+  },
+  "Kâğıthane__Gültepe Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.393
+  },
+  "Kâğıthane__Harmantepe Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.491
+  },
+  "Kâğıthane__Yahya Kemal Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.403
+  },
+  "Kâğıthane__Hürriyet Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.266
+  },
+  "Küçükçekmece__Fevzi Çakmak Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.347
+  },
+  "Küçükçekmece__Cennet Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.132
+  },
+  "Küçükçekmece__Yeni Mahalle Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.207
+  },
+  "Küçükçekmece__Yeşilova Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.181
+  },
+  "Küçükçekmece__Gültepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.096
+  },
+  "Küçükçekmece__Beşyol Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.138
+  },
+  "Küçükçekmece__Kartaltepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.178
+  },
+  "Küçükçekmece__Kemalpaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.22
+  },
+  "Küçükçekmece__Sultan Murat Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.357
+  },
+  "Küçükçekmece__Cumhuriyet Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.204
+  },
+  "Küçükçekmece__Tevfikbey Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.405
+  },
+  "Küçükçekmece__Kanarya Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.224
+  },
+  "Küçükçekmece__Söğütlü Çeşme Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.449
+  },
+  "Küçükçekmece__İnönü Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.322
+  },
+  "Küçükçekmece__İstasyon Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.219
+  },
+  "Küçükçekmece__Halkalı Merkez Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.353
+  },
+  "Küçükçekmece__Yarımburgaz Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.221
+  },
+  "Küçükçekmece__Fatih Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.147
+  },
+  "Küçükçekmece__Atakent Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.317
+  },
+  "Küçükçekmece__Atatürk Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.142
+  },
+  "Küçükçekmece__Mehmet Akif Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.187
+  },
+  "Maltepe__Altıntepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.206
+  },
+  "Maltepe__Fındıklı Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.466
+  },
+  "Maltepe__Küçükyalı Merkez Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.127
+  },
+  "Maltepe__Aydınevler Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.278
+  },
+  "Maltepe__Başıbüyük Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.339
+  },
+  "Maltepe__Büyükbakkalköy Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.307
+  },
+  "Maltepe__Çınar Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.191
+  },
+  "Maltepe__İdealtepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.187
+  },
+  "Maltepe__Yalı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.236
+  },
+  "Maltepe__Feyzullah Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.125
+  },
+  "Maltepe__Altayçeşme Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.209
+  },
+  "Maltepe__Girne Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.237
+  },
+  "Maltepe__Zümrütevler Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.339
+  },
+  "Maltepe__Bağlarbaşı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.15
+  },
+  "Maltepe__Gülensu Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.44
+  },
+  "Maltepe__Cevizli Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.152
+  },
+  "Maltepe__Esenkent Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.303
+  },
+  "Maltepe__Gülsuyu Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.202
+  },
+  "Pendik__Ramazanoğlu Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.323
+  },
+  "Pendik__Çınardere Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.347
+  },
+  "Pendik__Göçbeyli Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Pendik__Ahmet Yesevi Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.447
+  },
+  "Pendik__Fatih Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.48
+  },
+  "Pendik__Esenyalı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.286
+  },
+  "Pendik__Orhangazi Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.424
+  },
+  "Pendik__Güzelyalı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.152
+  },
+  "Pendik__Kaynarca Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.216
+  },
+  "Pendik__Doğu Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.182
+  },
+  "Pendik__Batı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.22
+  },
+  "Pendik__Yeşilbağlar Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.232
+  },
+  "Pendik__Sapan Bağları Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.303
+  },
+  "Pendik__Yeni Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.144
+  },
+  "Pendik__Bahçelievler Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.182
+  },
+  "Pendik__Çamçeşme Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.441
+  },
+  "Pendik__Kavakpınar Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.425
+  },
+  "Pendik__Esenler Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.252
+  },
+  "Pendik__Fevzi Çakmak Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.186
+  },
+  "Pendik__Dumlupınar Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.231
+  },
+  "Pendik__Sanayi Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.308
+  },
+  "Pendik__Güllü Bağlar Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.208
+  },
+  "Pendik__Şeyhli Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.221
+  },
+  "Pendik__Orta Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.188
+  },
+  "Pendik__Velibaba Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.423
+  },
+  "Pendik__Ertuğrul Gazi Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.377
+  },
+  "Pendik__Yayalar Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.184
+  },
+  "Pendik__Sülüntepe Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.324
+  },
+  "Pendik__Çamlık Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.422
+  },
+  "Pendik__Yenişehir Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.242
+  },
+  "Pendik__Kurna Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.249
+  },
+  "Pendik__Harmandere Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.362
+  },
+  "Pendik__Kurtköy Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.18
+  },
+  "Pendik__Kurtdoğmuş Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.291
+  },
+  "Pendik__Emirli Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.152
+  },
+  "Pendik__Ballıca Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.03
+  },
+  "Sancaktepe__Paşaköy Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Sancaktepe__Fatih Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.51
+  },
+  "Sancaktepe__Akpınar Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.389
+  },
+  "Sancaktepe__Emek Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.376
+  },
+  "Sancaktepe__Meclis Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.103
+  },
+  "Sancaktepe__Veysel Karani Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.325
+  },
+  "Sancaktepe__Sarıgazi Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.155
+  },
+  "Sancaktepe__İnönü Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.124
+  },
+  "Sancaktepe__Kemal Türkler Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.155
+  },
+  "Sancaktepe__Atatürk Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.311
+  },
+  "Sancaktepe__Eyüp Sultan Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.349
+  },
+  "Sancaktepe__Osmangazi Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.362
+  },
+  "Sancaktepe__Yenidoğan Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.487
+  },
+  "Sancaktepe__Yunus Emre Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.582
+  },
+  "Sancaktepe__Hilal Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.537
+  },
+  "Sancaktepe__Safa Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.582
+  },
+  "Sancaktepe__Mevlana Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.534
+  },
+  "Sancaktepe__Abdurrahmangazi Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.273
+  },
+  "Sancaktepe__Merve Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.503
+  },
+  "Sarıyer__Rumelihisarı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.147
+  },
+  "Sarıyer__Baltalimanı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.391
+  },
+  "Sarıyer__Fatih Sultan Mehmet Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.44
+  },
+  "Sarıyer__Emirgan Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.431
+  },
+  "Sarıyer__Reşitpaşa Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.289
+  },
+  "Sarıyer__Kısırkaya Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.048
+  },
+  "Sarıyer__Gümüşdere Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.319
+  },
+  "Sarıyer__Maden Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.384
+  },
+  "Sarıyer__Huzur Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.196
+  },
+  "Sarıyer__Maslak Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.3
+  },
+  "Sarıyer__Ayazağa Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.35
+  },
+  "Sarıyer__Poligon Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.447
+  },
+  "Sarıyer__Pınar Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.319
+  },
+  "Sarıyer__Darüşşafaka Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.315
+  },
+  "Sarıyer__Çamlıtepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.152
+  },
+  "Sarıyer__Ferahevler Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.416
+  },
+  "Sarıyer__İstinye Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.41
+  },
+  "Sarıyer__PTT Evleri Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.337
+  },
+  "Sarıyer__Bahçeköy Kemer Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.311
+  },
+  "Sarıyer__Bahçeköy Merkez Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.044
+  },
+  "Sarıyer__Bahçeköy Yeni Mahalle": {
+    "grup": "Orta Dengeli",
+    "std": 0.399
+  },
+  "Sarıyer__Cumhuriyet Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.291
+  },
+  "Sarıyer__Kazım Karabekir Paşa Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.313
+  },
+  "Sarıyer__Tarabya Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.373
+  },
+  "Sarıyer__Kireçburnu Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.476
+  },
+  "Sarıyer__Yeniköy Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.38
+  },
+  "Sarıyer__Kocataş Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.328
+  },
+  "Sarıyer__Çayırbaşı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.43
+  },
+  "Sarıyer__Büyükdere Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.448
+  },
+  "Sarıyer__Yeni Mahalle": {
+    "grup": "Orta Dengeli",
+    "std": 0.422
+  },
+  "Sarıyer__Merkez Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.407
+  },
+  "Sarıyer__Uskumruköy Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.256
+  },
+  "Sarıyer__Zekeriyaköy Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.367
+  },
+  "Sarıyer__Kumköy (Kilyos) Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.428
+  },
+  "Sarıyer__Rumelikavağı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.326
+  },
+  "Sarıyer__Demirciköy Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.418
+  },
+  "Sarıyer__Garipçe Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.272
+  },
+  "Sarıyer__Rumelifeneri Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.309
+  },
+  "Silivri__Gümüşyaka Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.133
+  },
+  "Silivri__Selimpaşa Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.337
+  },
+  "Silivri__Ortaköy Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.325
+  },
+  "Silivri__Kavaklı Hürriyet Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.227
+  },
+  "Silivri__Kavaklı İstiklal Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.311
+  },
+  "Silivri__Cumhuriyet Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.402
+  },
+  "Silivri__Gazitepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Silivri__Kadıköy Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Silivri__Alipaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.111
+  },
+  "Silivri__Yeni Mahalle": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.19
+  },
+  "Silivri__Mimar Sinan Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.391
+  },
+  "Silivri__Piri Mehmet Paşa Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.486
+  },
+  "Silivri__Alibey Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.478
+  },
+  "Silivri__Fatih Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.442
+  },
+  "Silivri__Fener Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Silivri__Küçük Kılıçlı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.372
+  },
+  "Silivri__Akören Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Silivri__Bekirli Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Silivri__Semizkumlar Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.38
+  },
+  "Silivri__Danamandıra Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.068
+  },
+  "Silivri__Sayalar Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Silivri__Değirmenköy Fevzipaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.131
+  },
+  "Silivri__Yolçatı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Silivri__Çeltik Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.17
+  },
+  "Silivri__Değirmenköy İsmetpaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Silivri__Çanta Balaban Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Silivri__Çayırdere Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Silivri__Büyük Çavuşlu Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Silivri__Büyük Sinekli Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Silivri__Küçük Sinekli Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Silivri__Beyciler Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.126
+  },
+  "Silivri__Büyük Kılıçlı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.033
+  },
+  "Silivri__Seymen Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Silivri__Çanta Sancaktepe Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.372
+  },
+  "Silivri__Kurfallı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Sultanbeyli__Necip Fazıl Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.344
+  },
+  "Sultanbeyli__Orhangazi Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.465
+  },
+  "Sultanbeyli__Yavuz Selim Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.411
+  },
+  "Sultanbeyli__Fatih Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.391
+  },
+  "Sultanbeyli__Mehmet Akif Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.259
+  },
+  "Sultanbeyli__Abdurrahmangazi Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.302
+  },
+  "Sultanbeyli__Hasanpaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.173
+  },
+  "Sultanbeyli__Akşemsettin Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.456
+  },
+  "Sultanbeyli__Mecidiye Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.433
+  },
+  "Sultanbeyli__Turgut Reis Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.397
+  },
+  "Sultanbeyli__Adil Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.448
+  },
+  "Sultanbeyli__Battalgazi Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.439
+  },
+  "Sultanbeyli__Mimar Sinan Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.481
+  },
+  "Sultanbeyli__Ahmet Yesevi Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.274
+  },
+  "Sultanbeyli__Hamidiye Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.458
+  },
+  "Sultangazi__Zübeyde Hanım Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.349
+  },
+  "Sultangazi__Gazi Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.459
+  },
+  "Sultangazi__Yunus Emre Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.414
+  },
+  "Sultangazi__75. Yıl Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.402
+  },
+  "Sultangazi__Cumhuriyet Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.185
+  },
+  "Sultangazi__Esentepe Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.458
+  },
+  "Sultangazi__50. Yıl Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.154
+  },
+  "Sultangazi__Uğur Mumcu Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.187
+  },
+  "Sultangazi__Sultançiftliği Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.085
+  },
+  "Sultangazi__İsmetpaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.088
+  },
+  "Sultangazi__Cebeci Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.332
+  },
+  "Sultangazi__Eski Habipler Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.462
+  },
+  "Sultangazi__Yayla Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.518
+  },
+  "Sultangazi__Habibler Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.346
+  },
+  "Tuzla__Aydınlı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.221
+  },
+  "Tuzla__Mescit Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Tuzla__Orhanlı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.387
+  },
+  "Tuzla__Anadolu Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.391
+  },
+  "Tuzla__Fatih Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.434
+  },
+  "Tuzla__Tepeören Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.304
+  },
+  "Tuzla__Orta Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.305
+  },
+  "Tuzla__Akfırat Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.284
+  },
+  "Tuzla__Şifa Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.601
+  },
+  "Tuzla__Mimar Sinan Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.581
+  },
+  "Tuzla__İstasyon Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Tuzla__Cami Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.442
+  },
+  "Tuzla__Yayla Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.398
+  },
+  "Tuzla__Postane Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.421
+  },
+  "Tuzla__Evliya Çelebi Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.353
+  },
+  "Tuzla__İçmeler Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.099
+  },
+  "Tuzla__Aydıntepe Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.395
+  },
+  "Zeytinburnu__Maltepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.128
+  },
+  "Zeytinburnu__Merkezefendi Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.113
+  },
+  "Zeytinburnu__Seyitnizam Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.11
+  },
+  "Zeytinburnu__Telsiz Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.171
+  },
+  "Zeytinburnu__Beştelsiz Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.15
+  },
+  "Zeytinburnu__Çırpıcı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.125
+  },
+  "Zeytinburnu__Kazlıçeşme Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.155
+  },
+  "Zeytinburnu__Yenidoğan Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.108
+  },
+  "Zeytinburnu__Gökalp Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.232
+  },
+  "Zeytinburnu__Nuripaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.117
+  },
+  "Zeytinburnu__Yeşiltepe Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.272
+  },
+  "Zeytinburnu__Sümer Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.353
+  },
+  "Zeytinburnu__Veliefendi Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.257
+  },
+  "Çatalca__Muratbey Merkez Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.028
+  },
+  "Çatalca__Bahşayiş Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.163
+  },
+  "Çatalca__Nakkaş Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Çatalca__Ferhatpaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.065
+  },
+  "Çatalca__Kaleiçi Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.188
+  },
+  "Çatalca__İzzettin Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.132
+  },
+  "Çatalca__Çakıl Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.004
+  },
+  "Çatalca__Ovayenice Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Çatalca__Elbasan Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Çatalca__İnceğiz Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.197
+  },
+  "Çatalca__Gökçeali Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.266
+  },
+  "Çatalca__Kabakça Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.247
+  },
+  "Çatalca__Akalan Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.067
+  },
+  "Çatalca__Subaşı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.139
+  },
+  "Çatalca__Oklalı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.251
+  },
+  "Çatalca__Kestanelik Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.258
+  },
+  "Çatalca__Örcünlü Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.04
+  },
+  "Çatalca__Kızılcaali Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Çatalca__Çanakça Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.176
+  },
+  "Çatalca__İhsaniye Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Çatalca__Dağyenice Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.298
+  },
+  "Çatalca__Yazlık Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.15
+  },
+  "Çatalca__Kalfa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.133
+  },
+  "Çatalca__Örencik Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.163
+  },
+  "Çatalca__Celepköy Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.03
+  },
+  "Çatalca__Başak Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.101
+  },
+  "Çatalca__Gümüşpınar Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Çatalca__Hisarbeyli Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.269
+  },
+  "Çatalca__Belgrat Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Çatalca__Çiftlikköy": {
+    "grup": "Orta Dengeli",
+    "std": 0.27
+  },
+  "Çatalca__Ormanlı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.076
+  },
+  "Çatalca__Karamandere Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Çatalca__Aydınlar Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Çatalca__Yaylacık Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.223
+  },
+  "Çatalca__Karacaköy Merkez Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Çatalca__Hallaçlı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Çatalca__Fatih Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Çatalca__Yalıköy Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Çatalca__Atatürk Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Çekmeköy__Taşdelen Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.318
+  },
+  "Çekmeköy__Mehmet Akif Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.175
+  },
+  "Çekmeköy__Çamlık Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.185
+  },
+  "Çekmeköy__Hamidiye Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.424
+  },
+  "Çekmeköy__Mimar Sinan Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.44
+  },
+  "Çekmeköy__Merkez Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.35
+  },
+  "Çekmeköy__Kirazlıdere Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.264
+  },
+  "Çekmeköy__Aydınlar Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.433
+  },
+  "Çekmeköy__Soğukpınar Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.434
+  },
+  "Çekmeköy__Cumhuriyet Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.454
+  },
+  "Çekmeköy__Güngören Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.374
+  },
+  "Çekmeköy__Sultançiftliği Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.326
+  },
+  "Çekmeköy__Ekşioğlu Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.393
+  },
+  "Çekmeköy__Alemdağ Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.229
+  },
+  "Çekmeköy__Çatalmeşe Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.299
+  },
+  "Çekmeköy__Reşadiye Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.253
+  },
+  "Çekmeköy__Nişantepe Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.305
+  },
+  "Çekmeköy__Hüseyinli Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.179
+  },
+  "Çekmeköy__Sırapınar Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.224
+  },
+  "Çekmeköy__Koçullu Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Çekmeköy__Ömerli Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Ümraniye__Şerifali Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.174
+  },
+  "Ümraniye__Yukarı Dudullu Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.095
+  },
+  "Ümraniye__Esenşehir Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.133
+  },
+  "Ümraniye__Madenler Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.147
+  },
+  "Ümraniye__Esenkent Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.414
+  },
+  "Ümraniye__Necip Fazıl Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.173
+  },
+  "Ümraniye__Aşağı Dudullu Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.201
+  },
+  "Ümraniye__Huzur Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.27
+  },
+  "Ümraniye__Adem Yavuz Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.162
+  },
+  "Ümraniye__Parseller Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.334
+  },
+  "Ümraniye__Hekimbaşı Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.461
+  },
+  "Ümraniye__Topağacı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.416
+  },
+  "Ümraniye__Kazım Karabekir Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.231
+  },
+  "Ümraniye__İnkılap Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.386
+  },
+  "Ümraniye__Dumlupınar Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.37
+  },
+  "Ümraniye__Elmalıkent Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.231
+  },
+  "Ümraniye__Tantavi Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.236
+  },
+  "Ümraniye__Atatürk Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.116
+  },
+  "Ümraniye__Yamanevler Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.139
+  },
+  "Ümraniye__Namık Kemal Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.188
+  },
+  "Ümraniye__Fatih Sultan Mehmet Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.337
+  },
+  "Ümraniye__Esenevler Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.398
+  },
+  "Ümraniye__İstiklal Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.289
+  },
+  "Ümraniye__Atakent Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.333
+  },
+  "Ümraniye__Finanskent Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.314
+  },
+  "Ümraniye__Armağanevler Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.267
+  },
+  "Ümraniye__Site Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.416
+  },
+  "Ümraniye__Çamlık Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.433
+  },
+  "Ümraniye__Tatlısu Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.479
+  },
+  "Ümraniye__Çakmak Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.259
+  },
+  "Ümraniye__Tepeüstü Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.118
+  },
+  "Ümraniye__Ihlamurkuyu Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.155
+  },
+  "Ümraniye__Mehmet Akif Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.354
+  },
+  "Ümraniye__Altınşehir Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.161
+  },
+  "Ümraniye__Cemil Meriç Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.34
+  },
+  "Ümraniye__Dudullu OSB Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.402
+  },
+  "Üsküdar__Cumhuriyet Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.176
+  },
+  "Üsküdar__Ünalan Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.212
+  },
+  "Üsküdar__Bulgurlu Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.149
+  },
+  "Üsküdar__Kısıklı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.159
+  },
+  "Üsküdar__Selimiye Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.379
+  },
+  "Üsküdar__Salacak Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.303
+  },
+  "Üsküdar__Aziz Mahmut Hüdayi Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.137
+  },
+  "Üsküdar__Ahmediye Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.254
+  },
+  "Üsküdar__Mimar Sinan Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.118
+  },
+  "Üsküdar__Sultantepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.103
+  },
+  "Üsküdar__Zeynep Kamil Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.41
+  },
+  "Üsküdar__Barbaros Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.278
+  },
+  "Üsküdar__Valide-i Atik Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.211
+  },
+  "Üsküdar__Muratreis Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.182
+  },
+  "Üsküdar__Selami Ali Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.093
+  },
+  "Üsküdar__Kuzguncuk Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.19
+  },
+  "Üsküdar__Kandilli Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.424
+  },
+  "Üsküdar__İcadiye Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.13
+  },
+  "Üsküdar__Beylerbeyi Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.352
+  },
+  "Üsküdar__Çengelköy Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.421
+  },
+  "Üsküdar__Küçük Çamlıca Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.124
+  },
+  "Üsküdar__Burhaniye Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.144
+  },
+  "Üsküdar__Kuleli Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.391
+  },
+  "Üsküdar__Acıbadem Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.198
+  },
+  "Üsküdar__Altunizade Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.166
+  },
+  "Üsküdar__Küplüce Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.283
+  },
+  "Üsküdar__Kirazlıtepe Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.462
+  },
+  "Üsküdar__Ferah Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.37
+  },
+  "Üsküdar__Mehmet Akif Ersoy Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.443
+  },
+  "Üsküdar__Küçüksu Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.446
+  },
+  "Üsküdar__Güzeltepe Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.418
+  },
+  "Üsküdar__Bahçelievler Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.422
+  },
+  "Üsküdar__Yavuztürk Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.363
+  },
+  "Şile__Kadıköy Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.402
+  },
+  "Şile__Çelebi Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.031
+  },
+  "Şile__Bucaklı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.349
+  },
+  "Şile__Geredeli Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.341
+  },
+  "Şile__Göçe Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.498
+  },
+  "Şile__Ağva Merkez Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.189
+  },
+  "Şile__Kurfallı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.4
+  },
+  "Şile__İsaköy Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.422
+  },
+  "Şile__Soğullu Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Şile__Kalem Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Şile__Çataklı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Şile__Göksu Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.004
+  },
+  "Şile__Gökmaşlı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.155
+  },
+  "Şile__Şuayipli Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.364
+  },
+  "Şile__Hacıllı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Şile__Bozgoca Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.365
+  },
+  "Şile__Karacaköy Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.311
+  },
+  "Şile__İmrenli Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.348
+  },
+  "Şile__Sortullu Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Şile__Karabeyli Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.286
+  },
+  "Şile__Akçakese Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.233
+  },
+  "Şile__Kabakoz Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.274
+  },
+  "Şile__Balibey Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.256
+  },
+  "Şile__Hacı Kasım Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.073
+  },
+  "Şile__Çavuş Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.229
+  },
+  "Şile__İmrendere Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.155
+  },
+  "Şile__Ağaçdere Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Şile__Osmanköy Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.098
+  },
+  "Şile__Yeniköy Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.095
+  },
+  "Şile__Yaylalı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.24
+  },
+  "Şile__Çayırbaşı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.384
+  },
+  "Şile__Kumbaba Mahallesi": {
+    "grup": "Tek Boyutlu (Dengesiz)",
+    "std": 0.462
+  },
+  "Şile__Ahmetli Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.391
+  },
+  "Şile__Meşrutiyet Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.356
+  },
+  "Şile__Çengilli Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.071
+  },
+  "Şile__Hasanlı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.27
+  },
+  "Şile__Yazımanayır Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.149
+  },
+  "Şile__Teke Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Şile__Yaka Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Şile__Değirmen Çayırı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.344
+  },
+  "Şile__Darlık Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Şile__Oruçoğlu Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Şile__Ulupelit Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.044
+  },
+  "Şile__Karamandere Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.019
+  },
+  "Şile__Ovacık Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.234
+  },
+  "Şile__Korucu Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.117
+  },
+  "Şile__Satmazlı Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.252
+  },
+  "Şile__Erenler Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Şile__Karakiraz Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Şile__Kurna Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.124
+  },
+  "Şile__Kızılcaköy Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Şile__Sofular Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.303
+  },
+  "Şile__Alacalı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.111
+  },
+  "Şile__Doğancılı Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Şile__Avcıkoru Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Şile__Yeşilvadi Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.116
+  },
+  "Şile__Bıçkıdere Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.231
+  },
+  "Şile__Kervansaray Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Şile__Esenceli Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Şile__Kömürlük Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.212
+  },
+  "Şile__Üvezli Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.382
+  },
+  "Şile__Sahilköy Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.0
+  },
+  "Şişli__Harbiye Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.331
+  },
+  "Şişli__İnönü Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.241
+  },
+  "Şişli__Ergenekon Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.228
+  },
+  "Şişli__Eskişehir Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.313
+  },
+  "Şişli__Bozkurt Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.168
+  },
+  "Şişli__Feriköy Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.294
+  },
+  "Şişli__Mahmut Şevket Paşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.228
+  },
+  "Şişli__Halil Rıfat Paşa Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.351
+  },
+  "Şişli__Kaptanpaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.155
+  },
+  "Şişli__Halide Edip Adıvar Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.192
+  },
+  "Şişli__Paşa Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.437
+  },
+  "Şişli__Duatepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.212
+  },
+  "Şişli__Yayla Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.389
+  },
+  "Şişli__İzzetpaşa Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.133
+  },
+  "Şişli__Merkez Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.129
+  },
+  "Şişli__Cumhuriyet Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.178
+  },
+  "Şişli__19 Mayıs Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.17
+  },
+  "Şişli__Halaskargazi Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.127
+  },
+  "Şişli__Meşrutiyet Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.164
+  },
+  "Şişli__Teşvikiye Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.25
+  },
+  "Şişli__Fulya Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.119
+  },
+  "Şişli__Esentepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.086
+  },
+  "Şişli__Mecidiyeköy Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.18
+  },
+  "Şişli__Gülbahar Mahallesi": {
+    "grup": "Orta Dengeli",
+    "std": 0.315
+  },
+  "Şişli__Kuştepe Mahallesi": {
+    "grup": "Dengeli Gelişmiş",
+    "std": 0.122
+  }
+}

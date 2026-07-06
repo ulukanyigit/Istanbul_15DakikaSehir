@@ -1,0 +1,208 @@
+{
+  "kirmizi_mahalle_yuzde": 34.0,
+  "kirmizi_nufus_yuzde": 14.5,
+  "en_iyi_20": [
+    {
+      "mahalle": "Balabanağa Mahallesi",
+      "ilce": "Fatih",
+      "puan": 94.8
+    },
+    {
+      "mahalle": "Hacımimi Mahallesi",
+      "ilce": "Beyoğlu",
+      "puan": 93.6
+    },
+    {
+      "mahalle": "Asmalı Mescit Mahallesi",
+      "ilce": "Beyoğlu",
+      "puan": 91.2
+    },
+    {
+      "mahalle": "Pürtelaş Hasan Efendi Mahallesi",
+      "ilce": "Beyoğlu",
+      "puan": 91.0
+    },
+    {
+      "mahalle": "Alemdar Mahallesi",
+      "ilce": "Fatih",
+      "puan": 90.5
+    },
+    {
+      "mahalle": "Molla Gürani Mahallesi",
+      "ilce": "Fatih",
+      "puan": 90.4
+    },
+    {
+      "mahalle": "Katip Mustafa Çelebi Mahallesi",
+      "ilce": "Beyoğlu",
+      "puan": 90.1
+    },
+    {
+      "mahalle": "Akşemsettin Mahallesi",
+      "ilce": "Fatih",
+      "puan": 89.9
+    },
+    {
+      "mahalle": "Hüseyinağa Mahallesi",
+      "ilce": "Beyoğlu",
+      "puan": 89.5
+    },
+    {
+      "mahalle": "Yavuz Sultan Selim Mahallesi",
+      "ilce": "Fatih",
+      "puan": 89.5
+    },
+    {
+      "mahalle": "Evliya Çelebi Mahallesi",
+      "ilce": "Beyoğlu",
+      "puan": 89.1
+    },
+    {
+      "mahalle": "Müeyyedzade Mahallesi",
+      "ilce": "Beyoğlu",
+      "puan": 87.9
+    },
+    {
+      "mahalle": "Şahkulu Mahallesi",
+      "ilce": "Beyoğlu",
+      "puan": 87.9
+    },
+    {
+      "mahalle": "Hobyar Mahallesi",
+      "ilce": "Fatih",
+      "puan": 87.8
+    },
+    {
+      "mahalle": "Halaskargazi Mahallesi",
+      "ilce": "Şişli",
+      "puan": 87.6
+    },
+    {
+      "mahalle": "Yenimahalle Mahallesi",
+      "ilce": "Bakırköy",
+      "puan": 87.5
+    },
+    {
+      "mahalle": "Kemalpaşa Mahallesi",
+      "ilce": "Fatih",
+      "puan": 87.5
+    },
+    {
+      "mahalle": "Rüstempaşa Mahallesi",
+      "ilce": "Fatih",
+      "puan": 87.4
+    },
+    {
+      "mahalle": "Binbirdirek Mahallesi",
+      "ilce": "Fatih",
+      "puan": 87.4
+    },
+    {
+      "mahalle": "Emin Sinan Mahallesi",
+      "ilce": "Fatih",
+      "puan": 87.3
+    }
+  ],
+  "en_kotu_20": [
+    {
+      "mahalle": "Sahilköy Mahallesi",
+      "ilce": "Şile",
+      "puan": 0.0
+    },
+    {
+      "mahalle": "Esenceli Mahallesi",
+      "ilce": "Şile",
+      "puan": 0.0
+    },
+    {
+      "mahalle": "Kervansaray Mahallesi",
+      "ilce": "Şile",
+      "puan": 0.0
+    },
+    {
+      "mahalle": "Yeşilvadi Mahallesi",
+      "ilce": "Şile",
+      "puan": 0.0
+    },
+    {
+      "mahalle": "Avcıkoru Mahallesi",
+      "ilce": "Şile",
+      "puan": 0.0
+    },
+    {
+      "mahalle": "Doğancılı Mahallesi",
+      "ilce": "Şile",
+      "puan": 0.0
+    },
+    {
+      "mahalle": "Alacalı Mahallesi",
+      "ilce": "Şile",
+      "puan": 0.0
+    },
+    {
+      "mahalle": "Kızılcaköy Mahallesi",
+      "ilce": "Şile",
+      "puan": 0.0
+    },
+    {
+      "mahalle": "Kurna Mahallesi",
+      "ilce": "Şile",
+      "puan": 0.0
+    },
+    {
+      "mahalle": "Karakiraz Mahallesi",
+      "ilce": "Şile",
+      "puan": 0.0
+    },
+    {
+      "mahalle": "Erenler Mahallesi",
+      "ilce": "Şile",
+      "puan": 0.0
+    },
+    {
+      "mahalle": "Korucu Mahallesi",
+      "ilce": "Şile",
+      "puan": 0.0
+    },
+    {
+      "mahalle": "Karamandere Mahallesi",
+      "ilce": "Şile",
+      "puan": 0.0
+    },
+    {
+      "mahalle": "Ulupelit Mahallesi",
+      "ilce": "Şile",
+      "puan": 0.0
+    },
+    {
+      "mahalle": "Oruçoğlu Mahallesi",
+      "ilce": "Şile",
+      "puan": 0.0
+    },
+    {
+      "mahalle": "Darlık Mahallesi",
+      "ilce": "Şile",
+      "puan": 0.0
+    },
+    {
+      "mahalle": "Yaka Mahallesi",
+      "ilce": "Şile",
+      "puan": 0.0
+    },
+    {
+      "mahalle": "Teke Mahallesi",
+      "ilce": "Şile",
+      "puan": 0.0
+    },
+    {
+      "mahalle": "Yazımanayır Mahallesi",
+      "ilce": "Şile",
+      "puan": 0.0
+    },
+    {
+      "mahalle": "Çengilli Mahallesi",
+      "ilce": "Şile",
+      "puan": 0.0
+    }
+  ]
+}

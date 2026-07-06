@@ -1,0 +1,515 @@
+{
+  "Çağlayan Mahallesi": {
+    "ilce_adi": "Kâğıthane",
+    "avg_times": {
+      "poi_gida": 4.714560668145248,
+      "poi_saglik": 4.600590125641016,
+      "poi_egitim": 4.588360727287233,
+      "yuksek_kapasite": 8.975438217883058,
+      "poi_otobus_duragi": 1.8471405689533786,
+      "poi_yesil_alan": 4.441343293008413,
+      "poi_gunluk_hizmet": 10.576483525655567,
+      "poi_sosyal_kulturel": 4.941146513177821
+    },
+    "scores": {
+      "poi_gida": 76.42719665927376,
+      "poi_saglik": 76.99704937179493,
+      "poi_egitim": 77.05819636356384,
+      "yuksek_kapasite": 40.16374521411294,
+      "poi_otobus_duragi": 92.61143772418649,
+      "poi_yesil_alan": 82.23462682796635,
+      "poi_gunluk_hizmet": 57.69406589737773,
+      "poi_sosyal_kulturel": 80.23541394728872
+    },
+    "composite": 72.41863231460295,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.714560668145248
+  },
+  "Yeşilce Mahallesi": {
+    "ilce_adi": "Kâğıthane",
+    "avg_times": {
+      "poi_gida": 4.768649922120974,
+      "poi_saglik": 3.2117102692894313,
+      "poi_egitim": 5.200908098403936,
+      "yuksek_kapasite": 8.611668760234528,
+      "poi_otobus_duragi": 2.329026270931739,
+      "poi_yesil_alan": 7.89161090002299,
+      "poi_gunluk_hizmet": 9.570682952313168,
+      "poi_sosyal_kulturel": 6.704734960630892
+    },
+    "scores": {
+      "poi_gida": 76.15675038939513,
+      "poi_saglik": 83.94144865355284,
+      "poi_egitim": 73.99545950798031,
+      "yuksek_kapasite": 42.588874931769816,
+      "poi_otobus_duragi": 90.68389491627305,
+      "poi_yesil_alan": 68.43355639990804,
+      "poi_gunluk_hizmet": 61.71726819074732,
+      "poi_sosyal_kulturel": 73.18106015747642
+    },
+    "composite": 71.03040345893251,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.200908098403936
+  },
+  "Mehmet Akif Ersoy Mahallesi": {
+    "ilce_adi": "Kâğıthane",
+    "avg_times": {
+      "poi_gida": 13.948268432801882,
+      "poi_saglik": 10.073067228630117,
+      "poi_egitim": 11.394718080756098,
+      "yuksek_kapasite": 16.24031256944231,
+      "poi_otobus_duragi": 3.4591877192483715,
+      "poi_yesil_alan": 7.645709913535722,
+      "poi_gunluk_hizmet": 11.688804350368896,
+      "poi_sosyal_kulturel": 15.76556994576678
+    },
+    "scores": {
+      "poi_gida": 30.258657835990586,
+      "poi_saglik": 49.634663856849414,
+      "poi_egitim": 43.02640959621951,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 86.16324912300651,
+      "poi_yesil_alan": 69.41716034585713,
+      "poi_gunluk_hizmet": 53.24478259852441,
+      "poi_sosyal_kulturel": 36.93772021693288
+    },
+    "composite": 41.26302250051972,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 13.948268432801882
+  },
+  "Talatpaşa Mahallesi": {
+    "ilce_adi": "Kâğıthane",
+    "avg_times": {
+      "poi_gida": 6.375370011039734,
+      "poi_saglik": 8.651011137121746,
+      "poi_egitim": 6.864605062604425,
+      "yuksek_kapasite": 9.734870334045869,
+      "poi_otobus_duragi": 4.923896323588715,
+      "poi_yesil_alan": 5.253118810668339,
+      "poi_gunluk_hizmet": 13.56823359788299,
+      "poi_sosyal_kulturel": 11.113879228423672
+    },
+    "scores": {
+      "poi_gida": 68.12314994480133,
+      "poi_saglik": 56.744944314391276,
+      "poi_egitim": 65.67697468697787,
+      "yuksek_kapasite": 35.1008644396942,
+      "poi_otobus_duragi": 80.30441470564514,
+      "poi_yesil_alan": 78.98752475732664,
+      "poi_gunluk_hizmet": 45.727065608468045,
+      "poi_sosyal_kulturel": 55.544483086305306
+    },
+    "composite": 60.317727693487136,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 8.651011137121746
+  },
+  "Merkez Mahallesi": {
+    "ilce_adi": "Kâğıthane",
+    "avg_times": {
+      "poi_gida": 6.258912477635081,
+      "poi_saglik": 5.860951443965348,
+      "poi_egitim": 5.648156776297761,
+      "yuksek_kapasite": 9.618008731786972,
+      "poi_otobus_duragi": 3.895056807653535,
+      "poi_yesil_alan": 4.076509692782447,
+      "poi_gunluk_hizmet": 5.022357122430667,
+      "poi_sosyal_kulturel": 5.965968868468271
+    },
+    "scores": {
+      "poi_gida": 68.70543761182459,
+      "poi_saglik": 70.69524278017326,
+      "poi_egitim": 71.75921611851119,
+      "yuksek_kapasite": 35.87994178808685,
+      "poi_otobus_duragi": 84.41977276938586,
+      "poi_yesil_alan": 83.69396122887021,
+      "poi_gunluk_hizmet": 79.91057151027732,
+      "poi_sosyal_kulturel": 76.13612452612692
+    },
+    "composite": 68.88007667874447,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.258912477635081
+  },
+  "Gürsel Mahallesi": {
+    "ilce_adi": "Kâğıthane",
+    "avg_times": {
+      "poi_gida": 4.760823773440325,
+      "poi_saglik": 4.504099868704795,
+      "poi_egitim": 3.2240207275674018,
+      "yuksek_kapasite": 8.66623989852318,
+      "poi_otobus_duragi": 4.150078474303086,
+      "poi_yesil_alan": 4.760823773440325,
+      "poi_gunluk_hizmet": 10.081308453769283,
+      "poi_sosyal_kulturel": 4.428335553581221
+    },
+    "scores": {
+      "poi_gida": 76.19588113279838,
+      "poi_saglik": 77.47950065647602,
+      "poi_egitim": 83.879896362163,
+      "yuksek_kapasite": 42.2250673431788,
+      "poi_otobus_duragi": 83.39968610278765,
+      "poi_yesil_alan": 80.9567049062387,
+      "poi_gunluk_hizmet": 59.674766184922866,
+      "poi_sosyal_kulturel": 82.2866577856751
+    },
+    "composite": 73.28620539813285,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.760823773440325
+  },
+  "Nurtepe Mahallesi": {
+    "ilce_adi": "Kâğıthane",
+    "avg_times": {
+      "poi_gida": 6.874354371248836,
+      "poi_saglik": 5.419600192254206,
+      "poi_egitim": 4.746438631820172,
+      "yuksek_kapasite": 11.355792753682294,
+      "poi_otobus_duragi": 3.4772856496971296,
+      "poi_yesil_alan": 3.315190459603797,
+      "poi_gunluk_hizmet": 14.885822924730949,
+      "poi_sosyal_kulturel": 11.335717781587284
+    },
+    "scores": {
+      "poi_gida": 65.62822814375582,
+      "poi_saglik": 72.90199903872897,
+      "poi_egitim": 76.26780684089914,
+      "yuksek_kapasite": 24.29471497545137,
+      "poi_otobus_duragi": 86.09085740121148,
+      "poi_yesil_alan": 86.73923816158481,
+      "poi_gunluk_hizmet": 40.456708301076205,
+      "poi_sosyal_kulturel": 54.65712887365086
+    },
+    "composite": 63.51770631345248,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.874354371248836
+  },
+  "Hamidiye Mahallesi": {
+    "ilce_adi": "Kâğıthane",
+    "avg_times": {
+      "poi_gida": 6.39784581915211,
+      "poi_saglik": 15.248411497456983,
+      "poi_egitim": 9.803227123563309,
+      "yuksek_kapasite": 31.05597064548581,
+      "poi_otobus_duragi": 3.5751221337099994,
+      "poi_yesil_alan": 11.304450370193189,
+      "poi_gunluk_hizmet": 26.183889363807953,
+      "poi_sosyal_kulturel": 15.402912877202981
+    },
+    "scores": {
+      "poi_gida": 68.01077090423945,
+      "poi_saglik": 23.75794251271508,
+      "poi_egitim": 50.983864382183455,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 85.69951146516,
+      "poi_yesil_alan": 54.782198519227244,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 38.388348491188076
+    },
+    "composite": 40.01652909908738,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 15.248411497456983
+  },
+  "Seyrantepe Mahallesi": {
+    "ilce_adi": "Kâğıthane",
+    "avg_times": {
+      "poi_gida": 6.884404644960835,
+      "poi_saglik": 9.709951506222644,
+      "poi_egitim": 4.82159432462446,
+      "yuksek_kapasite": 15.832669773424758,
+      "poi_otobus_duragi": 2.450205549911073,
+      "poi_yesil_alan": 5.404271132066428,
+      "poi_gunluk_hizmet": 17.110704684654763,
+      "poi_sosyal_kulturel": 9.155894260933236
+    },
+    "scores": {
+      "poi_gida": 65.57797677519582,
+      "poi_saglik": 51.45024246888678,
+      "poi_egitim": 75.89202837687769,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 90.19917780035571,
+      "poi_yesil_alan": 78.3829154717343,
+      "poi_gunluk_hizmet": 31.55718126138095,
+      "poi_sosyal_kulturel": 63.376422956267064
+    },
+    "composite": 55.71580265009686,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.709951506222644
+  },
+  "Sultan Selim Mahallesi": {
+    "ilce_adi": "Kâğıthane",
+    "avg_times": {
+      "poi_gida": 6.38433601350318,
+      "poi_saglik": 1.736615078064299,
+      "poi_egitim": 5.144909923539137,
+      "yuksek_kapasite": 13.851389170595915,
+      "poi_otobus_duragi": 2.6750391371806854,
+      "poi_yesil_alan": 5.737781863391786,
+      "poi_gunluk_hizmet": 9.60520399455698,
+      "poi_sosyal_kulturel": 9.370235530457439
+    },
+    "scores": {
+      "poi_gida": 68.0783199324841,
+      "poi_saglik": 91.31692460967851,
+      "poi_egitim": 74.27545038230431,
+      "yuksek_kapasite": 7.657405529360561,
+      "poi_otobus_duragi": 89.29984345127725,
+      "poi_yesil_alan": 77.04887254643286,
+      "poi_gunluk_hizmet": 61.57918402177207,
+      "poi_sosyal_kulturel": 62.519057878170244
+    },
+    "composite": 65.45115358127485,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.38433601350318
+  },
+  "Şirintepe Mahallesi": {
+    "ilce_adi": "Kâğıthane",
+    "avg_times": {
+      "poi_gida": 1.9814299096522636,
+      "poi_saglik": 6.621029379625425,
+      "poi_egitim": 4.892562540011147,
+      "yuksek_kapasite": 20.860520946541282,
+      "poi_otobus_duragi": 0.7098507717710623,
+      "poi_yesil_alan": 5.296622166609988,
+      "poi_gunluk_hizmet": 14.026532944261852,
+      "poi_sosyal_kulturel": 14.512786496526603
+    },
+    "scores": {
+      "poi_gida": 90.09285045173868,
+      "poi_saglik": 66.89485310187287,
+      "poi_egitim": 75.53718729994426,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 97.16059691291575,
+      "poi_yesil_alan": 78.81351133356004,
+      "poi_gunluk_hizmet": 43.89386822295259,
+      "poi_sosyal_kulturel": 41.94885401389359
+    },
+    "composite": 61.381569169595444,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.621029379625425
+  },
+  "Emniyetevleri Mahallesi": {
+    "ilce_adi": "Kâğıthane",
+    "avg_times": {
+      "poi_gida": 1.451674041883049,
+      "poi_saglik": 1.6756495255620272,
+      "poi_egitim": 3.0794994203148516,
+      "yuksek_kapasite": 6.3406446484027015,
+      "poi_otobus_duragi": 1.636750944974457,
+      "poi_yesil_alan": 1.809728156781873,
+      "poi_gunluk_hizmet": 1.1128910980421427,
+      "poi_sosyal_kulturel": 2.7263348984146276
+    },
+    "scores": {
+      "poi_gida": 92.74162979058475,
+      "poi_saglik": 91.62175237218987,
+      "poi_egitim": 84.60250289842574,
+      "yuksek_kapasite": 57.72903567731532,
+      "poi_otobus_duragi": 93.45299622010216,
+      "poi_yesil_alan": 92.76108737287251,
+      "poi_gunluk_hizmet": 95.54843560783142,
+      "poi_sosyal_kulturel": 89.09466040634149
+    },
+    "composite": 85.97799167852418,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.0794994203148516
+  },
+  "Çeliktepe Mahallesi": {
+    "ilce_adi": "Kâğıthane",
+    "avg_times": {
+      "poi_gida": 1.0131295727149916,
+      "poi_saglik": 1.29425813410925,
+      "poi_egitim": 4.930104007988858,
+      "yuksek_kapasite": 12.907279714733805,
+      "poi_otobus_duragi": 1.9004974634602654,
+      "poi_yesil_alan": 1.9437471176433716,
+      "poi_gunluk_hizmet": 7.680066502181528,
+      "poi_sosyal_kulturel": 8.989566842957187
+    },
+    "scores": {
+      "poi_gida": 94.93435213642503,
+      "poi_saglik": 93.52870932945375,
+      "poi_egitim": 75.3494799600557,
+      "yuksek_kapasite": 13.951468568441294,
+      "poi_otobus_duragi": 92.39801014615894,
+      "poi_yesil_alan": 92.22501152942651,
+      "poi_gunluk_hizmet": 69.27973399127389,
+      "poi_sosyal_kulturel": 64.04173262817126
+    },
+    "composite": 74.49363046647083,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.930104007988858
+  },
+  "Ortabayır Mahallesi": {
+    "ilce_adi": "Kâğıthane",
+    "avg_times": {
+      "poi_gida": 1.5832519562526979,
+      "poi_saglik": 0.7465459610454581,
+      "poi_egitim": 1.7637219879698844,
+      "yuksek_kapasite": 13.289588367868589,
+      "poi_otobus_duragi": 1.2349465119682568,
+      "poi_yesil_alan": 1.0773572558501998,
+      "poi_gunluk_hizmet": 1.5330833350153517,
+      "poi_sosyal_kulturel": 3.6178666543242715
+    },
+    "scores": {
+      "poi_gida": 92.08374021873651,
+      "poi_saglik": 96.26727019477272,
+      "poi_egitim": 91.18139006015058,
+      "yuksek_kapasite": 11.402744214209404,
+      "poi_otobus_duragi": 95.06021395212697,
+      "poi_yesil_alan": 95.6905709765992,
+      "poi_gunluk_hizmet": 93.86766665993859,
+      "poi_sosyal_kulturel": 85.52853338270292
+    },
+    "composite": 80.56736861738943,
+    "grup_a": "15 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 1.7637219879698844
+  },
+  "Telsizler Mahallesi": {
+    "ilce_adi": "Kâğıthane",
+    "avg_times": {
+      "poi_gida": 0.7055502753547557,
+      "poi_saglik": 0.8084824777334076,
+      "poi_egitim": 0.17956784943946671,
+      "yuksek_kapasite": 19.29256684425947,
+      "poi_otobus_duragi": 1.425262028965163,
+      "poi_yesil_alan": 3.502757613987594,
+      "poi_gunluk_hizmet": 5.503477975848153,
+      "poi_sosyal_kulturel": 8.502014006043165
+    },
+    "scores": {
+      "poi_gida": 96.47224862322622,
+      "poi_saglik": 95.95758761133297,
+      "poi_egitim": 99.10216075280267,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 94.29895188413934,
+      "poi_yesil_alan": 85.98896954404962,
+      "poi_gunluk_hizmet": 77.98608809660739,
+      "poi_sosyal_kulturel": 65.99194397582734
+    },
+    "composite": 76.17549225578946,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 1.425262028965163
+  },
+  "Gültepe Mahallesi": {
+    "ilce_adi": "Kâğıthane",
+    "avg_times": {
+      "poi_gida": 5.707100046723097,
+      "poi_saglik": 2.0502048708745058,
+      "poi_egitim": 3.0049139567752396,
+      "yuksek_kapasite": 18.66677876320857,
+      "poi_otobus_duragi": 1.7045291712945596,
+      "poi_yesil_alan": 2.186497999994533,
+      "poi_gunluk_hizmet": 10.815912296795755,
+      "poi_sosyal_kulturel": 4.747293464036735
+    },
+    "scores": {
+      "poi_gida": 71.46449976638452,
+      "poi_saglik": 89.74897564562747,
+      "poi_egitim": 84.9754302161238,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 93.18188331482176,
+      "poi_yesil_alan": 91.25400800002187,
+      "poi_gunluk_hizmet": 56.73635081281698,
+      "poi_sosyal_kulturel": 81.01082614385307
+    },
+    "composite": 70.07728221905361,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.707100046723097
+  },
+  "Harmantepe Mahallesi": {
+    "ilce_adi": "Kâğıthane",
+    "avg_times": {
+      "poi_gida": 6.586900536007763,
+      "poi_saglik": 1.9300629567264191,
+      "poi_egitim": 1.4445653485301326,
+      "yuksek_kapasite": 22.409493995983944,
+      "poi_otobus_duragi": 1.710936222140479,
+      "poi_yesil_alan": 0.13624410935524245,
+      "poi_gunluk_hizmet": 13.87959552847589,
+      "poi_sosyal_kulturel": 9.922697189664332
+    },
+    "scores": {
+      "poi_gida": 67.06549731996118,
+      "poi_saglik": 90.3496852163679,
+      "poi_egitim": 92.77717325734933,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 93.15625511143809,
+      "poi_yesil_alan": 99.45502356257903,
+      "poi_gunluk_hizmet": 44.48161788609644,
+      "poi_sosyal_kulturel": 60.30921124134267
+    },
+    "composite": 68.37547999308215,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.586900536007763
+  },
+  "Yahya Kemal Mahallesi": {
+    "ilce_adi": "Kâğıthane",
+    "avg_times": {
+      "poi_gida": 10.781878944108266,
+      "poi_saglik": 4.534098800150734,
+      "poi_egitim": 1.3503801244300215,
+      "yuksek_kapasite": 17.707183239045467,
+      "poi_otobus_duragi": 1.7649947995978477,
+      "poi_yesil_alan": 0.8273722084905593,
+      "poi_gunluk_hizmet": 17.982732369285728,
+      "poi_sosyal_kulturel": 6.15813728744848
+    },
+    "scores": {
+      "poi_gida": 46.09060527945867,
+      "poi_saglik": 77.32950599924632,
+      "poi_egitim": 93.2480993778499,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 92.94002080160861,
+      "poi_yesil_alan": 96.69051116603777,
+      "poi_gunluk_hizmet": 28.069070522857086,
+      "poi_sosyal_kulturel": 75.36745085020608
+    },
+    "composite": 62.9315882771364,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 10.781878944108266
+  },
+  "Hürriyet Mahallesi": {
+    "ilce_adi": "Kâğıthane",
+    "avg_times": {
+      "poi_gida": 3.985220848688345,
+      "poi_saglik": 2.8777747445590065,
+      "poi_egitim": 1.4674321004967124,
+      "yuksek_kapasite": 12.616089838173053,
+      "poi_otobus_duragi": 2.1701912999614277,
+      "poi_yesil_alan": 2.6508258646141636,
+      "poi_gunluk_hizmet": 11.260555173207415,
+      "poi_sosyal_kulturel": 10.266842515195368
+    },
+    "scores": {
+      "poi_gida": 80.07389575655827,
+      "poi_saglik": 85.61112627720497,
+      "poi_egitim": 92.66283949751643,
+      "yuksek_kapasite": 15.892734412179642,
+      "poi_otobus_duragi": 91.31923480015429,
+      "poi_yesil_alan": 89.39669654154334,
+      "poi_gunluk_hizmet": 54.95777930717034,
+      "poi_sosyal_kulturel": 58.93262993921853
+    },
+    "composite": 71.1739124590561,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.985220848688345
+  }
+}

@@ -1,0 +1,947 @@
+{
+  "Gümüşyaka Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 41.2400081318588,
+      "poi_saglik": 102.26759152069,
+      "poi_egitim": 108.80693784115007,
+      "yuksek_kapasite": 402.6324810807641,
+      "poi_otobus_duragi": 28.094856469752763,
+      "poi_yesil_alan": 100.70197611012267,
+      "poi_gunluk_hizmet": 99.07705792307937,
+      "poi_sosyal_kulturel": 91.16915329093848
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 108.80693784115007
+  },
+  "Selimpaşa Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 20.09146754928083,
+      "poi_saglik": 22.995313635264942,
+      "poi_egitim": 18.31167835899042,
+      "yuksek_kapasite": 247.0486565239556,
+      "poi_otobus_duragi": 12.82574660379511,
+      "poi_yesil_alan": 35.35744907426598,
+      "poi_gunluk_hizmet": 38.821658384086135,
+      "poi_sosyal_kulturel": 28.964453669119706
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 8.4416082050479,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 48.69701358481956,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 4.0192298817454,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 22.995313635264942
+  },
+  "Ortaköy Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 68.52475811370019,
+      "poi_saglik": 22.925971202668766,
+      "poi_egitim": 50.015960122260985,
+      "yuksek_kapasite": 196.7058502791143,
+      "poi_otobus_duragi": 15.01640088377627,
+      "poi_yesil_alan": 85.85008769326198,
+      "poi_gunluk_hizmet": 82.1562237121652,
+      "poi_sosyal_kulturel": 77.33201245718358
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 39.93439646489492,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 2.396063787893695,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 68.52475811370019
+  },
+  "Kavaklı Hürriyet Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 68.78392718487063,
+      "poi_saglik": 29.734669775379054,
+      "poi_egitim": 26.04178772575676,
+      "yuksek_kapasite": 206.038170935271,
+      "poi_otobus_duragi": 21.439849372860856,
+      "poi_yesil_alan": 70.66634173032674,
+      "poi_gunluk_hizmet": 85.16602224150213,
+      "poi_sosyal_kulturel": 64.71457217751922
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 14.240602508556577,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.8544361505133946,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 68.78392718487063
+  },
+  "Kavaklı İstiklal Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 57.702857323866354,
+      "poi_saglik": 24.626879469266175,
+      "poi_egitim": 21.32257809690039,
+      "yuksek_kapasite": 216.07884249211213,
+      "poi_otobus_duragi": 16.31838604046338,
+      "poi_yesil_alan": 58.328526137149694,
+      "poi_gunluk_hizmet": 80.78063946654484,
+      "poi_sosyal_kulturel": 60.60869169729957
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 34.72645583814648,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 2.0835873502887887,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 57.702857323866354
+  },
+  "Cumhuriyet Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 10.40063566441486,
+      "poi_saglik": 27.026097269049604,
+      "poi_egitim": 11.942506977058644,
+      "yuksek_kapasite": 234.49407824319482,
+      "poi_otobus_duragi": 13.140572415533054,
+      "poi_yesil_alan": 16.66342141395027,
+      "poi_gunluk_hizmet": 31.659148904046063,
+      "poi_sosyal_kulturel": 24.79396633771491
+    },
+    "scores": {
+      "poi_gida": 47.996821677925695,
+      "poi_saglik": 0.0,
+      "poi_egitim": 40.28746511470678,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 47.43771033786779,
+      "poi_yesil_alan": 33.346314344198916,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.8241346491403623
+    },
+    "composite": 21.156978009853276,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 27.026097269049604
+  },
+  "Gazitepe Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 84.76892564769737,
+      "poi_saglik": 59.4510217885041,
+      "poi_egitim": 58.397891530885566,
+      "yuksek_kapasite": 172.17905766977313,
+      "poi_otobus_duragi": 58.600552138067805,
+      "poi_yesil_alan": 84.01213383060826,
+      "poi_gunluk_hizmet": 92.99777840364881,
+      "poi_sosyal_kulturel": 85.20657354592994
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 84.76892564769737
+  },
+  "Kadıköy Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 131.46822940042944,
+      "poi_saglik": 80.15302617497662,
+      "poi_egitim": 86.52397593960576,
+      "yuksek_kapasite": 146.20411788030293,
+      "poi_otobus_duragi": 76.27858396527961,
+      "poi_yesil_alan": 140.8009671758406,
+      "poi_gunluk_hizmet": 148.3035789831903,
+      "poi_sosyal_kulturel": 135.64913849594956
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 131.46822940042944
+  },
+  "Alipaşa Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 27.263593203554173,
+      "poi_saglik": 43.39534191222191,
+      "poi_egitim": 42.96146071410517,
+      "yuksek_kapasite": 174.99057983576168,
+      "poi_otobus_duragi": 29.968209807242594,
+      "poi_yesil_alan": 41.50913380315129,
+      "poi_gunluk_hizmet": 47.748318918741,
+      "poi_sosyal_kulturel": 54.11480964456846
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 43.39534191222191
+  },
+  "Yeni Mahalle": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 23.737891915950364,
+      "poi_saglik": 33.25856620413965,
+      "poi_egitim": 30.267855408216118,
+      "yuksek_kapasite": 202.3197966847219,
+      "poi_otobus_duragi": 24.82302871370958,
+      "poi_yesil_alan": 35.97533660002133,
+      "poi_gunluk_hizmet": 40.8849713626163,
+      "poi_sosyal_kulturel": 36.31113727355902
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.7078851451616797,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.04247310870970078,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 33.25856620413965
+  },
+  "Mimar Sinan Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 13.197622042660079,
+      "poi_saglik": 15.081872613229718,
+      "poi_egitim": 16.635872477188773,
+      "yuksek_kapasite": 191.37276186136486,
+      "poi_otobus_duragi": 6.628149187480011,
+      "poi_yesil_alan": 16.47029315202951,
+      "poi_gunluk_hizmet": 30.722685182416264,
+      "poi_sosyal_kulturel": 28.517499846531877
+    },
+    "scores": {
+      "poi_gida": 34.0118897866996,
+      "poi_saglik": 24.590636933851407,
+      "poi_egitim": 16.820637614056132,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 73.48740325007996,
+      "poi_yesil_alan": 34.118827391881965,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 21.57982945547593,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 16.635872477188773
+  },
+  "Piri Mehmet Paşa Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 2.447828967668074,
+      "poi_saglik": 2.0847862476115226,
+      "poi_egitim": 4.192163487215709,
+      "yuksek_kapasite": 197.92628791347295,
+      "poi_otobus_duragi": 2.500784991013698,
+      "poi_yesil_alan": 4.911164900331681,
+      "poi_gunluk_hizmet": 2.306389669302264,
+      "poi_sosyal_kulturel": 2.4679792722827316
+    },
+    "scores": {
+      "poi_gida": 87.76085516165963,
+      "poi_saglik": 89.57606876194238,
+      "poi_egitim": 79.03918256392146,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 89.9968600359452,
+      "poi_yesil_alan": 80.35534039867328,
+      "poi_gunluk_hizmet": 90.77444132279095,
+      "poi_sosyal_kulturel": 90.12808291086907
+    },
+    "composite": 73.39583790898622,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.192163487215709
+  },
+  "Alibey Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 1.0297929332712066,
+      "poi_saglik": 2.4975586754424812,
+      "poi_egitim": 5.350351088132803,
+      "yuksek_kapasite": 206.4882531442335,
+      "poi_otobus_duragi": 6.2173389823272505,
+      "poi_yesil_alan": 3.4388680680437167,
+      "poi_gunluk_hizmet": 4.218102768968934,
+      "poi_sosyal_kulturel": 3.3437799358176266
+    },
+    "scores": {
+      "poi_gida": 94.85103533364396,
+      "poi_saglik": 87.51220662278759,
+      "poi_egitim": 73.24824455933599,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 75.130644070691,
+      "poi_yesil_alan": 86.24452772782514,
+      "poi_gunluk_hizmet": 83.12758892412427,
+      "poi_sosyal_kulturel": 86.6248802567295
+    },
+    "composite": 72.61864767074384,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.2173389823272505
+  },
+  "Fatih Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 4.217947311267592,
+      "poi_saglik": 4.105475401620352,
+      "poi_egitim": 5.958209773846924,
+      "yuksek_kapasite": 209.82884708567232,
+      "poi_otobus_duragi": 9.127031761226357,
+      "poi_yesil_alan": 5.457886899158256,
+      "poi_gunluk_hizmet": 7.359678329322189,
+      "poi_sosyal_kulturel": 5.811351160976713
+    },
+    "scores": {
+      "poi_gida": 78.91026344366205,
+      "poi_saglik": 79.47262299189823,
+      "poi_egitim": 70.20895113076537,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 63.49187295509458,
+      "poi_yesil_alan": 78.16845240336698,
+      "poi_gunluk_hizmet": 70.56128668271124,
+      "poi_sosyal_kulturel": 76.75459535609315
+    },
+    "composite": 64.34611017201047,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.127031761226357
+  },
+  "Fener Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 52.886239244807136,
+      "poi_saglik": 106.88350904291508,
+      "poi_egitim": 60.045813376339055,
+      "yuksek_kapasite": 103.59821684468562,
+      "poi_otobus_duragi": 55.77578750151586,
+      "poi_yesil_alan": 90.20575727442225,
+      "poi_gunluk_hizmet": 105.90838485731753,
+      "poi_sosyal_kulturel": 106.20382940516203
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 106.88350904291508
+  },
+  "Küçük Kılıçlı Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 16.064518159834158,
+      "poi_saglik": 83.95929939055449,
+      "poi_egitim": 59.78860628989692,
+      "yuksek_kapasite": 143.45050638325102,
+      "poi_otobus_duragi": 15.15772082979638,
+      "poi_yesil_alan": 75.65712285359264,
+      "poi_gunluk_hizmet": 62.502932735525064,
+      "poi_sosyal_kulturel": 91.87132140751251
+    },
+    "scores": {
+      "poi_gida": 19.67740920082921,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 39.36911668081448,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 5.904080656998127,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 83.95929939055449
+  },
+  "Akören Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 82.1696926781766,
+      "poi_saglik": 105.65026942554573,
+      "poi_egitim": 54.97909202354956,
+      "yuksek_kapasite": 71.66422550655265,
+      "poi_otobus_duragi": 44.43674132851551,
+      "poi_yesil_alan": 177.69011574921132,
+      "poi_gunluk_hizmet": 118.22309343315612,
+      "poi_sosyal_kulturel": 95.5473060302419
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 105.65026942554573
+  },
+  "Bekirli Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 38.86240062647729,
+      "poi_saglik": 90.65678465142773,
+      "poi_egitim": 67.36724120212367,
+      "yuksek_kapasite": 81.41855445709014,
+      "poi_otobus_duragi": 59.94677306081813,
+      "poi_yesil_alan": 146.05911463113264,
+      "poi_gunluk_hizmet": 89.08835684207271,
+      "poi_sosyal_kulturel": 39.36422047085126
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 90.65678465142773
+  },
+  "Semizkumlar Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 32.83833998055913,
+      "poi_saglik": 19.081575526151177,
+      "poi_egitim": 30.154517713584937,
+      "poi_otobus_duragi": 11.861154212458475,
+      "poi_yesil_alan": 42.31214991067272,
+      "yuksek_kapasite": 224.78111335191355,
+      "poi_gunluk_hizmet": 62.938654325691495,
+      "poi_sosyal_kulturel": 28.968124052329657
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 4.5921223692441115,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 52.5553831501661,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 3.979905015473906,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 32.83833998055913
+  },
+  "Danamandıra Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 84.9321268330275,
+      "poi_saglik": 167.09865698202663,
+      "poi_egitim": 89.18710875108762,
+      "yuksek_kapasite": 120.88421633928648,
+      "poi_otobus_duragi": 32.72028613661598,
+      "poi_yesil_alan": 88.98582089542354,
+      "poi_gunluk_hizmet": 178.76277890003533,
+      "poi_sosyal_kulturel": 78.34207574998058
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 167.09865698202663
+  },
+  "Sayalar Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 43.82210486261033,
+      "poi_saglik": 173.66915927806994,
+      "poi_egitim": 47.631866953569315,
+      "yuksek_kapasite": 126.68776781263789,
+      "poi_otobus_duragi": 39.46661419273145,
+      "poi_yesil_alan": 44.63556695640864,
+      "poi_gunluk_hizmet": 272.73274905232347,
+      "poi_sosyal_kulturel": 43.96238628741833
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 173.66915927806994
+  },
+  "Değirmenköy Fevzipaşa Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 106.73048208372533,
+      "poi_saglik": 141.6356834348368,
+      "poi_egitim": 142.48740854714129,
+      "yuksek_kapasite": 401.17805745669966,
+      "poi_otobus_duragi": 28.25238106430371,
+      "poi_yesil_alan": 104.7913677743497,
+      "poi_gunluk_hizmet": 139.13022366516196,
+      "poi_sosyal_kulturel": 102.54071413309867
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 142.48740854714129
+  },
+  "Yolçatı Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 40.756023944355626,
+      "poi_saglik": 44.543873406055845,
+      "poi_egitim": 41.03060753514745,
+      "yuksek_kapasite": 218.0072418641924,
+      "poi_otobus_duragi": 39.977055803883786,
+      "poi_yesil_alan": 69.76197252126903,
+      "poi_gunluk_hizmet": 78.23915968019095,
+      "poi_sosyal_kulturel": 98.2348769114124
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 44.543873406055845
+  },
+  "Çeltik Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 68.83194869354774,
+      "poi_saglik": 65.18466630625818,
+      "poi_egitim": 67.52367103421928,
+      "yuksek_kapasite": 254.56638080797686,
+      "poi_otobus_duragi": 25.447390785171006,
+      "poi_yesil_alan": 104.90862677741579,
+      "poi_gunluk_hizmet": 122.6812134053302,
+      "poi_sosyal_kulturel": 138.73634015628906
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 68.83194869354774
+  },
+  "Değirmenköy İsmetpaşa Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 121.04980040569296,
+      "poi_saglik": 116.26426671742408,
+      "poi_egitim": 115.32614822445949,
+      "yuksek_kapasite": 272.5141008045253,
+      "poi_otobus_duragi": 64.02757006930285,
+      "poi_yesil_alan": 65.86780784028895,
+      "poi_gunluk_hizmet": 125.195833759423,
+      "poi_sosyal_kulturel": 72.88959639422724
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 121.04980040569296
+  },
+  "Çanta Balaban Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 73.68100423592637,
+      "poi_saglik": 71.00915634669236,
+      "poi_egitim": 79.60985757321231,
+      "yuksek_kapasite": 286.8949270951841,
+      "poi_otobus_duragi": 45.97787339241763,
+      "poi_yesil_alan": 55.652347299207705,
+      "poi_gunluk_hizmet": 85.12819544913368,
+      "poi_sosyal_kulturel": 78.12263822056512
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 79.60985757321231
+  },
+  "Çayırdere Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 44.73848557854681,
+      "poi_saglik": 98.41992644986155,
+      "poi_egitim": 52.09470199580686,
+      "yuksek_kapasite": 57.04243364449426,
+      "poi_otobus_duragi": 44.32378018051257,
+      "poi_yesil_alan": 71.01922294325095,
+      "poi_gunluk_hizmet": 271.2666955077146,
+      "poi_sosyal_kulturel": 46.26671202997399
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 98.41992644986155
+  },
+  "Büyük Çavuşlu Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 121.07966667209635,
+      "poi_saglik": 70.85592346521075,
+      "poi_egitim": 166.64102753237836,
+      "yuksek_kapasite": 132.9202869348652,
+      "poi_otobus_duragi": 63.27237969529599,
+      "poi_yesil_alan": 47.581486842036824,
+      "poi_gunluk_hizmet": 254.58751771853218,
+      "poi_sosyal_kulturel": 122.55309830675621
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 166.64102753237836
+  },
+  "Büyük Sinekli Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 89.99561272600171,
+      "poi_saglik": 139.86371953785053,
+      "poi_egitim": 94.53600607592776,
+      "yuksek_kapasite": 48.25568635422896,
+      "poi_otobus_duragi": 114.20016825424993,
+      "poi_yesil_alan": 52.08901433294128,
+      "poi_gunluk_hizmet": 202.63418251385698,
+      "poi_sosyal_kulturel": 137.66943048544326
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 139.86371953785053
+  },
+  "Küçük Sinekli Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 91.31643169204428,
+      "poi_saglik": 130.2054247587578,
+      "poi_egitim": 98.2007803588535,
+      "yuksek_kapasite": 55.59490786863491,
+      "poi_otobus_duragi": 79.77503062053975,
+      "poi_yesil_alan": 55.76748500387974,
+      "poi_gunluk_hizmet": 178.48782340758368,
+      "poi_sosyal_kulturel": 94.09967611430163
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 130.2054247587578
+  },
+  "Beyciler Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 35.40749410167684,
+      "poi_saglik": 28.805839176442532,
+      "poi_egitim": 96.2415814125515,
+      "yuksek_kapasite": 59.16562401924351,
+      "poi_otobus_duragi": 28.47571663239111,
+      "poi_yesil_alan": 73.38705325548649,
+      "poi_gunluk_hizmet": 230.98596747283415,
+      "poi_sosyal_kulturel": 37.62633254863765
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 96.2415814125515
+  },
+  "Büyük Kılıçlı Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 55.9374360038617,
+      "poi_saglik": 115.00371705244301,
+      "poi_egitim": 42.587170725200465,
+      "yuksek_kapasite": 102.17458443993753,
+      "poi_otobus_duragi": 35.16235514796132,
+      "poi_yesil_alan": 49.54883741354011,
+      "poi_gunluk_hizmet": 124.17183909673098,
+      "poi_sosyal_kulturel": 126.44803611479688
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 115.00371705244301
+  },
+  "Seymen Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 60.17504912069814,
+      "poi_saglik": 80.38954139562689,
+      "poi_egitim": 73.78317526271276,
+      "yuksek_kapasite": 116.77310691401912,
+      "poi_otobus_duragi": 53.520147611457276,
+      "poi_yesil_alan": 72.08408134754275,
+      "poi_gunluk_hizmet": 153.77284843883763,
+      "poi_sosyal_kulturel": 100.35354573204312
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 80.38954139562689
+  },
+  "Çanta Sancaktepe Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 45.41702722752003,
+      "poi_saglik": 52.70009526908365,
+      "poi_egitim": 49.330142388900285,
+      "yuksek_kapasite": 263.4202764950088,
+      "poi_otobus_duragi": 11.204600776536996,
+      "poi_yesil_alan": 47.85544165183036,
+      "poi_gunluk_hizmet": 66.72369197852208,
+      "poi_sosyal_kulturel": 90.86126126330664
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 55.181596893852024,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 3.3108958136311215,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 52.70009526908365
+  },
+  "Kurfallı Mahallesi": {
+    "ilce_adi": "Silivri",
+    "avg_times": {
+      "poi_gida": 38.04494702417761,
+      "poi_saglik": 143.90985905842203,
+      "poi_egitim": 39.39772635423055,
+      "yuksek_kapasite": 49.77496326954434,
+      "poi_otobus_duragi": 86.4859299643765,
+      "poi_yesil_alan": 133.353909179992,
+      "poi_gunluk_hizmet": 145.05559059252514,
+      "poi_sosyal_kulturel": 74.06405228002342
+    },
+    "scores": {
+      "poi_gida": 0.0,
+      "poi_saglik": 0.0,
+      "poi_egitim": 0.0,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 0.0,
+      "poi_yesil_alan": 0.0,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 0.0,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20+ Dakikalık Mahalle",
+    "worst_temel_time": 143.90985905842203
+  }
+}

@@ -1,0 +1,461 @@
+{
+  "İçerenköy Mahallesi": {
+    "ilce_adi": "Ataşehir",
+    "avg_times": {
+      "poi_gida": 4.971152806522147,
+      "poi_saglik": 4.616920631958867,
+      "poi_egitim": 5.840294416157114,
+      "yuksek_kapasite": 9.693076781924402,
+      "poi_otobus_duragi": 2.7343265502614917,
+      "poi_yesil_alan": 4.184871130073529,
+      "poi_gunluk_hizmet": 3.8293066575737043,
+      "poi_sosyal_kulturel": 5.496700626724782
+    },
+    "scores": {
+      "poi_gida": 75.14423596738926,
+      "poi_saglik": 76.91539684020566,
+      "poi_egitim": 70.79852791921442,
+      "yuksek_kapasite": 35.379488120503986,
+      "poi_otobus_duragi": 89.06269379895403,
+      "poi_yesil_alan": 83.26051547970589,
+      "poi_gunluk_hizmet": 84.68277336970517,
+      "poi_sosyal_kulturel": 78.01319749310088
+    },
+    "composite": 71.64481676089693,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.840294416157114
+  },
+  "Küçükbakkalköy Mahallesi": {
+    "ilce_adi": "Ataşehir",
+    "avg_times": {
+      "poi_gida": 2.671280974100622,
+      "poi_saglik": 3.0720134672291923,
+      "poi_egitim": 2.4637073135013803,
+      "yuksek_kapasite": 10.312229094405117,
+      "poi_otobus_duragi": 2.3485856229848063,
+      "poi_yesil_alan": 4.122361846534598,
+      "poi_gunluk_hizmet": 3.5564135221600113,
+      "poi_sosyal_kulturel": 2.9947601058698807
+    },
+    "scores": {
+      "poi_gida": 86.64359512949689,
+      "poi_saglik": 84.63993266385404,
+      "poi_egitim": 87.6814634324931,
+      "yuksek_kapasite": 31.251806037299225,
+      "poi_otobus_duragi": 90.60565750806077,
+      "poi_yesil_alan": 83.5105526138616,
+      "poi_gunluk_hizmet": 85.77434591135994,
+      "poi_sosyal_kulturel": 88.02095957652047
+    },
+    "composite": 78.06133988965827,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.0720134672291923
+  },
+  "Ferhatpaşa Mahallesi": {
+    "ilce_adi": "Ataşehir",
+    "avg_times": {
+      "poi_gida": 11.343472760000461,
+      "poi_saglik": 9.088669941069618,
+      "poi_egitim": 11.408543562446594,
+      "yuksek_kapasite": 36.38595464550604,
+      "poi_otobus_duragi": 3.443677134667032,
+      "poi_yesil_alan": 12.091755729751997,
+      "poi_gunluk_hizmet": 28.91747844627658,
+      "poi_sosyal_kulturel": 33.13177958523405
+    },
+    "scores": {
+      "poi_gida": 43.28263619999769,
+      "poi_saglik": 54.55665029465191,
+      "poi_egitim": 42.957282187767035,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 86.22529146133188,
+      "poi_yesil_alan": 51.63297708099201,
+      "poi_gunluk_hizmet": 0.0,
+      "poi_sosyal_kulturel": 0.0
+    },
+    "composite": 35.081322761655514,
+    "grup_a": "30+ Dakikalık Mahalle",
+    "grup_b": "20 Dakikalık Mahalle",
+    "worst_temel_time": 11.408543562446594
+  },
+  "Fetih Mahallesi": {
+    "ilce_adi": "Ataşehir",
+    "avg_times": {
+      "poi_gida": 0.7955782550868618,
+      "poi_saglik": 0.8725771504474178,
+      "poi_egitim": 4.823319410953916,
+      "yuksek_kapasite": 20.967237420295696,
+      "poi_otobus_duragi": 1.4549128835641423,
+      "poi_yesil_alan": 3.7342810564002837,
+      "poi_gunluk_hizmet": 2.0124333763766162,
+      "poi_sosyal_kulturel": 1.4285709946734964
+    },
+    "scores": {
+      "poi_gida": 96.0221087245657,
+      "poi_saglik": 95.63711424776291,
+      "poi_egitim": 75.88340294523042,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 94.18034846574344,
+      "poi_yesil_alan": 85.06287577439886,
+      "poi_gunluk_hizmet": 91.95026649449353,
+      "poi_sosyal_kulturel": 94.28571602130602
+    },
+    "composite": 76.98429652379696,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.823319410953916
+  },
+  "Kayışdağı Mahallesi": {
+    "ilce_adi": "Ataşehir",
+    "avg_times": {
+      "poi_gida": 3.454885134709948,
+      "poi_saglik": 4.499916518038703,
+      "poi_egitim": 4.872402830404467,
+      "yuksek_kapasite": 15.32910029353898,
+      "poi_otobus_duragi": 2.2974699782816237,
+      "poi_yesil_alan": 3.1546008141845796,
+      "poi_gunluk_hizmet": 4.760355851711107,
+      "poi_sosyal_kulturel": 4.9646231824805565
+    },
+    "scores": {
+      "poi_gida": 82.72557432645026,
+      "poi_saglik": 77.50041740980649,
+      "poi_egitim": 75.63798584797766,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 90.8101200868735,
+      "poi_yesil_alan": 87.38159674326168,
+      "poi_gunluk_hizmet": 80.95857659315557,
+      "poi_sosyal_kulturel": 80.14150727007777
+    },
+    "composite": 69.14674115666685,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.872402830404467
+  },
+  "Yenişehir Mahallesi": {
+    "ilce_adi": "Ataşehir",
+    "avg_times": {
+      "poi_gida": 4.42259712306283,
+      "poi_saglik": 4.890373383236864,
+      "poi_egitim": 5.339156222170808,
+      "yuksek_kapasite": 18.710178961138574,
+      "poi_otobus_duragi": 2.1679985664569235,
+      "poi_yesil_alan": 5.320536553265356,
+      "poi_gunluk_hizmet": 6.653257848146347,
+      "poi_sosyal_kulturel": 2.5404086629809775
+    },
+    "scores": {
+      "poi_gida": 77.88701438468586,
+      "poi_saglik": 75.54813308381569,
+      "poi_egitim": 73.30421888914596,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 91.32800573417231,
+      "poi_yesil_alan": 78.71785378693858,
+      "poi_gunluk_hizmet": 73.3869686074146,
+      "poi_sosyal_kulturel": 89.83836534807608
+    },
+    "composite": 67.31082860841147,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.339156222170808
+  },
+  "İnönü Mahallesi": {
+    "ilce_adi": "Ataşehir",
+    "avg_times": {
+      "poi_gida": 2.555500838955105,
+      "poi_saglik": 4.747800818436705,
+      "poi_egitim": 5.559872794927519,
+      "yuksek_kapasite": 17.458565996860422,
+      "poi_otobus_duragi": 3.2982080593113117,
+      "poi_yesil_alan": 2.364571919569924,
+      "poi_gunluk_hizmet": 9.492821709857086,
+      "poi_sosyal_kulturel": 7.429464063551855
+    },
+    "scores": {
+      "poi_gida": 87.22249580522447,
+      "poi_saglik": 76.26099590781648,
+      "poi_egitim": 72.20063602536241,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 86.80716776275476,
+      "poi_yesil_alan": 90.5417123217203,
+      "poi_gunluk_hizmet": 62.028713160571655,
+      "poi_sosyal_kulturel": 70.28214374579258
+    },
+    "composite": 67.3272567667571,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.559872794927519
+  },
+  "Örnek Mahallesi": {
+    "ilce_adi": "Ataşehir",
+    "avg_times": {
+      "poi_gida": 2.896979054005849,
+      "poi_saglik": 3.973724973242733,
+      "poi_egitim": 3.8675946415640925,
+      "yuksek_kapasite": 13.078514274328649,
+      "poi_otobus_duragi": 2.978475831960783,
+      "poi_yesil_alan": 2.619266489302575,
+      "poi_gunluk_hizmet": 4.982502267071438,
+      "poi_sosyal_kulturel": 3.055635618270888
+    },
+    "scores": {
+      "poi_gida": 85.51510472997074,
+      "poi_saglik": 80.13137513378635,
+      "poi_egitim": 80.66202679217953,
+      "yuksek_kapasite": 12.809904837809006,
+      "poi_otobus_duragi": 88.08609667215687,
+      "poi_yesil_alan": 89.5229340427897,
+      "poi_gunluk_hizmet": 80.06999093171426,
+      "poi_sosyal_kulturel": 87.77745752691645
+    },
+    "composite": 73.68385725983873,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 3.973724973242733
+  },
+  "Esatpaşa Mahallesi": {
+    "ilce_adi": "Ataşehir",
+    "avg_times": {
+      "poi_gida": 2.9838349873597654,
+      "poi_saglik": 4.974956028685209,
+      "poi_egitim": 3.3426721544014413,
+      "yuksek_kapasite": 22.614207714528078,
+      "poi_otobus_duragi": 1.7946296271776105,
+      "poi_yesil_alan": 3.8880110901236526,
+      "poi_gunluk_hizmet": 4.882464197786895,
+      "poi_sosyal_kulturel": 6.216432755227427
+    },
+    "scores": {
+      "poi_gida": 85.08082506320117,
+      "poi_saglik": 75.12521985657395,
+      "poi_egitim": 83.2866392279928,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 92.82148149128956,
+      "poi_yesil_alan": 84.4479556395054,
+      "poi_gunluk_hizmet": 80.47014320885242,
+      "poi_sosyal_kulturel": 75.1342689790903
+    },
+    "composite": 69.25149374574512,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.974956028685209
+  },
+  "Yenisahra Mahallesi": {
+    "ilce_adi": "Ataşehir",
+    "avg_times": {
+      "poi_gida": 3.944004466692152,
+      "poi_saglik": 3.053507497271545,
+      "poi_egitim": 5.384559041552992,
+      "yuksek_kapasite": 13.361419429961796,
+      "poi_otobus_duragi": 2.1681416755399576,
+      "poi_yesil_alan": 5.4696936187897665,
+      "poi_gunluk_hizmet": 2.347352566886334,
+      "poi_sosyal_kulturel": 4.09755039451878
+    },
+    "scores": {
+      "poi_gida": 80.27997766653924,
+      "poi_saglik": 84.73246251364228,
+      "poi_egitim": 73.07720479223504,
+      "yuksek_kapasite": 10.92387046692136,
+      "poi_otobus_duragi": 91.32743329784017,
+      "poi_yesil_alan": 78.12122552484094,
+      "poi_gunluk_hizmet": 90.61058973245466,
+      "poi_sosyal_kulturel": 83.60979842192488
+    },
+    "composite": 71.03996703881488,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.384559041552992
+  },
+  "Aşıkveysel Mahallesi": {
+    "ilce_adi": "Ataşehir",
+    "avg_times": {
+      "poi_gida": 5.43022720142187,
+      "poi_saglik": 1.6353487729616212,
+      "poi_egitim": 3.630647383345445,
+      "yuksek_kapasite": 26.14974657964992,
+      "poi_otobus_duragi": 2.6841745475024155,
+      "poi_yesil_alan": 6.945492734164251,
+      "poi_gunluk_hizmet": 8.84145819628898,
+      "poi_sosyal_kulturel": 2.840940726721456
+    },
+    "scores": {
+      "poi_gida": 72.84886399289066,
+      "poi_saglik": 91.82325613519188,
+      "poi_egitim": 81.84676308327278,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 89.26330180999034,
+      "poi_yesil_alan": 72.21802906334301,
+      "poi_gunluk_hizmet": 64.63416721484407,
+      "poi_sosyal_kulturel": 88.63623709311418
+    },
+    "composite": 68.89325952263023,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 5.43022720142187
+  },
+  "Mustafa Kemal Mahallesi": {
+    "ilce_adi": "Ataşehir",
+    "avg_times": {
+      "poi_gida": 7.50393586937442,
+      "poi_saglik": 4.954884667710116,
+      "poi_egitim": 5.1539426475188685,
+      "yuksek_kapasite": 21.597628712952297,
+      "poi_otobus_duragi": 0.30044293398727595,
+      "poi_yesil_alan": 4.941764298628978,
+      "poi_gunluk_hizmet": 8.362263381050758,
+      "poi_sosyal_kulturel": 5.12271246563797
+    },
+    "scores": {
+      "poi_gida": 62.4803206531279,
+      "poi_saglik": 75.22557666144942,
+      "poi_egitim": 74.23028676240565,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 98.79822826405089,
+      "poi_yesil_alan": 80.23294280548409,
+      "poi_gunluk_hizmet": 66.55094647579696,
+      "poi_sosyal_kulturel": 79.50915013744813
+    },
+    "composite": 63.66382039657626,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.50393586937442
+  },
+  "Barbaros Mahallesi": {
+    "ilce_adi": "Ataşehir",
+    "avg_times": {
+      "poi_gida": 6.03956540948667,
+      "poi_saglik": 4.811620462796887,
+      "poi_egitim": 5.066610235514012,
+      "yuksek_kapasite": 12.267466715268833,
+      "poi_otobus_duragi": 2.844805015453952,
+      "poi_yesil_alan": 6.277389658105335,
+      "poi_gunluk_hizmet": 4.310069115316956,
+      "poi_sosyal_kulturel": 6.867736584307697
+    },
+    "scores": {
+      "poi_gida": 69.80217295256665,
+      "poi_saglik": 75.94189768601557,
+      "poi_egitim": 74.66694882242994,
+      "yuksek_kapasite": 18.216888564874445,
+      "poi_otobus_duragi": 88.62077993818419,
+      "poi_yesil_alan": 74.89044136757866,
+      "poi_gunluk_hizmet": 82.75972353873217,
+      "poi_sosyal_kulturel": 72.5290536627692
+    },
+    "composite": 66.56764613713705,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.03956540948667
+  },
+  "Atatürk Mahallesi": {
+    "ilce_adi": "Ataşehir",
+    "avg_times": {
+      "poi_gida": 2.8426256231683613,
+      "poi_saglik": 3.359560128193519,
+      "poi_egitim": 4.1088604381658,
+      "yuksek_kapasite": 14.829082847287378,
+      "poi_otobus_duragi": 2.902264527953336,
+      "poi_yesil_alan": 2.7688015759606843,
+      "poi_gunluk_hizmet": 3.586167851807198,
+      "poi_sosyal_kulturel": 4.097733398284854
+    },
+    "scores": {
+      "poi_gida": 85.78687188415819,
+      "poi_saglik": 83.2021993590324,
+      "poi_egitim": 79.455697809171,
+      "yuksek_kapasite": 1.1394476847508161,
+      "poi_otobus_duragi": 88.39094188818666,
+      "poi_yesil_alan": 88.92479369615727,
+      "poi_gunluk_hizmet": 85.65532859277121,
+      "poi_sosyal_kulturel": 83.60906640686059
+    },
+    "composite": 72.09772478393263,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 4.1088604381658
+  },
+  "Mevlana Mahallesi": {
+    "ilce_adi": "Ataşehir",
+    "avg_times": {
+      "poi_gida": 6.934387013504158,
+      "poi_saglik": 3.3111793775609986,
+      "poi_egitim": 5.152736931170799,
+      "yuksek_kapasite": 9.177874974234548,
+      "poi_otobus_duragi": 2.8645224147800907,
+      "poi_yesil_alan": 5.463231948709937,
+      "poi_gunluk_hizmet": 14.058462116533802,
+      "poi_sosyal_kulturel": 11.186097689032524
+    },
+    "scores": {
+      "poi_gida": 65.32806493247921,
+      "poi_saglik": 83.44410311219501,
+      "poi_egitim": 74.236315344146,
+      "yuksek_kapasite": 38.81416683843635,
+      "poi_otobus_duragi": 88.54191034087964,
+      "poi_yesil_alan": 78.14707220516026,
+      "poi_gunluk_hizmet": 43.76615153386479,
+      "poi_sosyal_kulturel": 55.255609243869905
+    },
+    "composite": 66.54245096162703,
+    "grup_a": "20 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 6.934387013504158
+  },
+  "Mimar Sinan Mahallesi": {
+    "ilce_adi": "Ataşehir",
+    "avg_times": {
+      "poi_gida": 9.458172441499016,
+      "poi_saglik": 3.7879551324882916,
+      "poi_egitim": 7.054061302842024,
+      "yuksek_kapasite": 15.556310500713831,
+      "poi_otobus_duragi": 2.205603042147913,
+      "poi_yesil_alan": 7.816330749580451,
+      "poi_gunluk_hizmet": 15.214963763067107,
+      "poi_sosyal_kulturel": 13.539399993350983
+    },
+    "scores": {
+      "poi_gida": 52.709137792504926,
+      "poi_saglik": 81.06022433755854,
+      "poi_egitim": 64.72969348578988,
+      "yuksek_kapasite": 0.0,
+      "poi_otobus_duragi": 91.17758783140835,
+      "poi_yesil_alan": 68.7346770016782,
+      "poi_gunluk_hizmet": 39.14014494773157,
+      "poi_sosyal_kulturel": 45.84240002659607
+    },
+    "composite": 54.357603867244876,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 9.458172441499016
+  },
+  "Yeni Çamlıca Mahallesi": {
+    "ilce_adi": "Ataşehir",
+    "avg_times": {
+      "poi_gida": 7.8088062936692895,
+      "poi_saglik": 5.745998515391965,
+      "poi_egitim": 6.142533075404661,
+      "yuksek_kapasite": 12.505592475066067,
+      "poi_otobus_duragi": 4.209640983506983,
+      "poi_yesil_alan": 4.000434100728316,
+      "poi_gunluk_hizmet": 18.404784949491237,
+      "poi_sosyal_kulturel": 21.27008369038275
+    },
+    "scores": {
+      "poi_gida": 60.95596853165355,
+      "poi_saglik": 71.27000742304017,
+      "poi_egitim": 69.28733462297669,
+      "yuksek_kapasite": 16.62938349955956,
+      "poi_otobus_duragi": 83.16143606597207,
+      "poi_yesil_alan": 83.99826359708673,
+      "poi_gunluk_hizmet": 26.380860202035052,
+      "poi_sosyal_kulturel": 14.919665238468994
+    },
+    "composite": 54.32129996806341,
+    "grup_a": "30 Dakikalık Mahalle",
+    "grup_b": "10 Dakikalık Mahalle",
+    "worst_temel_time": 7.8088062936692895
+  }
+}
